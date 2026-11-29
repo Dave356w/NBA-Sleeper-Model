@@ -276,7 +276,7 @@
           "bucket": "3\u20136h",
           "n": 24,
           "accuracy": 0.75,
-          "log_loss": 0.5208628708444077,
+          "log_loss": 0.5208628708444076,
           "brier": 0.1736582155456705
         },
         {
@@ -434,7 +434,7 @@
           "bucket": "3\u20136h",
           "n": 123,
           "accuracy": 0.6666666666666666,
-          "log_loss": 0.6367292452597112,
+          "log_loss": 0.6367292452597114,
           "brier": 0.22018603446276758
         }
       ],
@@ -2010,20 +2010,20 @@
     "first": {
       "n": 232,
       "slates": 20,
-      "adaptive_minus_fixed_log_loss": -0.0018722676586498915,
+      "adaptive_minus_fixed_log_loss": -0.001872267658649884,
       "confidence_interval_95": [
-        -0.029392794841854916,
-        0.0209595878934795
+        -0.029392794841854905,
+        0.020959587893479504
       ],
       "exploratory": true
     },
     "lock": {
       "n": 132,
       "slates": 18,
-      "adaptive_minus_fixed_log_loss": 0.0024756707232583023,
+      "adaptive_minus_fixed_log_loss": 0.0024756707232583123,
       "confidence_interval_95": [
         -0.03230039821742235,
-        0.041059638525925396
+        0.04105963852592541
       ],
       "exploratory": true
     }
