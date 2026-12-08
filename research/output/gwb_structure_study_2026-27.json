@@ -1,0 +1,1316 @@
+{
+  "description": "Guard / wing / big projection structure vs outcomes, the market and the model (diagnostic).",
+  "methodology": "sleeper_only_v1_33",
+  "season": "2026-27",
+  "games": 303,
+  "games_without_player_rows": 0,
+  "games_without_box_score": 0,
+  "last_slate": "2026-12-07",
+  "grouping": "guard = only PG/SG eligible; wing = SF eligible and not C; big = C eligible or PF without SF",
+  "inputs": {
+    "box": {
+      "file": "research/inputs/espn_box_2026-27_2026-12-08.csv",
+      "sha256": "9e8c795d52dbdeb0f0172a41fc4fdf0bd536b4b288125674bb6dd0e60eb99222"
+    },
+    "players": {
+      "file": "research/inputs/sleeper_first_players_2026-27_2026-12-08.csv",
+      "sha256": "5f9ba194e071841a3077bea70f3ff3195d69aac3f2f6367629ef4abece9ccad4"
+    },
+    "positions": {
+      "file": "research/inputs/sleeper_positions_2026-12-08.json",
+      "sha256": "21b3dbd6cbd77b988604026f3d76f3e214fa8b32154df67072c048bf1837905d"
+    },
+    "close": {
+      "file": "research/inputs/draftkings_close_lines_2026-27_2026-12-08.csv",
+      "sha256": "0d5222e29700d03dbfc0f8e9f9b0e40c50517d0670cbb9814bdb2acd536a97e6"
+    }
+  },
+  "scaling": {
+    "team_games": 606,
+    "team_points_ratio": 0.9591,
+    "groups": {
+      "guard": {
+        "projected_mean": 34.79,
+        "actual_mean": 33.37,
+        "points_ratio": 0.9592,
+        "points_ratio_ci95": [
+          0.936,
+          0.982
+        ],
+        "ratio_relative_to_team": 1.0001,
+        "minutes_ratio": 0.96,
+        "points_per_minute_projected": 0.5251,
+        "points_per_minute_actual": 0.5247,
+        "slope_actual_on_projected": 1.008
+      },
+      "wing": {
+        "projected_mean": 49.06,
+        "actual_mean": 47.1,
+        "points_ratio": 0.96,
+        "points_ratio_ci95": [
+          0.938,
+          0.984
+        ],
+        "ratio_relative_to_team": 1.0009,
+        "minutes_ratio": 0.969,
+        "points_per_minute_projected": 0.4595,
+        "points_per_minute_actual": 0.4552,
+        "slope_actual_on_projected": 0.984
+      },
+      "big": {
+        "projected_mean": 29.88,
+        "actual_mean": 28.61,
+        "points_ratio": 0.9577,
+        "points_ratio_ci95": [
+          0.934,
+          0.982
+        ],
+        "ratio_relative_to_team": 0.9984,
+        "minutes_ratio": 0.964,
+        "points_per_minute_projected": 0.4455,
+        "points_per_minute_actual": 0.4426,
+        "slope_actual_on_projected": 0.923
+      }
+    },
+    "walk_forward": {
+      "mix_only_shrink_0": {
+        "games": 236,
+        "margin_mae": [
+          10.967,
+          11.018
+        ],
+        "margin_mae_change_ci95": [
+          -0.003,
+          0.1
+        ],
+        "total_mae": [
+          14.54,
+          14.555
+        ],
+        "total_mae_change_ci95": [
+          -0.03,
+          0.059
+        ],
+        "log_loss": [
+          0.6171,
+          0.6211
+        ]
+      },
+      "mix_only_shrink_50": {
+        "games": 236,
+        "margin_mae": [
+          10.967,
+          11.01
+        ],
+        "margin_mae_change_ci95": [
+          -0.002,
+          0.084
+        ],
+        "total_mae": [
+          14.54,
+          14.547
+        ],
+        "total_mae_change_ci95": [
+          -0.031,
+          0.046
+        ],
+        "log_loss": [
+          0.6171,
+          0.6205
+        ]
+      },
+      "mix_only_shrink_200": {
+        "games": 236,
+        "margin_mae": [
+          10.967,
+          10.996
+        ],
+        "margin_mae_change_ci95": [
+          -0.001,
+          0.058
+        ],
+        "total_mae": [
+          14.54,
+          14.541
+        ],
+        "total_mae_change_ci95": [
+          -0.028,
+          0.03
+        ],
+        "log_loss": [
+          0.6171,
+          0.6194
+        ]
+      },
+      "absolute_shrink_0": {
+        "games": 236,
+        "margin_mae": [
+          10.967,
+          10.988
+        ],
+        "margin_mae_change_ci95": [
+          -0.041,
+          0.084
+        ],
+        "total_mae": [
+          14.54,
+          16.993
+        ],
+        "total_mae_change_ci95": [
+          1.326,
+          3.515
+        ],
+        "log_loss": [
+          0.6171,
+          0.6202
+        ]
+      },
+      "absolute_shrink_50": {
+        "games": 236,
+        "margin_mae": [
+          10.967,
+          10.981
+        ],
+        "margin_mae_change_ci95": [
+          -0.038,
+          0.069
+        ],
+        "total_mae": [
+          14.54,
+          16.419
+        ],
+        "total_mae_change_ci95": [
+          0.924,
+          2.812
+        ],
+        "log_loss": [
+          0.6171,
+          0.6196
+        ]
+      },
+      "absolute_shrink_200": {
+        "games": 236,
+        "margin_mae": [
+          10.967,
+          10.972
+        ],
+        "margin_mae_change_ci95": [
+          -0.032,
+          0.043
+        ],
+        "total_mae": [
+          14.54,
+          15.567
+        ],
+        "total_mae_change_ci95": [
+          0.315,
+          1.748
+        ],
+        "log_loss": [
+          0.6171,
+          0.6187
+        ]
+      }
+    }
+  },
+  "totals": {
+    "snap": {
+      "games": 245,
+      "actual_minus_line": -1.643,
+      "over_rate": 0.4694,
+      "model_minus_line": -1.187,
+      "model_pick_hit": 0.4776,
+      "mae_line": 14.308,
+      "mae_model": 14.805,
+      "effects": {
+        "comb_guard": {
+          "actual_minus_line": {
+            "per_sd": -0.543,
+            "ci95": [
+              -2.668,
+              1.554
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.018,
+            "ci95": [
+              -0.467,
+              0.445
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.526,
+            "ci95": [
+              -2.743,
+              1.698
+            ],
+            "excludes_zero": false
+          }
+        },
+        "comb_wing": {
+          "actual_minus_line": {
+            "per_sd": -0.989,
+            "ci95": [
+              -3.086,
+              1.298
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.501,
+            "ci95": [
+              -1.066,
+              -0.005
+            ],
+            "excludes_zero": true
+          },
+          "actual_minus_model": {
+            "per_sd": -0.489,
+            "ci95": [
+              -2.681,
+              1.896
+            ],
+            "excludes_zero": false
+          }
+        },
+        "comb_big": {
+          "actual_minus_line": {
+            "per_sd": 1.966,
+            "ci95": [
+              0.149,
+              3.63
+            ],
+            "excludes_zero": true
+          },
+          "model_minus_line": {
+            "per_sd": 0.674,
+            "ci95": [
+              0.237,
+              1.229
+            ],
+            "excludes_zero": true
+          },
+          "actual_minus_model": {
+            "per_sd": 1.292,
+            "ci95": [
+              -0.861,
+              3.149
+            ],
+            "excludes_zero": false
+          }
+        },
+        "gap_guard": {
+          "actual_minus_line": {
+            "per_sd": -0.072,
+            "ci95": [
+              -2.519,
+              1.922
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.654,
+            "ci95": [
+              0.238,
+              1.094
+            ],
+            "excludes_zero": true
+          },
+          "actual_minus_model": {
+            "per_sd": -0.726,
+            "ci95": [
+              -3.189,
+              1.385
+            ],
+            "excludes_zero": false
+          }
+        },
+        "gap_wing": {
+          "actual_minus_line": {
+            "per_sd": -0.458,
+            "ci95": [
+              -3.34,
+              1.951
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.032,
+            "ci95": [
+              -0.461,
+              0.616
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.491,
+            "ci95": [
+              -3.674,
+              2.153
+            ],
+            "excludes_zero": false
+          }
+        },
+        "gap_big": {
+          "actual_minus_line": {
+            "per_sd": 1.68,
+            "ci95": [
+              -0.907,
+              3.983
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.587,
+            "ci95": [
+              0.037,
+              1.207
+            ],
+            "excludes_zero": true
+          },
+          "actual_minus_model": {
+            "per_sd": 1.093,
+            "ci95": [
+              -1.932,
+              3.773
+            ],
+            "excludes_zero": false
+          }
+        }
+      },
+      "big_share_permutation_p": 0.0912,
+      "walk_forward_big_share": {
+        "games": 185,
+        "mae_line": 14.549,
+        "mae_line_plus_correction": 14.457,
+        "pick_hit": 0.5351,
+        "under_share_of_picks": 0.7189,
+        "intercept_only_pick_hit": 0.5243
+      }
+    },
+    "close": {
+      "games": 249,
+      "actual_minus_line": -1.171,
+      "over_rate": 0.4699,
+      "model_minus_line": -0.728,
+      "model_pick_hit": 0.4859,
+      "mae_line": 14.042,
+      "mae_model": 14.724,
+      "effects": {
+        "comb_guard": {
+          "actual_minus_line": {
+            "per_sd": -0.57,
+            "ci95": [
+              -2.476,
+              1.441
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.082,
+            "ci95": [
+              -0.687,
+              0.563
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.488,
+            "ci95": [
+              -2.722,
+              1.819
+            ],
+            "excludes_zero": false
+          }
+        },
+        "comb_wing": {
+          "actual_minus_line": {
+            "per_sd": -1.025,
+            "ci95": [
+              -3.18,
+              1.176
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.537,
+            "ci95": [
+              -1.16,
+              0.066
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.488,
+            "ci95": [
+              -2.832,
+              1.999
+            ],
+            "excludes_zero": false
+          }
+        },
+        "comb_big": {
+          "actual_minus_line": {
+            "per_sd": 2.048,
+            "ci95": [
+              0.261,
+              3.784
+            ],
+            "excludes_zero": true
+          },
+          "model_minus_line": {
+            "per_sd": 0.802,
+            "ci95": [
+              0.285,
+              1.372
+            ],
+            "excludes_zero": true
+          },
+          "actual_minus_model": {
+            "per_sd": 1.246,
+            "ci95": [
+              -0.806,
+              3.193
+            ],
+            "excludes_zero": false
+          }
+        },
+        "gap_guard": {
+          "actual_minus_line": {
+            "per_sd": -0.238,
+            "ci95": [
+              -2.626,
+              1.669
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.624,
+            "ci95": [
+              0.122,
+              1.122
+            ],
+            "excludes_zero": true
+          },
+          "actual_minus_model": {
+            "per_sd": -0.861,
+            "ci95": [
+              -3.471,
+              1.274
+            ],
+            "excludes_zero": false
+          }
+        },
+        "gap_wing": {
+          "actual_minus_line": {
+            "per_sd": -0.452,
+            "ci95": [
+              -3.287,
+              2.108
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.077,
+            "ci95": [
+              -0.38,
+              0.639
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.528,
+            "ci95": [
+              -3.53,
+              2.153
+            ],
+            "excludes_zero": false
+          }
+        },
+        "gap_big": {
+          "actual_minus_line": {
+            "per_sd": 1.618,
+            "ci95": [
+              -0.996,
+              3.964
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.5,
+            "ci95": [
+              -0.073,
+              1.108
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 1.118,
+            "ci95": [
+              -1.796,
+              3.82
+            ],
+            "excludes_zero": false
+          }
+        }
+      },
+      "big_share_permutation_p": 0.0668,
+      "walk_forward_big_share": {
+        "games": 186,
+        "mae_line": 14.312,
+        "mae_line_plus_correction": 14.239,
+        "pick_hit": 0.5484,
+        "under_share_of_picks": 0.6828,
+        "intercept_only_pick_hit": 0.5215
+      }
+    }
+  },
+  "spread": {
+    "snap": {
+      "games": 300,
+      "spread_sign_check_corr_with_model_margin": -0.874,
+      "home_cover_margin": -0.867,
+      "home_cover_rate": 0.4367,
+      "model_minus_line": -1.0,
+      "model_pick_hit": 0.5233,
+      "mae_line": 10.543,
+      "mae_model": 10.891,
+      "effects": {
+        "diff_guard": {
+          "cover": {
+            "per_sd": -0.383,
+            "ci95": [
+              -2.152,
+              1.296
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.245,
+            "ci95": [
+              -0.66,
+              0.166
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.138,
+            "ci95": [
+              -2.022,
+              1.547
+            ],
+            "excludes_zero": false
+          }
+        },
+        "diff_wing": {
+          "cover": {
+            "per_sd": 0.434,
+            "ci95": [
+              -1.189,
+              1.916
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.011,
+            "ci95": [
+              -0.316,
+              0.334
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 0.423,
+            "ci95": [
+              -1.158,
+              1.955
+            ],
+            "excludes_zero": false
+          }
+        },
+        "diff_big": {
+          "cover": {
+            "per_sd": -0.081,
+            "ci95": [
+              -1.524,
+              1.468
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.276,
+            "ci95": [
+              -0.185,
+              0.718
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.357,
+            "ci95": [
+              -1.824,
+              1.197
+            ],
+            "excludes_zero": false
+          }
+        },
+        "home_guard": {
+          "cover": {
+            "per_sd": 0.241,
+            "ci95": [
+              -1.578,
+              1.951
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.137,
+            "ci95": [
+              -0.628,
+              0.364
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 0.378,
+            "ci95": [
+              -1.534,
+              2.1
+            ],
+            "excludes_zero": false
+          }
+        },
+        "home_wing": {
+          "cover": {
+            "per_sd": -0.215,
+            "ci95": [
+              -1.624,
+              1.313
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.054,
+            "ci95": [
+              -0.282,
+              0.425
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.27,
+            "ci95": [
+              -1.721,
+              1.301
+            ],
+            "excludes_zero": false
+          }
+        },
+        "home_big": {
+          "cover": {
+            "per_sd": -0.036,
+            "ci95": [
+              -1.599,
+              1.561
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.104,
+            "ci95": [
+              -0.41,
+              0.571
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.14,
+            "ci95": [
+              -1.722,
+              1.597
+            ],
+            "excludes_zero": false
+          }
+        },
+        "away_guard": {
+          "cover": {
+            "per_sd": 0.766,
+            "ci95": [
+              -0.868,
+              2.339
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.209,
+            "ci95": [
+              -0.15,
+              0.524
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 0.557,
+            "ci95": [
+              -1.124,
+              2.215
+            ],
+            "excludes_zero": false
+          }
+        },
+        "away_wing": {
+          "cover": {
+            "per_sd": -0.784,
+            "ci95": [
+              -2.297,
+              0.823
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.034,
+            "ci95": [
+              -0.253,
+              0.382
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.818,
+            "ci95": [
+              -2.434,
+              0.824
+            ],
+            "excludes_zero": false
+          }
+        },
+        "away_big": {
+          "cover": {
+            "per_sd": 0.081,
+            "ci95": [
+              -1.124,
+              1.245
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.294,
+            "ci95": [
+              -0.694,
+              0.102
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 0.375,
+            "ci95": [
+              -0.803,
+              1.483
+            ],
+            "excludes_zero": false
+          }
+        }
+      },
+      "permutation_p": {
+        "diff_guard": 0.6283,
+        "diff_wing": 0.5983,
+        "diff_big": 0.9143
+      }
+    },
+    "close": {
+      "games": 303,
+      "spread_sign_check_corr_with_model_margin": -0.867,
+      "home_cover_margin": -0.797,
+      "home_cover_rate": 0.4554,
+      "model_minus_line": -0.937,
+      "model_pick_hit": 0.5215,
+      "mae_line": 10.513,
+      "mae_model": 10.869,
+      "effects": {
+        "diff_guard": {
+          "cover": {
+            "per_sd": -0.233,
+            "ci95": [
+              -1.944,
+              1.53
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.085,
+            "ci95": [
+              -0.51,
+              0.323
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.148,
+            "ci95": [
+              -1.942,
+              1.592
+            ],
+            "excludes_zero": false
+          }
+        },
+        "diff_wing": {
+          "cover": {
+            "per_sd": 0.255,
+            "ci95": [
+              -1.402,
+              1.754
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.201,
+            "ci95": [
+              -0.523,
+              0.124
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 0.456,
+            "ci95": [
+              -1.299,
+              2.05
+            ],
+            "excludes_zero": false
+          }
+        },
+        "diff_big": {
+          "cover": {
+            "per_sd": -0.038,
+            "ci95": [
+              -1.478,
+              1.312
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.348,
+            "ci95": [
+              -0.093,
+              0.778
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.386,
+            "ci95": [
+              -1.95,
+              1.139
+            ],
+            "excludes_zero": false
+          }
+        },
+        "home_guard": {
+          "cover": {
+            "per_sd": 0.305,
+            "ci95": [
+              -1.398,
+              1.92
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.127,
+            "ci95": [
+              -0.61,
+              0.315
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 0.432,
+            "ci95": [
+              -1.295,
+              2.076
+            ],
+            "excludes_zero": false
+          }
+        },
+        "home_wing": {
+          "cover": {
+            "per_sd": -0.385,
+            "ci95": [
+              -1.801,
+              1.081
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.037,
+            "ci95": [
+              -0.423,
+              0.37
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.348,
+            "ci95": [
+              -1.909,
+              1.208
+            ],
+            "excludes_zero": false
+          }
+        },
+        "home_big": {
+          "cover": {
+            "per_sd": 0.092,
+            "ci95": [
+              -1.604,
+              1.641
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.203,
+            "ci95": [
+              -0.296,
+              0.69
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.111,
+            "ci95": [
+              -1.838,
+              1.659
+            ],
+            "excludes_zero": false
+          }
+        },
+        "away_guard": {
+          "cover": {
+            "per_sd": 0.616,
+            "ci95": [
+              -1.045,
+              2.106
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.005,
+            "ci95": [
+              -0.424,
+              0.392
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 0.62,
+            "ci95": [
+              -1.096,
+              2.181
+            ],
+            "excludes_zero": false
+          }
+        },
+        "away_wing": {
+          "cover": {
+            "per_sd": -0.685,
+            "ci95": [
+              -2.147,
+              0.781
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": 0.24,
+            "ci95": [
+              -0.081,
+              0.548
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": -0.925,
+            "ci95": [
+              -2.507,
+              0.626
+            ],
+            "excludes_zero": false
+          }
+        },
+        "away_big": {
+          "cover": {
+            "per_sd": 0.139,
+            "ci95": [
+              -0.926,
+              1.134
+            ],
+            "excludes_zero": false
+          },
+          "model_minus_line": {
+            "per_sd": -0.303,
+            "ci95": [
+              -0.697,
+              0.123
+            ],
+            "excludes_zero": false
+          },
+          "actual_minus_model": {
+            "per_sd": 0.442,
+            "ci95": [
+              -0.611,
+              1.446
+            ],
+            "excludes_zero": false
+          }
+        }
+      },
+      "permutation_p": {
+        "diff_guard": 0.7633,
+        "diff_wing": 0.7293,
+        "diff_big": 0.96
+      }
+    }
+  },
+  "profiles": {
+    "team_games": 606,
+    "league_share_mean": {
+      "guard": 0.3061,
+      "wing": 0.4314,
+      "big": 0.2624
+    },
+    "league_share_sd": {
+      "guard": 0.113,
+      "wing": 0.1163,
+      "big": 0.0925
+    },
+    "profile": {
+      "guard-heavy": {
+        "team_games": 236,
+        "win_rate": 0.4661,
+        "model_win_chance": 0.4849,
+        "median_margin": -2.0,
+        "median_margin_ci95": [
+          -4.0,
+          1.5124999999999886
+        ],
+        "model_median_margin": -0.52,
+        "median_total": 225.0,
+        "model_median_total": 226.82,
+        "median_margin_minus_model": -0.46,
+        "median_total_minus_model": -0.32
+      },
+      "wing-heavy": {
+        "team_games": 194,
+        "win_rate": 0.5412,
+        "model_win_chance": 0.5306,
+        "median_margin": 2.5,
+        "median_margin_ci95": [
+          -1.0,
+          5.0
+        ],
+        "model_median_margin": 1.6,
+        "median_total": 223.5,
+        "model_median_total": 225.58,
+        "median_margin_minus_model": 1.31,
+        "median_total_minus_model": -0.42
+      },
+      "big-heavy": {
+        "team_games": 176,
+        "win_rate": 0.5,
+        "model_win_chance": 0.4866,
+        "median_margin": 0.0,
+        "median_margin_ci95": [
+          -4.512499999999999,
+          4.0
+        ],
+        "model_median_margin": -0.52,
+        "median_total": 224.5,
+        "model_median_total": 228.35,
+        "median_margin_minus_model": -0.44,
+        "median_total_minus_model": 0.08
+      }
+    },
+    "terciles": {
+      "guard": {
+        "low": {
+          "team_games": 202,
+          "win_rate": 0.5347,
+          "model_win_chance": 0.5444,
+          "median_margin": 2.5,
+          "median_margin_ci95": [
+            -3.0,
+            5.0
+          ],
+          "model_median_margin": 1.96,
+          "median_total": 224.5,
+          "model_median_total": 227.89,
+          "median_margin_minus_model": -0.74,
+          "median_total_minus_model": -0.38
+        },
+        "mid": {
+          "team_games": 202,
+          "win_rate": 0.4653,
+          "model_win_chance": 0.4618,
+          "median_margin": -2.0,
+          "median_margin_ci95": [
+            -4.5,
+            2.0
+          ],
+          "model_median_margin": -2.05,
+          "median_total": 223.0,
+          "model_median_total": 225.01,
+          "median_margin_minus_model": 0.65,
+          "median_total_minus_model": -0.94
+        },
+        "high": {
+          "team_games": 202,
+          "win_rate": 0.5,
+          "model_win_chance": 0.4938,
+          "median_margin": 0.0,
+          "median_margin_ci95": [
+            -3.0,
+            4.0
+          ],
+          "model_median_margin": -0.13,
+          "median_total": 226.0,
+          "model_median_total": 226.87,
+          "median_margin_minus_model": -0.06,
+          "median_total_minus_model": 0.55
+        }
+      },
+      "wing": {
+        "low": {
+          "team_games": 202,
+          "win_rate": 0.5149,
+          "model_win_chance": 0.482,
+          "median_margin": 1.5,
+          "median_margin_ci95": [
+            -3.0,
+            4.5
+          ],
+          "model_median_margin": -1.24,
+          "median_total": 226.0,
+          "model_median_total": 227.54,
+          "median_margin_minus_model": 0.03,
+          "median_total_minus_model": 1.44
+        },
+        "mid": {
+          "team_games": 202,
+          "win_rate": 0.4406,
+          "model_win_chance": 0.4854,
+          "median_margin": -3.0,
+          "median_margin_ci95": [
+            -5.5,
+            1.0
+          ],
+          "model_median_margin": -0.34,
+          "median_total": 223.0,
+          "model_median_total": 226.22,
+          "median_margin_minus_model": -1.41,
+          "median_total_minus_model": -2.95
+        },
+        "high": {
+          "team_games": 202,
+          "win_rate": 0.5446,
+          "model_win_chance": 0.5326,
+          "median_margin": 3.0,
+          "median_margin_ci95": [
+            -1.0,
+            5.0
+          ],
+          "model_median_margin": 1.72,
+          "median_total": 224.0,
+          "model_median_total": 225.64,
+          "median_margin_minus_model": 1.31,
+          "median_total_minus_model": -0.27
+        }
+      },
+      "big": {
+        "low": {
+          "team_games": 202,
+          "win_rate": 0.4851,
+          "model_win_chance": 0.4909,
+          "median_margin": -1.0,
+          "median_margin_ci95": [
+            -3.0,
+            3.0
+          ],
+          "model_median_margin": -1.23,
+          "median_total": 225.0,
+          "model_median_total": 225.64,
+          "median_margin_minus_model": -0.07,
+          "median_total_minus_model": 0.55
+        },
+        "mid": {
+          "team_games": 202,
+          "win_rate": 0.5099,
+          "model_win_chance": 0.5127,
+          "median_margin": 1.0,
+          "median_margin_ci95": [
+            -4.0,
+            4.0
+          ],
+          "model_median_margin": 0.97,
+          "median_total": 224.0,
+          "model_median_total": 226.87,
+          "median_margin_minus_model": 0.0,
+          "median_total_minus_model": -0.35
+        },
+        "high": {
+          "team_games": 202,
+          "win_rate": 0.505,
+          "model_win_chance": 0.4965,
+          "median_margin": 1.0,
+          "median_margin_ci95": [
+            -4.0,
+            4.0
+          ],
+          "model_median_margin": -0.07,
+          "median_total": 224.0,
+          "model_median_total": 227.83,
+          "median_margin_minus_model": 0.02,
+          "median_total_minus_model": -0.46
+        }
+      }
+    },
+    "favourite_underdog": {
+      "favourite_guard-heavy": {
+        "team_games": 112,
+        "win_rate": 0.6429,
+        "model_win_chance": 0.6646
+      },
+      "favourite_wing-heavy": {
+        "team_games": 109,
+        "win_rate": 0.6697,
+        "model_win_chance": 0.684
+      },
+      "favourite_big-heavy": {
+        "team_games": 82,
+        "win_rate": 0.7073,
+        "model_win_chance": 0.6619
+      },
+      "underdog_guard-heavy": {
+        "team_games": 124,
+        "win_rate": 0.3065,
+        "model_win_chance": 0.3225
+      },
+      "underdog_wing-heavy": {
+        "team_games": 85,
+        "win_rate": 0.3765,
+        "model_win_chance": 0.3339
+      },
+      "underdog_big-heavy": {
+        "team_games": 94,
+        "win_rate": 0.3191,
+        "model_win_chance": 0.3336
+      }
+    },
+    "tests": {
+      "kruskal_p_margin": 0.1356,
+      "kruskal_p_margin_minus_model": 0.6952,
+      "kruskal_p_total": 0.3737,
+      "kruskal_p_total_minus_model": 0.7267,
+      "permutation_p_win_minus_model": 0.743
+    }
+  }
+}

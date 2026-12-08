@@ -1,0 +1,14970 @@
+{
+"BKN": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"UTA": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"OKC": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"HOU": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"NYK": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"NOP": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"IND": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"DAL": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"WAS": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"LAC": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"CLE": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"POR": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"LAL": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"ATL": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"PHX": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"MIL": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"GSW": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"ORL": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"SAS": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"MIA": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"DET": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"PHI": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"TOR": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"CHA": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"CHI": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"MEM": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"DEN": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"BOS": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"SAC": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"MIN": {
+"position": "DEF",
+"fantasy_positions": [
+"DEF"
+]
+},
+"1000": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1001": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1002": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1003": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1004": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1005": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1006": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1007": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1008": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1009": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1010": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1011": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1012": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1013": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1014": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1015": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1016": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1017": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1018": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1019": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1020": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1021": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1022": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1023": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1024": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1025": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1026": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1027": {
+"position": "SF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"1028": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1029": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1030": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1031": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1032": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1033": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1034": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1035": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1036": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1037": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1038": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1039": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1040": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1041": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1042": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1043": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1044": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1045": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1046": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1047": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1048": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1049": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1050": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1051": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1052": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1053": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1054": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1055": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1056": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1057": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1058": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1059": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1060": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1061": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1062": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1063": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1064": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1065": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1066": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1067": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1068": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1069": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1070": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1071": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1072": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1073": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1074": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1075": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1076": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1077": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1078": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1079": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1080": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1081": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1082": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1083": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1084": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1085": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1086": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1087": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1088": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1089": {
+"position": "SF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"1090": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1091": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1092": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1093": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1094": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1095": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1096": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1097": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1098": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1099": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1100": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1101": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1102": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1103": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1104": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"1105": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1106": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1107": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1108": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1109": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1110": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1111": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1112": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1113": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"1114": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1115": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1116": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1117": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1118": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1119": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1120": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1121": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1122": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1123": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1124": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1125": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1126": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1127": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1128": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1129": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1130": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1131": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1132": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1133": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1134": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1135": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1136": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1137": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1138": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1139": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1140": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1141": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1142": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1143": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1144": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1145": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1146": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1147": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1148": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1149": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"1150": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1151": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1152": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1153": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1154": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1155": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1156": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1157": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1158": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1159": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1160": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1161": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1162": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1163": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1164": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1165": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1166": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1167": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1168": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1169": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1170": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1171": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1172": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1173": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1174": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1175": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1176": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1177": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1178": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1179": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1180": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1181": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1182": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1183": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1184": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1185": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1186": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1187": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1188": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1189": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1190": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1191": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1192": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1193": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1194": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1195": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1196": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1197": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1198": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1199": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"PG",
+"SF",
+"SG"
+]
+},
+"1200": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1201": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1202": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1203": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1204": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1205": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1206": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1207": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1208": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1209": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1210": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1211": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1212": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1213": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1214": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1215": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1216": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1217": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1218": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1219": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1220": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1221": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1222": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1223": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1224": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1225": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1226": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1227": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1228": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1229": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1230": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1231": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1232": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1233": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1234": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1235": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1236": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1237": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1238": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1239": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1240": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1241": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1242": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1243": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1244": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1245": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1246": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1247": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1248": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1249": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1250": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1251": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1252": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1253": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1254": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1255": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1256": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1257": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1258": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1259": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1260": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1261": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1262": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1263": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1264": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1265": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1266": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1267": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1268": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1269": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1270": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1271": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1272": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1273": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1274": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1275": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1276": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1277": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1278": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1279": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1280": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1281": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1282": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1283": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1284": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1285": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1286": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1287": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1288": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1289": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1290": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1291": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1292": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1293": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1294": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1295": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1296": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1297": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1298": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1299": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1300": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1301": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1302": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1303": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1304": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1305": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1306": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1307": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1308": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1309": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1310": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1311": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1312": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1313": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1314": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1315": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1316": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1317": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1318": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1319": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1320": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1321": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1322": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1323": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1324": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1325": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1326": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1327": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1328": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1329": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1330": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1331": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1332": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1333": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1334": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1335": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1336": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1337": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1338": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1339": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1340": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1341": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1342": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1343": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1344": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1345": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1346": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1347": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1348": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1349": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1350": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1351": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"1352": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1353": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1354": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1355": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1356": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1357": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1358": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1359": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1360": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1361": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1362": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"PG",
+"SF"
+]
+},
+"1363": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1364": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1365": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1366": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1367": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1368": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1369": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1370": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1371": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1372": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1373": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1374": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1375": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1376": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1377": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1378": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1379": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1380": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1381": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1382": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1383": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1384": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1385": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1386": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1387": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1388": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1389": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1390": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1391": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1392": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1393": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1394": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1395": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1396": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1397": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1398": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1399": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1400": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1401": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1402": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1403": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1404": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1405": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1406": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1407": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1408": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1409": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1410": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1411": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1412": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1413": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1414": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1415": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1416": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1417": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1418": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1419": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1420": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1421": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1422": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1423": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1424": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1425": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1426": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1427": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1428": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1429": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1430": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1431": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1432": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1433": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1434": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1435": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1436": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1437": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1438": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1439": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1440": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1441": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1442": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1443": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1444": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1445": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1446": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1447": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1448": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1449": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1450": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1451": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1452": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1453": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1454": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1455": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1456": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1457": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1458": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1459": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1460": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1461": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1462": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1463": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1464": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1465": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1466": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1467": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1468": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1469": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1470": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1471": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1472": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1473": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1474": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1475": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1476": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1477": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1478": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1479": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1480": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1481": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1482": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1483": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1484": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1485": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1486": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1487": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1488": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1489": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1490": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1491": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1492": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1493": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1494": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1495": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1496": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1497": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1498": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1499": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1500": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1501": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1502": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1503": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1504": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1505": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1506": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1507": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1508": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1509": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1510": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1511": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1512": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1513": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1514": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1515": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1516": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1517": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1518": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1519": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1520": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1521": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1522": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1523": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1524": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1525": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1526": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1527": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1528": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1529": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1530": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1531": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1532": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1533": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1534": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1535": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1536": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1537": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1538": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1539": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1540": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1541": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1542": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1543": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1544": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1545": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1546": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1547": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1548": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1549": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1550": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1551": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1552": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1553": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1554": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1555": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1556": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1557": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1558": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1559": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1560": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1561": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1562": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1563": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1564": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1565": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"1566": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"1567": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1568": {
+"position": "SF",
+"fantasy_positions": [
+"C",
+"SF"
+]
+},
+"1569": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1570": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1571": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1572": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1573": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1574": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1575": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1576": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1577": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"1578": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1579": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1580": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1581": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1582": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1583": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1584": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1585": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1586": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1587": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1588": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1589": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1590": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1591": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1592": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1593": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1594": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1595": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1596": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1597": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1598": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1599": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"1600": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1601": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1602": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1603": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1604": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1605": {
+"position": "SF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"1606": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1607": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1608": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1609": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1610": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1611": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1612": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1613": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1614": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1615": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1616": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1617": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1618": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1619": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1620": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1621": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1622": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1623": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1624": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1625": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1626": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1627": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1628": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1629": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1630": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1631": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1632": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1633": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1634": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1635": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1636": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1637": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1638": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1639": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1640": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1641": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1642": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1643": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1644": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1645": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1646": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1647": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1648": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1649": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1650": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1651": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1652": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1653": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"1654": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1655": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1656": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1657": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1658": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1659": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"1660": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1661": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1662": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1663": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1664": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1665": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1666": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1667": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1668": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1669": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1670": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1671": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1672": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1673": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1674": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1675": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1676": {
+"position": "PG",
+"fantasy_positions": [
+"PF",
+"PG"
+]
+},
+"1677": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1678": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1679": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1680": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1681": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1682": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1683": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1684": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1685": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1686": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1687": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1688": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1689": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1690": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1691": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1692": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1693": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1694": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1695": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1696": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1697": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1698": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1699": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1700": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1701": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1702": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1703": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1704": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1705": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1706": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1707": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"1708": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1709": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1710": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1711": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1712": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1713": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1714": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"1715": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1716": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1717": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1718": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1719": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1720": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1721": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1722": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1723": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1724": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1725": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1726": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1727": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1728": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1729": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1730": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1731": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1732": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1733": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1734": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1735": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1736": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1737": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1738": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1739": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1740": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1741": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1742": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1743": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1744": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1745": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1746": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1747": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1748": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1749": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1750": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1751": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1752": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1753": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1754": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1755": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1756": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1757": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1758": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1759": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1760": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1761": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1762": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1763": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1764": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1765": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1766": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1767": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1768": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1769": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1770": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1771": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1772": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1773": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1774": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1775": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1776": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1777": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1778": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1779": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1780": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1781": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1782": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1783": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1784": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1785": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1786": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1787": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1788": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1789": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1790": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1791": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1792": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1793": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1794": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1795": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1796": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1797": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1798": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1799": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1800": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1801": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1802": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1803": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1804": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1805": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1806": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1807": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1808": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1809": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1810": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1811": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1812": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1813": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1814": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1815": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1816": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1817": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1818": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1819": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1820": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1821": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1822": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1823": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"1824": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1825": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1826": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1827": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1828": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1829": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1830": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1831": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1832": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1833": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1834": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1835": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1836": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1837": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"1838": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1839": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1840": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1841": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1842": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1843": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1844": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1845": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1846": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1847": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1848": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1849": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1850": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1851": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1852": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1853": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1854": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1855": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1856": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1857": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1858": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1859": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF"
+]
+},
+"1860": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1861": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1862": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"1863": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1864": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1865": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1866": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1867": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1868": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1869": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1870": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1871": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1872": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1873": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1874": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1875": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1876": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1877": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1878": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1879": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1880": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1881": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1882": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1883": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1884": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1885": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1886": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1887": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1888": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1889": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1890": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1891": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1892": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1893": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1894": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1895": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1896": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1897": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1898": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1899": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1900": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"1901": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1902": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1903": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1904": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1905": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1906": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1907": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1908": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1909": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1910": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1911": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1912": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1913": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1914": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1915": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1916": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1917": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1918": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1919": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1920": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1921": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1922": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1923": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1924": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1925": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1926": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1927": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1928": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1929": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1930": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1931": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1932": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1933": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1934": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1935": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1936": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1937": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1938": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1939": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1940": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1941": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1942": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1943": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1944": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1945": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1946": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1947": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1948": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1949": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1950": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1951": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1952": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"1953": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1954": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1955": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1956": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1957": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1958": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1959": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1960": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1961": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1962": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1963": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1964": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1965": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1966": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1967": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1968": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1969": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1970": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1971": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1972": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1973": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1974": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1975": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1976": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1977": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"1978": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1979": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1980": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1981": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF"
+]
+},
+"1982": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1983": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1984": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"1985": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"1986": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1987": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"1988": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"1989": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1990": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"1991": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1992": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"1993": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1994": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1995": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1996": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1997": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"1998": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"1999": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2000": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2001": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2002": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2003": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2004": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2005": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2006": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2007": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2008": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2009": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2010": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2011": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"2012": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2013": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2014": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2015": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2016": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"2017": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2018": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2019": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2020": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2021": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2022": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2023": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2024": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2025": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2026": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2027": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2028": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2029": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2030": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2031": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2032": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2033": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2034": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2035": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2036": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2037": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2038": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2039": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2040": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2041": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2042": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2043": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2044": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2045": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2046": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2047": {
+"position": "SF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2048": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2049": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2050": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2051": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2052": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2053": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2054": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2055": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2056": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2057": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2058": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2059": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2060": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2061": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2062": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2063": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2064": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2065": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2066": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2067": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2068": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2069": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2070": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2071": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2072": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2073": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2074": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2075": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2076": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2077": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2078": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2079": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2080": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2081": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2082": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2083": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2084": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2085": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2086": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2087": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2088": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2089": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2090": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2091": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2092": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2093": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2094": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2095": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2096": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2097": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2098": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2099": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2100": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2101": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2102": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2103": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2104": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2105": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2106": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2107": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2108": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2109": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2110": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2111": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2112": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2113": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2114": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2115": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"2116": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2117": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2118": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2119": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2120": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2121": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2122": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2123": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2124": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2125": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2126": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2127": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2128": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2129": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2130": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"2131": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2132": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2133": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2134": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2135": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2136": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2137": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2138": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"PG",
+"SF",
+"SG"
+]
+},
+"2139": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2140": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2141": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2142": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2143": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2144": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2145": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2146": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2147": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2148": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2149": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2150": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2151": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2152": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2153": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2154": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2155": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2156": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2157": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2158": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2159": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2160": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2161": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2162": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2163": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2164": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2165": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2166": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2167": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2168": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2169": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2170": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2171": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2172": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2173": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2174": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2175": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2176": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2177": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2178": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2179": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2180": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2181": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2182": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2183": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2184": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2185": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2186": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2187": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2188": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2189": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2190": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2191": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2192": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2193": {
+"position": "PF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2194": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2195": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2196": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2197": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2198": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2199": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2200": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2201": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2202": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2203": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2204": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"PG",
+"SF",
+"SG"
+]
+},
+"2205": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2206": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2207": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2208": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2209": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2210": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2211": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2212": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2213": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2214": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2215": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2216": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2217": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2218": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2219": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2220": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2221": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2222": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2223": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2224": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2225": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2226": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2227": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2228": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2229": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2230": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2231": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2232": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2233": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2234": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2235": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2236": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2237": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2238": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2239": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2240": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2241": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2242": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2243": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2244": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2245": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2246": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2247": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2248": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2249": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2250": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2251": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2252": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2253": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2254": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2255": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2256": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2257": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2258": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2259": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2260": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2261": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2262": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2263": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2264": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2265": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2266": {
+"position": "PF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2267": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2268": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2269": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2270": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2271": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2272": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2273": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2274": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"2275": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2276": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2277": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2278": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2279": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2280": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2281": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2282": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2283": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2284": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2285": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2286": {
+"position": "PF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2287": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2288": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2289": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2290": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2291": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2292": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2293": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2294": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2295": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2296": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2297": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2298": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2299": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2300": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2301": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2302": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2303": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2304": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2305": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2306": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2307": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2308": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2309": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2310": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2311": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2312": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2313": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2314": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2315": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2316": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2317": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2318": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2319": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2320": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2321": {
+"position": "SF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2322": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2323": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2324": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2325": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2326": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2327": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2328": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2329": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2330": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2331": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2332": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2333": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2334": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2335": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2336": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2337": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2338": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2339": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2340": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2341": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2342": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2343": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2344": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2345": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2346": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"2347": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2348": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"2349": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2350": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2351": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2352": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2353": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2354": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2355": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2356": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2357": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2358": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2359": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2360": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2361": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2362": {
+"position": "SF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2363": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2364": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2365": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2366": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2367": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2368": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2369": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2370": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2371": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2372": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2373": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2374": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2375": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2376": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2377": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2378": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2379": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2380": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2381": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2382": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2383": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2384": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2385": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2386": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2387": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2388": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2389": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2390": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2391": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2392": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2393": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2394": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2395": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2396": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2397": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2398": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2399": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2400": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2401": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2402": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2403": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2404": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2405": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2406": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2407": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2408": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2409": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2410": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2411": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2412": {
+"position": "PF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2413": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2414": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2415": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2416": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2417": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2418": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2419": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2420": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2421": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2422": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2423": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2424": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2425": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2426": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2427": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2428": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2429": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2430": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2431": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2432": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2433": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2434": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2435": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2436": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2437": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2438": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2439": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2440": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2441": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2442": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2443": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2444": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2445": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2446": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2447": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2448": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2449": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2450": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2451": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2452": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2453": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2454": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2455": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2456": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2457": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2458": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2459": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2460": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2461": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2462": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2463": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2464": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2465": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2466": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2467": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2468": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2469": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2470": {
+"position": null,
+"fantasy_positions": []
+},
+"2471": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2472": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2473": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2474": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2475": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2476": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2477": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2478": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2479": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2480": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2481": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2482": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2483": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2484": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2485": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2486": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2487": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2488": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2489": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2490": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2491": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2492": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2493": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2494": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2495": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2496": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2497": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2498": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2499": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2500": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2501": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2502": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2503": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2504": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2505": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2506": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2507": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2508": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2509": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2510": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2511": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2512": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2513": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2514": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2515": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2516": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2517": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2518": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2519": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2520": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2521": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2522": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2523": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2524": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2525": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2526": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2527": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2528": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2529": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2530": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2531": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2532": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2533": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2534": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2535": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2536": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2537": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2538": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2539": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2540": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2541": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2542": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2543": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2544": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2545": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2546": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2547": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2548": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2549": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2550": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2551": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2552": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2553": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2554": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2555": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2556": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2557": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2558": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2559": {
+"position": null,
+"fantasy_positions": []
+},
+"2560": {
+"position": null,
+"fantasy_positions": []
+},
+"2561": {
+"position": "SG",
+"fantasy_positions": [
+"SG"
+]
+},
+"2562": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2563": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2564": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2565": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2566": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2567": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2568": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2569": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2570": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2571": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2572": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2573": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2574": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2575": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2576": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2577": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2578": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2579": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2580": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2581": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2582": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2583": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2584": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2585": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2586": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2587": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2588": {
+"position": null,
+"fantasy_positions": []
+},
+"2589": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2590": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2591": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2592": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2593": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2594": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2595": {
+"position": null,
+"fantasy_positions": []
+},
+"2596": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2597": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2598": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2599": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2600": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2601": {
+"position": null,
+"fantasy_positions": []
+},
+"2602": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2603": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2604": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2605": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2606": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2607": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2608": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2609": {
+"position": null,
+"fantasy_positions": []
+},
+"2610": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2611": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2612": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2613": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2614": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2615": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2616": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2617": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2618": {
+"position": "SF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2619": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2620": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2621": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2622": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SG"
+]
+},
+"2623": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2624": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2625": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2626": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2627": {
+"position": "SF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2628": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2629": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2630": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2631": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2632": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2633": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2634": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2635": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2636": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2637": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2638": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2639": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2640": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2641": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2642": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2643": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2644": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2645": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2646": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2647": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2648": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2649": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2650": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2651": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2652": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2653": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2654": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2655": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2656": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2657": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2658": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2659": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2660": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2661": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2662": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2663": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2664": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2665": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2666": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2667": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2668": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2669": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2670": {
+"position": "PF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2671": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2672": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2673": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2674": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2675": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2676": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2677": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2678": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2679": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2680": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2681": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2682": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2683": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2684": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2685": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2686": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2687": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2688": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2689": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2690": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2691": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2692": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2693": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2694": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2695": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2696": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2697": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2698": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2699": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2700": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2701": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2702": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2703": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2704": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2705": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2706": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2707": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2708": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2709": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2710": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2711": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2712": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2713": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2714": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2715": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2716": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2717": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2718": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2719": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2720": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2721": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2722": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2723": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2724": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2725": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2726": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2727": {
+"position": "SF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2728": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2729": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2730": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2731": {
+"position": null,
+"fantasy_positions": []
+},
+"2732": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2733": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2734": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2735": {
+"position": null,
+"fantasy_positions": []
+},
+"2736": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2737": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2738": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2739": {
+"position": null,
+"fantasy_positions": []
+},
+"2740": {
+"position": null,
+"fantasy_positions": []
+},
+"2741": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2742": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2743": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2744": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2745": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2746": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2747": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2748": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2749": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2750": {
+"position": null,
+"fantasy_positions": []
+},
+"2751": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2752": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2753": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2754": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2755": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2756": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2757": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2758": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2759": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2760": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2761": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2762": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2763": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2764": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2765": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2766": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2767": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2768": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"2769": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2770": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2771": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2772": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2773": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2774": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2775": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2776": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2777": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2778": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2779": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2780": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2781": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2782": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2783": {
+"position": null,
+"fantasy_positions": []
+},
+"2784": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2785": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2786": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2787": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2788": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2789": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2790": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2791": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2792": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2793": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2794": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2795": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2796": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2797": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2798": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2799": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2800": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2801": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2802": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2803": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2804": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2805": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2806": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2807": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"2808": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2809": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2810": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2811": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2812": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2813": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2814": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2815": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2816": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2817": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2818": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2819": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2820": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2821": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2822": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2823": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2824": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2825": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2826": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2827": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2828": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2829": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2830": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2831": {
+"position": "SF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"2832": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2833": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2834": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2835": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2836": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2837": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2838": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"2839": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2840": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2841": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2842": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2843": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2844": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2845": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2846": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2847": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2848": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2849": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2850": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2851": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2852": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2853": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2854": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"2855": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2856": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2857": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2858": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"2859": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2860": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"2861": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2862": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2863": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"2864": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2865": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2866": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2867": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"2868": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2869": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"2870": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2871": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"2872": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4733": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4734": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"4735": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4736": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4737": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4738": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4739": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"4740": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4741": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4742": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"4743": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"4744": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4745": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4746": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"4747": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4748": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4749": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4750": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4751": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4752": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4753": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4754": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4755": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4756": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4757": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"4758": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4759": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4760": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4761": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4762": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4763": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4764": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4765": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4766": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4767": {
+"position": "SF",
+"fantasy_positions": [
+"PF"
+]
+},
+"4768": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4769": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4770": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4771": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4772": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4773": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4774": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4775": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4776": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4777": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4778": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4779": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4780": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4781": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4782": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4783": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4784": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4785": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4786": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4787": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"4788": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4789": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4790": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4791": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"4792": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4793": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4794": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4795": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4796": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4797": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4798": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4799": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4800": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4801": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4802": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4803": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4804": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4805": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4806": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4807": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4808": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4809": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"4810": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4811": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4812": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4813": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4814": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4815": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4816": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4817": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4818": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4819": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4820": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4821": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4822": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4823": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4824": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4825": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4826": {
+"position": "SG",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"4827": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4828": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4829": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4830": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4831": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4832": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4833": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4834": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4835": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4836": {
+"position": "SF",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4837": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4838": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"4839": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4840": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4841": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4842": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4843": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4844": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4845": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4846": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4847": {
+"position": "PF",
+"fantasy_positions": [
+"PF"
+]
+},
+"4848": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4849": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4850": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4851": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4852": {
+"position": "PG",
+"fantasy_positions": [
+"PG"
+]
+},
+"4853": {
+"position": "SG",
+"fantasy_positions": [
+"SF",
+"SG"
+]
+},
+"4854": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"4855": {
+"position": "SF",
+"fantasy_positions": [
+"SF"
+]
+},
+"4856": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4857": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4858": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4859": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4860": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4861": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4862": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4863": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4864": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4865": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4866": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"4867": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4868": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4869": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4870": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4871": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4872": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4873": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4874": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4875": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4876": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4877": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4878": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4879": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4880": {
+"position": "PF",
+"fantasy_positions": [
+"C",
+"PF",
+"SF"
+]
+},
+"4881": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4882": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4883": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4884": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4885": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4886": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4887": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4888": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4889": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4890": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4891": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4892": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4893": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4894": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4895": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4896": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4897": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4898": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4899": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4900": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4901": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4902": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4903": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4904": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4905": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4906": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4907": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4908": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4909": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4910": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4911": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4912": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4913": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4914": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4915": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4916": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4917": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4918": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4919": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4920": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4921": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4922": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4923": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF",
+"SG"
+]
+},
+"4924": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4925": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4926": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4927": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4928": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4929": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4930": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4931": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4932": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4933": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4934": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4935": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4936": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4937": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4938": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4939": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4940": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4941": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4942": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4943": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4944": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4945": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4946": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4947": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4948": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4949": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4950": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4951": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4952": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4953": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4954": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4955": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4956": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4957": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4958": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4959": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4960": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4961": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4962": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4963": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4964": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4965": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4966": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4967": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4968": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4969": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4970": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4971": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4972": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4973": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4974": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4975": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4976": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4977": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4978": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4979": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4980": {
+"position": "C",
+"fantasy_positions": [
+"C"
+]
+},
+"4981": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4982": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4983": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4984": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4985": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4986": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4987": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4988": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4989": {
+"position": "C",
+"fantasy_positions": [
+"C",
+"PF"
+]
+},
+"4990": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4991": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4992": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"4993": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4994": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4995": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4996": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4997": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"4998": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"4999": {
+"position": "SG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"5000": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"5001": {
+"position": "PF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+},
+"5002": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"5003": {
+"position": "SF",
+"fantasy_positions": [
+"PG",
+"SF",
+"SG"
+]
+},
+"5004": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"5005": {
+"position": "PG",
+"fantasy_positions": [
+"PG",
+"SG"
+]
+},
+"5006": {
+"position": "SF",
+"fantasy_positions": [
+"PF",
+"SF"
+]
+}
+}
