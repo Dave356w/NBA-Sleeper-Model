@@ -12,6 +12,8 @@ from .pipeline import build_variants, confidence_history, frozen_final, grade_va
 from .projections import aggregate, eligible_stages
 from .sources import espn_quotes, parse_schedule
 
+CONFIDENCE_FIT_RTOL = 1e-6
+
 
 def matches(actual, expected):
     if isinstance(expected, dict):
@@ -94,12 +96,17 @@ def replay_fits(root, records, versions):
         manifest = [dict(o, age=len(obs) - 1 - i, weight=float(w[i])) for i, o in enumerate(obs)]
         check(v, "confidence training history", v["manifest"], manifest)
         params, statuses, _ = fit_parameters(obs, previous["params"], cfg)
-        # Optimizers across supported SciPy builds can differ by a few parts in 1e8.
-        if v["params"].keys() != params.keys() or any(
-            not math.isclose(v["params"][k], value, rel_tol=5e-8, abs_tol=1e-12)
-            for k, value in params.items()
-        ):
+        # The optimizer's result depends slightly on the CPU and SciPy build: refits on GitHub
+        # runners have drifted past 5e-8 relative (owner update, 8 December 2026). 1e-6 still
+        # rejects any change that matters (wp_a near 15 may move by at most 1.5e-5).
+        if v["params"].keys() != params.keys():
             raise ValueError(f"{v['id']}: confidence fit differs from cutoff replay")
+        for k, value in params.items():
+            if not math.isclose(v["params"][k], value, rel_tol=CONFIDENCE_FIT_RTOL, abs_tol=1e-12):
+                raise ValueError(
+                    f"{v['id']}: confidence fit differs from cutoff replay "
+                    f"({k}: recorded {v['params'][k]!r}, replayed {value!r})"
+                )
         original_obs = [
             {k: value for k, value in row.items() if k not in ("age", "weight")} for row in v["manifest"]
         ]
