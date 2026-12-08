@@ -602,7 +602,11 @@ def test_cutoff_replay_refits_confidence_from_independent_history(root, config):
     refit(root, config, now=dt("2026-11-08T13:00:00Z"))
     records = Ledger(root).records()
     version = next(r for r in records if r["kind"] == "calibration")
-    version["params"]["wp_a"] += 0.25
+    original = version["params"]["wp_a"]
+    # Optimizer drift between CPUs and SciPy builds stays within tolerance.
+    version["params"]["wp_a"] = original * (1 + 5e-7)
+    replay_ledger(root, records)
+    version["params"]["wp_a"] = original + 0.25
     with pytest.raises(ValueError, match="confidence fit"):
         replay_ledger(root, records)
     version["manifest"][0]["verified_at"] = "2026-11-09T00:00:00Z"
