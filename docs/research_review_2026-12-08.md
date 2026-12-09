@@ -244,3 +244,94 @@ projection and the team terms. Close this line of research.
   - the model's total slope against the market's.
 - The NBA Cup favorite margin, after next season's group stage.
 - Eastbound travel and the big-share over lean on totals. Both are weak; recheck with more data.
+
+## Addendum, 9 December 2026: defense and concentration
+
+These are follow-up owner questions on the same data and conventions. The 2026–27 parts are
+reproduced by the scripts named below, which read the inputs pinned for section 4 and write text
+output to `research/output/`. The 2025–26 parts used the uncommitted hindsight Sleeper archive.
+
+### 5.1 Does a team's defense vary with the opponent's G/W/B profile?
+
+No. This is 2026–27 only (`research/gwb_defense_profile_diagnostic.py`, 606 team-games, about 20
+per team).
+
+| Opponent share | Spread of team effects vs noise (per SD) | Permutation p |
+|---|---|---|
+| Guard | 2.8 vs 2.9 | 0.46 |
+| Wing | 3.0 vs 2.9 | 0.18 |
+| Big | 2.6 vs 2.9 | 0.76 |
+
+- Each team's sensitivity is unstable between halves of its games: correlations of −0.14 to
+  +0.17, against a noise band of about ±0.36.
+- A walk-forward team × profile adjustment worsens team-points MAE at every shrinkage, by up to
+  +0.19 points.
+
+### 5.2 G/W/B defense terms instead of the single defense term
+
+Worse. This is 2026–27 only (`research/gwb_defense_fit_replay.py`): defense switched off, then
+refitted walk-forward per team with a 25-day decay, scored on 243 games after a warm-up.
+
+| Version | Log loss | Margin MAE |
+|---|---|---|
+| Production | 0.6215 | 11.03 |
+| No defense term | 0.6195 | 10.97 |
+| One number per team, n0 = 40 | 0.6227 | 10.99 |
+| G/W/B, n0 = 20 | 0.6437 | 11.24 |
+| G/W/B, n0 = 40 | 0.6314 | 11.09 |
+
+- G/W/B is significantly worse than production at every prior strength.
+- Against one percentage per team at the same prior, the split costs +0.009 to +0.031 in log loss.
+- A team's guard, wing and big terms correlate at +0.4 to +0.6, so the split mostly adds noise.
+
+### 5.3 Top-heavy vs balanced offenses
+
+No signal across seasons (`research/top_heavy_diagnostic.py` for 2026–27). Concentration is each
+team's top-1, top-3 or top-5 share of Sleeper projected points, controlling for both teams'
+projected points.
+
+| Per 1 SD of top-1 share | 2026–27 | 2025–26 |
+|---|---|---|
+| Own points vs model | **−1.07** | −0.21 |
+| Cover vs closing spread | **−1.26** | +0.01 |
+| Game total vs model | **−1.45** | −0.74 |
+
+Bold figures have 95% ranges that exclude zero.
+
+- This season top-heavy teams fell short of the model and the closing spread, but none of it
+  repeats last season.
+- Walk-forward margin corrections from the top-3 share difference:
+  - 2026–27: log loss +0.013 [+0.000, +0.026], worse.
+  - 2025–26: within ±0.0005 of production.
+- Backing the more balanced team against the closing spread:
+  - 2026–27: hit 54–62%, but the rule was chosen in-sample.
+  - 2025–26: the same rule fixed in advance hit 48–52%, below the 52.4% break-even.
+
+### 5.4 Weighting the opponent's defense term by the offense's concentration
+
+No. `research/defense_concentration_weight_replay.py` covers 2026–27; tercile cut points come
+from 2025–26.
+
+**Realized weight on the defense term** (1 means production applies it at the right size):
+
+| | 2025–26 | 2026–27 |
+|---|---|---|
+| All teams | 1.06 [0.62, 1.48] | 0.25 [−0.78, 1.24] |
+| Change per SD more top-heavy | +0.03 [−0.29, +0.39] | +0.75 [+0.09, +1.54] |
+| Balanced / middle / top-heavy | 0.81 / 1.09 / 1.25 | −0.65 / 0.03 / 1.28 |
+
+Top-heavy offenses respond at least as much as balanced ones, the opposite of the hypothesis that
+they need less of the adjustment.
+
+**Less for top-heavy offenses:**
+- Top-heavy 0, middle 0.5, balanced 1 worsens 2025–26 log loss by +0.0038 (significant).
+- In 2026–27 it gains no more than shrinking every team's defense term by half.
+
+**More for top-heavy offenses:**
+- Tercile weights of 1.25 to 2.0 are within ±0.002 in log loss in both seasons.
+- Smooth versions worsen 2025–26 margins by +0.025 to +0.080 (significant).
+- Learning the slope on 2025–26 (+0.029 per SD) and applying it to 2026–27 changes log loss by
+  −0.0001.
+
+**Conclusion:** keep one defense term per team, applied in full to every offense. Concentration
+and position structure don't refine it.

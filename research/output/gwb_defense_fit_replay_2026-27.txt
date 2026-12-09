@@ -1,0 +1,35 @@
+games 303
+
+evaluated on 243 games (first fifth of the season left out as warm-up for every variant); offense terms, global and venue kept in all
+variant                                              log loss margin MAE total MAE team pts MAE
+PRODUCTION (fitted defense term, prior 20)             0.6215     11.027    14.635             
+no defense term                                        0.6195     10.966    14.637        9.290
+additive (one number, like production) n0=5            0.6502     11.324    14.889        9.449
+additive (one number, like production) n0=20           0.6272     11.040    14.643        9.317
+additive (one number, like production) n0=40           0.6227     10.994    14.614        9.299
+scalar x opponent projected points n0=5                0.6506     11.324    14.872        9.442
+scalar x opponent projected points n0=20               0.6274     11.041    14.631        9.317
+scalar x opponent projected points n0=40               0.6229     10.994    14.606        9.299
+G/W/B: per guard/wing/big projected point n0=5         0.6811     11.637    15.172        9.644
+G/W/B: per guard/wing/big projected point n0=20        0.6437     11.235    14.783        9.408
+G/W/B: per guard/wing/big projected point n0=40        0.6314     11.092    14.658        9.341
+
+changes vs PRODUCTION (negative = better), 95% slate bootstrap
+   additive (one number, like production)   n0= 5  log loss +0.0286 [+0.0106,+0.0492]*  margin +0.2974 [+0.1117,+0.4969]*  total +0.2542 [+0.0047,+0.4920]*
+   additive (one number, like production)   n0=20  log loss +0.0056 [+0.0009,+0.0113]*  margin +0.0135 [-0.0175,+0.0435]  total +0.0084 [-0.0492,+0.0694]
+   additive (one number, like production)   n0=40  log loss +0.0012 [-0.0049,+0.0082]  margin -0.0327 [-0.1073,+0.0450]  total -0.0211 [-0.1205,+0.0767]
+   scalar x opponent projected points       n0= 5  log loss +0.0291 [+0.0103,+0.0500]*  margin +0.2973 [+0.1113,+0.4996]*  total +0.2367 [-0.0011,+0.4654]
+   scalar x opponent projected points       n0=20  log loss +0.0059 [+0.0009,+0.0117]*  margin +0.0145 [-0.0210,+0.0490]  total -0.0044 [-0.0579,+0.0545]
+   scalar x opponent projected points       n0=40  log loss +0.0014 [-0.0047,+0.0083]  margin -0.0330 [-0.1086,+0.0450]  total -0.0290 [-0.1267,+0.0706]
+   G/W/B: per guard/wing/big projected poin n0= 5  log loss +0.0596 [+0.0258,+0.0968]*  margin +0.6098 [+0.2976,+0.9475]*  total +0.5366 [+0.1053,+0.9547]*
+   G/W/B: per guard/wing/big projected poin n0=20  log loss +0.0221 [+0.0076,+0.0376]*  margin +0.2085 [+0.0705,+0.3716]*  total +0.1476 [-0.0478,+0.3269]
+   G/W/B: per guard/wing/big projected poin n0=40  log loss +0.0099 [+0.0030,+0.0177]*  margin +0.0649 [+0.0061,+0.1290]*  total +0.0229 [-0.0582,+0.1065]
+
+G/W/B vs scalar-points version at the same prior (isolates the position split)
+   n0= 5  log loss +0.0305 [+0.0135,+0.0479]*  margin +0.3125 [+0.1489,+0.4965]*  total +0.2999 [+0.0922,+0.5306]*
+   n0=20  log loss +0.0163 [+0.0040,+0.0299]*  margin +0.1940 [+0.0576,+0.3382]*  total +0.1520 [-0.0160,+0.3178]
+   n0=40  log loss +0.0085 [-0.0001,+0.0179]  margin +0.0979 [-0.0167,+0.2147]  total +0.0519 [-0.0769,+0.1888]
+
+season-end G/W/B defense coefficients (points allowed per projected point above/below model; n0=20):
+   spread across teams  guard SD 2.133  wing SD 1.130  big SD 2.194
+   correlation between a team's groups  guard-wing +0.39  guard-big +0.58  wing-big +0.56

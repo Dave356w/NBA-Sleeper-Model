@@ -1,0 +1,36 @@
+
+==================== 2026-27  (303 games)
+opponent-defense adjustment applied to a team's score: SD 0.95 pts, 90% range [-1.61,+1.53]
+1. realized weight on the defense term: 0.25 [-0.78,1.24] (1 = production is right on average)
+   change in that weight per 1 SD more top-heavy: +0.75 [+0.09,+1.54]  (hypothesis: negative)
+   balanced  n   162  realized defense weight -0.65 [-2.81,1.91]
+   middle    n   234  realized defense weight 0.03 [-1.63,1.64]
+   top-heavy n   210  realized defense weight 1.28 [-0.33,3.06]
+2. fixed rules, change vs production (negative = better), 95% slate bootstrap
+   top-heavy 0.5, middle 0.75, balanced 1       log loss -0.0005 [-0.0037,+0.0023]   margin -0.0138 [-0.0638,+0.0362]   team pts +0.0039 [-0.0183,+0.0283] 
+   top-heavy 0, middle 0.5, balanced 1          log loss -0.0002 [-0.0060,+0.0056]   margin -0.0123 [-0.1153,+0.0898]   team pts +0.0120 [-0.0314,+0.0624] 
+   top-heavy 0.5, others 1                      log loss -0.0002 [-0.0026,+0.0021]   margin -0.0079 [-0.0531,+0.0354]   team pts +0.0031 [-0.0195,+0.0266] 
+   balanced 1.5, others 1 (reverse check)       log loss +0.0020 [-0.0003,+0.0044]   margin +0.0294 [-0.0081,+0.0660]   team pts +0.0234 [+0.0077,+0.0403]*
+   everyone 0.5 (control: just shrink defense)  log loss -0.0022 [-0.0074,+0.0025]   margin -0.0371 [-0.1152,+0.0390]   team pts -0.0142 [-0.0482,+0.0264] 
+3. walk-forward: weight = 1 + g x (top-3 share z), g learned from earlier slates
+   shrink     0: final g +0.501  log loss -0.0028 [-0.0085,+0.0021]   margin -0.0174 [-0.0955,+0.0532] 
+   shrink  1000: final g +0.196  log loss -0.0004 [-0.0020,+0.0015]   margin +0.0040 [-0.0203,+0.0309] 
+   shrink  5000: final g +0.057  log loss -0.0001 [-0.0005,+0.0004]   margin +0.0017 [-0.0054,+0.0085] 
+
+######## INCREASING / DECREASING BY CONCENTRATION
+
+==================== 2026-27  (303 games)  change vs production (negative = better)
+   rule                                                                     log loss                   margin MAE                 team pts MAE
+   tercile: top-heavy 1.25, others 1                      +0.0003 [-0.0008,+0.0015]    +0.0117 [-0.0114,+0.0364]    -0.0010 [-0.0127,+0.0099] 
+   tercile: top-heavy 1.5, others 1                       +0.0008 [-0.0013,+0.0032]    +0.0253 [-0.0186,+0.0696]    +0.0012 [-0.0197,+0.0219] 
+   tercile: top-heavy 2.0, others 1                       +0.0022 [-0.0025,+0.0069]    +0.0670 [-0.0169,+0.1570]    +0.0104 [-0.0338,+0.0545] 
+   tercile: balanced 0.75, middle 1, top-heavy 1.25       -0.0005 [-0.0023,+0.0011]    +0.0023 [-0.0288,+0.0326]    -0.0110 [-0.0238,+0.0012] 
+   tercile: balanced 0.5, middle 1, top-heavy 1.5         -0.0007 [-0.0041,+0.0024]    +0.0092 [-0.0489,+0.0690]    -0.0180 [-0.0424,+0.0049] 
+   control: everyone 1.25                                 +0.0018 [-0.0006,+0.0044]    +0.0299 [-0.0043,+0.0684]    +0.0107 [-0.0079,+0.0282] 
+   control: everyone 1.5                                  +0.0040 [-0.0009,+0.0094]    +0.0671 [-0.0003,+0.1424]    +0.0301 [-0.0060,+0.0661] 
+   continuous: weight = 1 + 0.25 x top-3 z (clip 0..2)    -0.0008 [-0.0033,+0.0016]    +0.0029 [-0.0336,+0.0402]    -0.0076 [-0.0222,+0.0071] 
+   continuous: weight = 1 + 0.5 x top-3 z (clip 0..2)     -0.0014 [-0.0062,+0.0032]    +0.0052 [-0.0569,+0.0725]    -0.0124 [-0.0384,+0.0122] 
+   continuous: weight = 1 + 1.0 x top-3 z (clip 0..2)     -0.0009 [-0.0072,+0.0054]    +0.0165 [-0.0734,+0.1134]    -0.0151 [-0.0619,+0.0288] 
+   cross-season: g = +0.029 learned on 2025-26            -0.0001 [-0.0004,+0.0001]    -0.0003 [-0.0047,+0.0043]    -0.0013 [-0.0032,+0.0004] 
+   walk-forward g>=0, shrink 0 (final g +0.501)           -0.0022 [-0.0095,+0.0045]    -0.0011 [-0.0934,+0.0941]    -0.0017 [-0.0458,+0.0354] 
+   walk-forward g>=0, shrink 1000 (final g +0.196)        -0.0003 [-0.0021,+0.0015]    +0.0063 [-0.0214,+0.0325]    -0.0033 [-0.0136,+0.0068] 

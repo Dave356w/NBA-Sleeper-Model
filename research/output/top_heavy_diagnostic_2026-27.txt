@@ -1,0 +1,33 @@
+team-games 606
+Sleeper distribution: top1 mean 0.201 SD 0.028  top3 mean 0.490 SD 0.039  top5 mean 0.701 SD 0.042  eff mean 8.026 SD 0.722  (eff = effective number of scorers)
+correlation with team strength (own projected pts): top1 +0.04 top3 +0.02 eff -0.10; with model margin: top1 +0.25 top3 +0.20
+
+A. per 1 SD of concentration, controlling for both teams' projected points (team-game rows; * = 95% excludes 0)
+   measure                      own pts vs model        margin vs model         win - model WP          cover (close)    game total vs model     actual - close O/U
+   top-1 share              -1.07 [-1.87,-0.32]*   -0.68 [-1.53,+0.22]    -0.02 [-0.06,+0.01]    -1.26 [-2.08,-0.31]*   -1.45 [-2.73,-0.33]*   -0.95 [-2.29,+0.26] 
+   top-2 share              -0.79 [-1.58,-0.01]*   -0.41 [-1.46,+0.59]    -0.01 [-0.05,+0.03]    -1.08 [-2.14,+0.07]    -1.17 [-2.46,+0.07]    -0.97 [-2.45,+0.34] 
+   top-3 share              -0.64 [-1.49,+0.14]    -0.38 [-1.44,+0.61]    +0.00 [-0.04,+0.05]    -1.19 [-2.31,-0.08]*   -0.89 [-2.28,+0.42]    -0.75 [-2.25,+0.58] 
+   top-5 share              -0.18 [-1.15,+0.72]    -0.02 [-1.03,+0.91]    +0.03 [-0.01,+0.07]    -0.65 [-1.69,+0.30]    -0.33 [-1.91,+1.30]    -0.27 [-1.90,+1.39] 
+   effective # scorers      +0.52 [-0.37,+1.41]    +0.36 [-0.58,+1.36]    -0.01 [-0.05,+0.03]    +1.04 [-0.01,+2.09]    +0.68 [-0.80,+2.22]    +0.30 [-1.26,+1.86] 
+   top-3 share own-opp                             -0.56 [-2.04,+0.97]    +0.01 [-0.05,+0.07]    -1.74 [-3.19,-0.12]*
+
+B. TERCILES of top-3 share (team-games)
+   balanced  n 202 top3 44.8%  win 44% vs model 45%  margin vs model +0.11  own pts vs model +0.35  covers 55%  |margin miss| 11.44  |own pts miss|  9.79
+   middle    n 202 top3 49.0%  win 50% vs model 51%  margin vs model +0.32  own pts vs model -0.56  covers 49%  |margin miss| 10.04  |own pts miss|  8.80
+   top-heavy n 202 top3 53.3%  win 56% vs model 54%  margin vs model -0.44  own pts vs model -0.96  covers 47%  |margin miss| 11.13  |own pts miss|  9.72
+
+C. VARIANCE: are top-heavy teams' outcomes noisier? (absolute misses, per 1 SD)
+   top1  |own pts miss| -0.15 [-0.70,+0.39]    |margin miss| -0.41 [-1.04,+0.26] 
+   top3  |own pts miss| -0.25 [-0.72,+0.28]    |margin miss| -0.30 [-1.03,+0.46] 
+   eff   |own pts miss| +0.30 [-0.28,+0.82]    |margin miss| +0.04 [-0.82,+0.83] 
+
+D. WALK-FORWARD margin adjustment from top-3 share difference (earlier slates only, game level)
+   shrink   0: n 236  log loss +0.0128 [+0.0004,+0.0257]  margin MAE +0.089
+   shrink 100: n 236  log loss +0.0050 [-0.0009,+0.0110]  margin MAE +0.012
+   shrink 300: n 236  log loss +0.0021 [-0.0007,+0.0049]  margin MAE -0.005
+
+E. ATS: bet the more BALANCED side (lower top-3 share) vs closing spread, by size of top-3 gap
+   |gap| >= 0.00: n 303 hit 54.5% [48.7%,60.6%]  (break-even 52.4%)
+   |gap| >= 0.02: n 211 hit 57.3% [50.7%,64.1%]  (break-even 52.4%)
+   |gap| >= 0.04: n 141 hit 57.4% [49.2%,65.2%]  (break-even 52.4%)
+   |gap| >= 0.06: n  76 hit 61.8% [49.2%,73.3%]  (break-even 52.4%)

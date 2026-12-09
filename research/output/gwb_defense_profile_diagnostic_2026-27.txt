@@ -1,0 +1,32 @@
+team-games 606, teams 30, games per team 20.2
+overall: points allowed vs model mean -0.39, SD 11.79
+
+A. Does each team's points allowed vs model shift with the opponent's group share differently by team?
+   (per 1 SD of opponent share; heterogeneity Q vs permutation shuffling residuals within each team)
+   guard pooled -0.28  team slopes SD 2.80 vs avg SE 2.89  Q 32.7 (perm mean 32.8) p 0.46
+         most negative: NYK -8.4±5.1, MEM -4.8±4.9, HOU -3.6±4.0 | most positive: NOP +3.5±6.7, PHI +4.0±7.1, WAS +4.1±9.6
+   wing  pooled -0.03  team slopes SD 3.01 vs avg SE 2.89  Q 40.9 (perm mean 32.1) p 0.18
+         most negative: NOP -8.2±6.6, MIA -4.6±4.7, MIN -3.0±6.1 | most positive: DAL +4.7±5.2, GSW +6.3±5.5, NYK +6.7±4.3
+   big   pooled +0.43  team slopes SD 2.62 vs avg SE 2.92  Q 25.2 (perm mean 32.2) p 0.76
+         most negative: GSW -3.8±5.5, PHI -3.1±5.8, WAS -3.0±8.0 | most positive: NOP +4.9±7.0, BKN +5.3±8.7, BOS +5.6±5.6
+
+B. Is a team's profile sensitivity stable? split-half: slopes from odd vs even games (time order), 1st vs 2nd half
+   guard odd/even r +0.12   first/second half r +0.17   (noise band about ±0.36 for 30 teams)
+   wing  odd/even r -0.04   first/second half r +0.08   (noise band about ±0.36 for 30 teams)
+   big   odd/even r -0.11   first/second half r -0.14   (noise band about ±0.36 for 30 teams)
+
+C. Team x opponent-profile tercile table: does the spread of team means within a tercile exceed noise?
+   guard interaction chi-square 64.7 on ~56 df, p 0.20
+   wing  interaction chi-square 73.1 on ~59 df, p 0.10
+   big   interaction chi-square 48.3 on ~59 df, p 0.84
+
+D. Walk-forward: adjust points allowed by team-specific slope x opponent share (earlier slates only, shrunk)
+   guard shrink  10: n 452  team-points MAE 9.241 -> 9.295  (+0.054)
+   guard shrink  30: n 452  team-points MAE 9.241 -> 9.244  (+0.004)
+   guard shrink 100: n 452  team-points MAE 9.241 -> 9.240  (-0.000)
+   wing  shrink  10: n 452  team-points MAE 9.241 -> 9.373  (+0.133)
+   wing  shrink  30: n 452  team-points MAE 9.241 -> 9.288  (+0.048)
+   wing  shrink 100: n 452  team-points MAE 9.241 -> 9.255  (+0.015)
+   big   shrink  10: n 452  team-points MAE 9.241 -> 9.429  (+0.188)
+   big   shrink  30: n 452  team-points MAE 9.241 -> 9.330  (+0.090)
+   big   shrink 100: n 452  team-points MAE 9.241 -> 9.271  (+0.031)
