@@ -136,3 +136,67 @@ def test_site_copies_complete_brand_and_team_assets_without_network(root):
     data = json.loads((output / "data.json").read_text())
     assert set(data["market_comparisons"]) == {"first:adaptive", "first:fixed", "lock:adaptive", "lock:fixed"}
     assert Ledger(root).records() == before
+
+
+def test_versus_close_grades_snapshot_priced_picks_against_the_no_vig_close():
+    from sleeper_nba.markets import no_vig
+    from sleeper_nba.season import _versus_close, closing_moneylines, with_closing_moneylines
+
+    def row(game_id, slate, margin, actual, ml, basis="snapshot"):
+        return {
+            "game_id": game_id,
+            "slate_date": slate,
+            "home": "BOS",
+            "away": "NYK",
+            "margin": margin,
+            "actual_margin": actual,
+            "ml": ml,
+            "price_basis": basis,
+        }
+
+    rows = [
+        row("a", "2026-11-01", 4.0, 6, {"home": -150, "away": 130}),  # home pick, market moves toward it
+        row("b", "2026-11-02", -3.0, 5, {"home": -120, "away": 100}),  # away pick, lost
+        row("c", "2026-11-02", 2.0, 3, {"home": -110, "away": -110}, basis="closing"),  # left out
+        row("d", "2026-11-03", 0.0, 3, {"home": -110, "away": -110}),  # no pick
+        row("e", "2026-11-03", 1.0, 3, {"home": -110, "away": -110}),  # no close
+    ]
+    ledger = [
+        {
+            "kind": "closing_line",
+            "game_id": "a",
+            "home": "BOS",
+            "away": "NYK",
+            "moneyline": {"home": -180, "away": 150},
+        },
+        {
+            "kind": "closing_line",
+            "game_id": "b",
+            "home": "BOS",
+            "away": "NYK",
+            "moneyline": {"home": -130, "away": 110},
+        },
+        {"kind": "closing_line", "game_id": "e", "home": "BOS", "away": "NYK", "moneyline": None},
+        {
+            "kind": "closing_line",
+            "game_id": "d",
+            "home": "NYK",
+            "away": "BOS",
+            "moneyline": {"home": -110, "away": -110},
+        },
+    ]
+    pinned = {"c": {"home": "BOS", "away": "NYK", "close": {"moneyline": {"home": -110, "away": -110}}}}
+    rows = with_closing_moneylines(rows, closing_moneylines(ledger, pinned))
+    assert [r["close_ml"] is not None for r in rows] == [True, True, True, False, False]
+    result = _versus_close(rows)
+    clv_a = no_vig(-180, 150)[0] - no_vig(-150, 130)[0]
+    clv_b = no_vig(-130, 110)[1] - no_vig(-120, 100)[1]
+    ev_a = no_vig(-180, 150)[0] * (1 + 100 / 150) - 1
+    ev_b = no_vig(-130, 110)[1] * 2 - 1
+    assert result["n"] == 2 and result["moved_toward"] == 1 and result["unchanged"] == 0
+    assert result["clv"] == pytest.approx((clv_a + clv_b) / 2)
+    assert result["expected_roi"] == pytest.approx((ev_a + ev_b) / 2)
+    assert result["roi"] == pytest.approx((100 / 150 - 1) / 2)
+    lo, hi = result["clv_interval"]
+    assert lo < result["clv"] < hi
+    assert _versus_close([])["n"] == 0

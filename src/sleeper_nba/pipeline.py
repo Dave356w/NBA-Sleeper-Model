@@ -36,7 +36,7 @@ from .models import (
     weights,
 )
 from .projections import InvalidProjection, aggregate, eligible_stages, game_rows, public_player_snapshot
-from .sources import HTTP, SourceError, dates_around, espn_quotes, schedule, sleeper_feed
+from .sources import HTTP, SourceError, closing_moneyline, dates_around, espn_quotes, schedule, sleeper_feed
 from .storage import Ledger, event
 
 
@@ -537,6 +537,45 @@ def frozen_final(game, teams):
     return scores[home], scores[away]
 
 
+CLOSING_PER_RUN = 40
+
+
+def closing_lines(records, http, results, forecasts):
+    """Owner update, 9 December 2026: keep each finished game's DraftKings closing moneyline.
+
+    Reporting only: the season record measures its moneyline picks against the close
+    (closing-line value and expected return). A close never enters scoring, selections,
+    grades, training or calibration. One ESPN summary request per finished game, oldest
+    first and at most CLOSING_PER_RUN per run; a failed request is retried on the next run.
+    """
+    have = {r["instance_id"] for r in records if r["kind"] == "closing_line"}
+    games = {}
+    for f in forecasts:
+        if f["instance_id"] in results and f["instance_id"] not in have:
+            games.setdefault(f["instance_id"], f["game"])
+    out = []
+    for instance, game in sorted(games.items(), key=lambda kv: (kv[1]["tip_utc"], kv[0]))[:CLOSING_PER_RUN]:
+        try:
+            close, reason = closing_moneyline(http, game)
+        except SourceError:
+            break
+        if reason == "not_final":
+            continue
+        record = {
+            "kind": "closing_line",
+            "instance_id": instance,
+            "game_id": game["game_id"],
+            "home": game["home"],
+            "away": game["away"],
+            "tip_utc": game["tip_utc"],
+            "unavailable_reason": reason,
+            **(close or {"book": "draftkings", "provider": "espn", "moneyline": None}),
+        }
+        record["id"] = "closing:" + digest(record)
+        out.append(record)
+    return out
+
+
 def grade(root, config, http=None):
     ledger, http = Ledger(root), http or HTTP()
     records, additions = ledger.records(), []
@@ -607,6 +646,8 @@ def grade(root, config, http=None):
             additions.append(evidence)
             latest_results[instance] = result
             additions.append(result)
+    closes = closing_lines(records + additions, http, latest_results, forecasts)
+    additions.extend(closes)
     retired = {r["instance_id"]: r for r in records + additions if r["kind"] == "retired"}
     existing = {r["id"] for r in records}
     for forecast in forecasts:
@@ -637,6 +678,7 @@ def grade(root, config, http=None):
     return {
         "schedule_failures": schedule_failures,
         "graded": sum(r["kind"] == "grade" for r in additions),
+        "closing_lines": sum(r["kind"] == "closing_line" for r in additions),
         "records": len(additions),
     }
 

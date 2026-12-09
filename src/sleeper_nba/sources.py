@@ -187,6 +187,58 @@ def espn_quotes(game, event):
     return quotes
 
 
+def _odds(value):
+    return 100.0 if str(value).strip().lower() == "even" else _number(value)
+
+
+SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary"
+
+
+def closing_moneyline(http, game):
+    """DraftKings closing moneyline for a finished game from ESPN's game summary (`pickcenter`).
+
+    Reporting only (owner update, 9 December 2026): the season record grades its moneyline
+    picks against this close. It never enters scoring, selections, grades or calibration.
+    Returns (close, None), or (None, reason) when ESPN has no DraftKings two-sided close
+    for these teams; reason "not_final" means the summary should be read again later.
+    """
+    envelope = http.request(SUMMARY_URL, params={"event": game["game_id"]})
+    payload = envelope["payload"]
+    if not isinstance(payload, dict):
+        raise SourceError("Invalid summary schema")
+    competition = (payload.get("header", {}).get("competitions") or [{}])[0]
+    teams = {
+        c.get("homeAway"): team(c.get("team", {}).get("abbreviation", ""))
+        for c in competition.get("competitors", [])
+    }
+    if teams.get("home") != game["home"] or teams.get("away") != game["away"]:
+        return None, "team_mismatch"
+    if not competition.get("status", {}).get("type", {}).get("completed"):
+        return None, "not_final"
+    for pick in payload.get("pickcenter") or []:
+        if pick.get("provider", {}).get("name", "").lower().replace(" ", "") not in {
+            "draftkings",
+            "draftking",
+        }:
+            continue
+        money = pick.get("moneyline") or {}
+        prices = {s: _odds((money.get(s) or {}).get("close", {}).get("odds")) for s in ("home", "away")}
+        opening = {s: _odds((money.get(s) or {}).get("open", {}).get("odds")) for s in ("home", "away")}
+        if any(v is None or not (v <= -100 or v >= 100) for v in prices.values()):
+            return None, "no_close_moneyline"
+        return {
+            "book": "draftkings",
+            "provider": "espn",
+            "moneyline": prices,
+            "open_moneyline": opening if all(v is not None for v in opening.values()) else None,
+            "raw": money,
+            "url": envelope["url"],
+            "requested_at": envelope["requested_at"],
+            "captured_at": envelope["captured_at"],
+        }, None
+    return None, "no_draftkings"
+
+
 def dates_around(now):
     today = now.astimezone(ET).date()
     return [(today + timedelta(days=i)).isoformat() for i in (-1, 0, 1)]

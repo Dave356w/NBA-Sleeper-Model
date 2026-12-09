@@ -26,6 +26,7 @@ class FixtureHTTP:
         self.correction = False
         self.at = AT
         self.fail = False
+        self.summary_fail = False
 
     def request(self, url, params=None):
         if self.fail:
@@ -36,6 +37,22 @@ class FixtureHTTP:
             payload = self.rows if "/2026/3" in url else []
         elif "scoreboard" in url:
             payload = {"events": [self.event()] if params["dates"] == "20261107" else []}
+        elif "summary" in url:
+            if self.summary_fail:
+                raise SourceError("fixture summary outage")
+            event = self.event()
+            payload = {
+                "header": {"competitions": [{**event["competitions"][0], "status": event["status"]}]},
+                "pickcenter": [
+                    {
+                        "provider": {"name": "DraftKings"},
+                        "moneyline": {
+                            "home": {"open": {"odds": "-190"}, "close": {"odds": "-220"}},
+                            "away": {"open": {"odds": "+160"}, "close": {"odds": "+180"}},
+                        },
+                    }
+                ],
+            }
         else:
             raise AssertionError(url)
         return {"url": url, "requested_at": self.at, "captured_at": self.at, "payload": payload}
@@ -109,7 +126,17 @@ def test_full_capture_grade_report_and_correction(root, rows, config, monkeypatc
     assert summarize(ledger.records())["forecast"] == {}
     http.final = True
     http.at = "2026-11-08T02:00:00+00:00"
-    assert grade(root, config, http=http)["graded"] == 2
+    http.summary_fail = True
+    outcome = grade(root, config, http=http)
+    assert (outcome["graded"], outcome["closing_lines"]) == (2, 0)  # retried on the next run
+    http.summary_fail = False
+    assert grade(root, config, http=http)["closing_lines"] == 1
+    (close,) = ledger.records("closing_line")
+    assert close["moneyline"] == {"home": -220.0, "away": 180.0}
+    assert close["open_moneyline"] == {"home": -190.0, "away": 160.0}
+    assert close["unavailable_reason"] is None and close["game_id"] == "fixture-1"
+    assert grade(root, config, http=http)["closing_lines"] == 0
+    assert validate(root)["status"] == "valid"
     metrics = summarize(ledger.records())
     assert metrics["forecast"]["first:fixed"]["accuracy"] == 1
     # Games frozen in one capture share captured_at; reporting must not depend on ledger order.

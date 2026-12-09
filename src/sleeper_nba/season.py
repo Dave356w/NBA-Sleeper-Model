@@ -48,6 +48,7 @@ PUBLIC_ROW_FIELDS = (
     "actual_away_score",
     "ml",
     "price_basis",
+    "close_ml",
 )
 USABLE_LINE_REASONS = {None, "unsupported_line_increment", "outside_price_range"}
 
@@ -503,11 +504,67 @@ def _versus_market(rows):
     }
 
 
+def _clustered(values, slates):
+    """Mean and a slate-clustered 95% interval (normal approximation); None below two slates."""
+    values = np.asarray(values, dtype=float)
+    n = len(values)
+    if not n:
+        return None, None
+    mean = float(values.mean())
+    groups = {}
+    for v, s in zip(values, slates, strict=True):
+        groups[s] = groups.get(s, 0.0) + (v - mean)
+    if len(groups) < 2:
+        return mean, None
+    k = len(groups)
+    se = math.sqrt(k / (k - 1) * sum(g * g for g in groups.values())) / n
+    return mean, [mean - 1.96 * se, mean + 1.96 * se]
+
+
+def _versus_close(rows):
+    """Model picks graded against the DraftKings close (owner update, 9 December 2026).
+
+    Reporting only. For each model pick priced at its own saved snapshot, closing-line
+    value follows section 13: the close's no-vig probability for the picked side minus the
+    saved price's (positive: the market moved toward the pick after the snapshot).
+    Expected return treats the no-vig close as the true probability:
+    q_close * decimal(saved price) - 1. Games priced at the close (`price_basis` closing)
+    have no closing-line value by construction and are left out.
+    """
+    clv, ev, units, slates = [], [], [], []
+    for r in rows:
+        close = r.get("close_ml")
+        if r.get("price_basis") != "snapshot" or not close or r["margin"] == 0:
+            continue
+        side = "home" if r["margin"] > 0 else "away"
+        price = r["ml"][side]
+        index = 0 if side == "home" else 1
+        q_close = no_vig(close["home"], close["away"])[index]
+        clv.append(q_close - no_vig(r["ml"]["home"], r["ml"]["away"])[index])
+        ev.append(expected_value(q_close, price))
+        won = (r["actual_margin"] > 0) == (side == "home")
+        units.append(payout(price) if won else -1.0)
+        slates.append(r["slate_date"])
+    clv_mean, clv_interval = _clustered(clv, slates)
+    ev_mean, ev_interval = _clustered(ev, slates)
+    return {
+        "n": len(clv),
+        "moved_toward": sum(c > 1e-12 for c in clv),
+        "unchanged": sum(abs(c) <= 1e-12 for c in clv),
+        "clv": clv_mean,
+        "clv_interval": clv_interval,
+        "expected_roi": ev_mean,
+        "expected_roi_interval": ev_interval,
+        "roi": float(np.mean(units)) if units else None,
+    }
+
+
 def metrics(rows, config):
     if not rows:
         return {
             "n": 0,
             "betting": _bets([], config),
+            "versus_close": _versus_close([]),
             "versus_market": _versus_market([]),
             "favorite_benchmark": favorite_benchmark([]),
         }
@@ -526,6 +583,7 @@ def metrics(rows, config):
         "margin_mae": float(np.mean([abs(r["actual_margin"] - r["margin"]) for r in rows])),
         "total_mae": float(np.mean([abs(r["actual_total"] - r["total"]) for r in rows])),
         "betting": _bets(rows, config),
+        "versus_close": _versus_close(rows),
         "versus_market": _versus_market(rows),
         "favorite_benchmark": favorite_benchmark(rows),
     }
@@ -615,6 +673,35 @@ def with_closing_prices(rows, closes):
     return out
 
 
+def closing_moneylines(records, closes):
+    """Each game's DraftKings closing moneyline for reporting (owner update, 9 December 2026).
+
+    The watcher's `closing_line` ledger records (ESPN game summaries) take precedence; games
+    finished before they began fall back to the pinned v1.27 closing backfill. Never used for
+    scoring, selections, grades, training or calibration.
+    """
+    out = {}
+    for game_id, row in closes.items():
+        ml = (row.get("close") or {}).get("moneyline") or {}
+        if valid_odds(ml.get("home")) and valid_odds(ml.get("away")):
+            out[game_id] = {"home": row["home"], "away": row["away"], "moneyline": ml}
+    for r in records:
+        if r["kind"] == "closing_line" and r.get("moneyline"):
+            ml = r["moneyline"]
+            if valid_odds(ml.get("home")) and valid_odds(ml.get("away")):
+                out[r["game_id"]] = {"home": r["home"], "away": r["away"], "moneyline": ml}
+    return out
+
+
+def with_closing_moneylines(rows, closes):
+    out = []
+    for r in rows:
+        c = closes.get(r["game_id"])
+        same = c is not None and (c["home"], c["away"]) == (r["home"], r["away"])
+        out.append({**r, "close_ml": {k: c["moneyline"][k] for k in ("home", "away")} if same else None})
+    return out
+
+
 def season_record(records, root, config):
     """Pooled first-snapshot record for the current season, with its parts kept visible."""
     seasons = [matchup.season_of(r["game"]) for r in records if r["kind"] in ("forecast", "schedule")]
@@ -626,7 +713,9 @@ def season_record(records, root, config):
     live = live_rows(records, config, season)
     seen = {r["game_id"] for r in live}
     rows = [r for r in rows if r["game_id"] not in seen] + live
-    rows = with_closing_prices(rows, closing_prices(root, config))
+    pinned = closing_prices(root, config)
+    rows = with_closing_prices(rows, pinned)
+    rows = with_closing_moneylines(rows, closing_moneylines(records, pinned))
     basis = [r["price_basis"] for r in rows]
     return {
         "season": f"{season}–{str(season + 1)[-2:]}",
