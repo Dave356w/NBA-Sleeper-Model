@@ -408,7 +408,10 @@ def test_site_exports_pooled_rows_and_display_only_live_win_chance(root):
         "actual_away_score",
         "ml",
         "price_basis",
+        "close_ml",
     }
+    # Closing prices are reporting only: every pooled metrics block grades picks against them.
+    assert {"n", "clv", "expected_roi", "moved_toward"} <= set(season["pooled"]["versus_close"])
     # The live win chance is a browser display: coefficients only, nothing in the ledger.
     fit = data["live_wp"]
     assert set(fit) == {"knots", "a", "b"} and len(fit["knots"]) == len(fit["a"]) == len(fit["b"])
