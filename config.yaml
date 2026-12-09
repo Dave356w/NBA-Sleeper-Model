@@ -84,6 +84,16 @@ matchup:
   seed_minutes:
     file: data/calibration_seeds/seed_team_minutes_2026-27.json
     sha256: 3f6b5926457190812a510c4d144843a471374c82c30631087eb83b1b298dea77
+  # Roster-similarity weighting (implemented 9 December 2026, NOT active; adopting it needs an
+  # owner-authorized version). Uncommenting weights each history team-game by
+  # sim(scorer)^2 * sim(defender)^2, sim = share of the past snapshot's Sleeper projected minutes
+  # held by each team's latest projected rotation, and refits the slate fit per game at capture.
+  # roster_weighting:
+  #   method: projected_minutes_overlap_v1
+  #   exponent: 2.0
+  #   seed_rosters:
+  #     file: data/calibration_seeds/seed_rosters_2026-27.json
+  #     sha256: db92b9134d5791f832937dcd6fb23b589d3695c905c55c5c820f9683c4ec5d26
   global_prior: 100.0
   venue_prior: 100.0
   coefficient_bound: 30.0

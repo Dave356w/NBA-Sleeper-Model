@@ -129,6 +129,36 @@ Intervals are 95% slate-bootstrap intervals, and p-values come from 5,000 shuffl
 
 Sleeper's projections therefore follow a depth-chart-like rule. Freed minutes go mostly to the leaver's positional backups, with the rest spread across the rotation, and the team total stays at its budget. The rule is applied to each team's own roster. With about three events per team, no team-specific variation in the rule can be measured. Nothing here changes the model. The 26 November position research found no position signal in the errors, so whatever rule Sleeper uses leaves no position pattern for a team-level correction.
 
+### Roster-similarity weighting of the team fit, 9 December 2026 (owner request; implemented, not active)
+
+No methodology change. The live configuration does not carry the key, and every forecast, fit, grade and public record is unchanged. Adopting it would need an owner-authorized prospective version (v1.34 or later).
+
+**The rule (`matchup.roster_weighting`, method `projected_minutes_overlap_v1`).** On top of the 25-day calendar decay, each history team-game row of the team fit gets the weight `sim(scoring team)^k × sim(defending team)^k`, with exponent `k` = 2. `sim` is the share of that past snapshot's Sleeper projected minutes held by players in the team's latest projected rotation. Each player counts min(minutes then, minutes now). A missing roster on either side gives 1, so it is not reweighted. Priors, decay, bound, centering and slate refits are unchanged.
+
+**Timing and records.**
+- The slate fit is still recorded once per graded slate and stays unweighted. Its manifest observations carry each team's projected minutes per player: native games from the forecast's raw players, and seed and backfill games from the pinned `data/calibration_seeds/seed_rosters_2026-27.json` (`seed_rosters`).
+- At capture, the forecast refits that manifest with the current rosters (`matchup.roster_weighted`). The two teams of the game use this capture. Every other team uses its latest native forecast captured strictly before it (`matchup.current_rosters`).
+- The forecast records the method, exponent, base fit, a hash of the rosters and their source forecast ids under `matchup_adjustment.roster_weighting`. Validation rebuilds the rosters from the ledger, refits and requires the scores to reproduce.
+- A failed weighted refit keeps the slate fit, labelled `fallback_unweighted`.
+- The season replay refits each game the same way, using each team's latest replay snapshot before the game (`matchup.replay_current_rosters`), so the confidence history follows the same rule.
+- Configurations without the key fit, score and validate exactly as before.
+
+**Seed rosters.** `research/build_seed_rosters.py` builds the seed-roster file from the pinned extract of nba-matchups' archived first snapshots (`research/inputs/sleeper_first_players_2026-27_2026-12-08.csv`). It refuses to write unless every seed and backfill team's player points reproduce the pinned projected score and its player minutes reproduce `seed_team_minutes`. All 125 games pass.
+
+**Evidence.** `research/roster_weighting_replay.py` replays the pooled v1.33 season (305 games, 44 slates) through the production `season.replay_rows`, with the key on and with walk-forward confidence. Output: `research/output/roster_weighting_replay_2026-27.json`. All intervals are 95% slate-bootstrap intervals.
+
+| Comparison | Log loss | Margin MAE | Total MAE |
+|---|---|---|---|
+| Against production v1.33 | −0.0022 (−0.0074 to +0.0026) | −0.125 (−0.205 to −0.041) | −0.078 (−0.193 to +0.025) |
+| Against priors × 2, the same shrinkage of the team terms | −0.0027 (−0.0055 to −0.0002) | −0.066 (−0.114 to −0.023) | −0.041 (−0.099 to +0.013) |
+
+- **Shrinkage control.** Roster weights also shrink the team terms, and plain stronger priors alone trim margin error slightly this season. So the fair comparison is priors × 2, which moves margins by the same amount (SD 0.69 against 0.74).
+- **Stability.** Against that control, every segment points the same way: 22 October–15 November, 16 November onward, replayed games and live games. The later half is significant on both measures.
+- **Exploration.** Exploratory scripts, not committed, ran 30 shuffles of the same weights across history rows. None matched the real weighting on margin error, and 3 matched it on log loss.
+- **Where it acts.** The gain came from games whose teams' rotations had changed. Games with stable rotations barely moved.
+- **Variants tried.** About 30 variants were explored on one previously inspected season, so the size of the gain is overstated. Weighting only the two playing teams, or only one side, was weaker. Actual box-score minutes and projected point shares worked about as well as projected minutes. Projected minutes were chosen because they keep the rule Sleeper-only.
+- **Second season.** Not checked: the 2025-26 archive is not in this repository.
+
 ### Margin and total slope, 26 November 2026 (owner request; no methodology change)
 
 Research only. The model uses Sleeper's projection with slope 1, because the team fit learns actual − projected. An in-sample check on the 230 games of the live team fit found slopes of actual on projected of 0.97 (0.71–1.25) for margin and 1.07 (0.65–1.48) for total. `research/slope_walk_forward.py` then tested a fitted slope walk-forward on the 230 games of the pooled v1.33 season record:

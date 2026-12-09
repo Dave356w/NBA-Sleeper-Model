@@ -221,6 +221,15 @@ def _replay(records, root, config, season):
         observations = dict(
             zip(observations, matchup.cap_seed(list(observations.values()), root, settings), strict=True)
         )
+    if matchup.roster_weighting(settings):
+        # Roster weighting: seed and backfill snapshots carry their pinned per-player minutes.
+        observations = dict(
+            zip(
+                observations,
+                matchup.with_seed_rosters(list(observations.values()), root, settings),
+                strict=True,
+            )
+        )
     retired = {r["instance_id"] for r in records if r["kind"] == "retired"}
     results, revisions = _latest_results(records), _result_revisions(records)
     # A game forecast under several earlier tags replays its latest earlier-version first
@@ -275,6 +284,10 @@ def _replay(records, root, config, season):
             observations[game_id] = matchup.capped(
                 observations[game_id], minutes.get(game["home"]), minutes.get(game["away"]), settings
             )
+        if matchup.roster_weighting(settings):
+            observations[game_id]["rosters"] = matchup.team_rosters(
+                f["raw"].get("players", []), (game["home"], game["away"])
+            )
     excluded = [
         {
             "game_id": game_id,
@@ -294,8 +307,11 @@ def _replay(records, root, config, season):
 def replay_rows(observations, config):
     """Score each replay game from earlier usable games only."""
     settings = config["matchup"]
-    versions, params_at, rows = {}, {}, []
+    versions, params_at, rows, training_at = {}, {}, [], {}
+    weighted = matchup.roster_weighting(settings)
+    index = matchup.replay_roster_index(observations) if weighted else None
     params, last_version = adaptive_defaults(config), matchup.fit([], settings, iso())
+    last_training = []
     for o in observations:
         captured = dt(o["snapshot_utc"])
         cutoff = _noon_cutoff(captured)
@@ -308,9 +324,11 @@ def replay_rows(observations, config):
                         training.append({**x, "actual_home_score": home, "actual_away_score": away})
             try:
                 last_version = matchup.fit(training, settings, iso(cutoff))
+                last_training = training
             except (ValueError, np.linalg.LinAlgError):
                 pass  # As in production, a failed fit keeps the previous version.
             versions[cutoff] = last_version
+            training_at[cutoff] = last_training
             usable = sorted(
                 (r for r in rows if dt(r["available_at"]) <= cutoff),
                 key=lambda r: (dt(r["available_at"]), r["game_id"]),
@@ -331,7 +349,16 @@ def replay_rows(observations, config):
                 params, _, _ = fit_parameters(history, params, config)
             params_at[cutoff] = dict(params)
         raw = {"home_score": o["projected_home_score"], "away_score": o["projected_away_score"]}
-        scoring, _ = matchup.apply(raw, o, versions[cutoff], settings)
+        version = versions[cutoff]
+        if weighted and training_at[cutoff]:
+            # Roster weighting: refit the cutoff's training games with this game's rosters, as a
+            # forecast refits its slate fit at capture. A failed refit keeps the slate fit.
+            try:
+                current = matchup.replay_current_rosters(index, o)
+                version = matchup.fit(training_at[cutoff], settings, iso(cutoff), current)
+            except (ValueError, np.linalg.LinAlgError):
+                pass
+        scoring, _ = matchup.apply(raw, o, version, settings)
         scale = params_at[cutoff]["wp_a"]
         rows.append(
             {

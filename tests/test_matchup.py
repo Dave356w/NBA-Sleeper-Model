@@ -565,3 +565,168 @@ def test_v1_32_minutes_cap_scales_down_only_in_the_fit_and_replay(root, config):
     broken = {**settings, "seed_minutes": {**settings["seed_minutes"], "sha256": "0" * 64}}
     with pytest.raises(ValueError):
         matchup.cap_seed([raw], root, broken)
+
+
+SEED_ROSTERS = "data/calibration_seeds/seed_rosters_2026-27.json"
+
+
+def roster_config(config, root, exponent=2.0):
+    sha = json.loads((root / SEED_ROSTERS).read_text())["sha256"]
+    weighting = {
+        "method": matchup.ROSTER_METHOD,
+        "exponent": exponent,
+        "seed_rosters": {"file": SEED_ROSTERS, "sha256": sha},
+    }
+    return {**config, "matchup": {**config["matchup"], "roster_weighting": weighting}}
+
+
+def test_roster_weighting_is_off_in_the_live_configuration(config):
+    assert matchup.roster_weighting(config["matchup"]) is None
+    with pytest.raises(ValueError):
+        matchup.roster_weighting({"roster_weighting": {"method": "knn", "exponent": 2}})
+
+
+def test_roster_similarity_and_row_factors(root, config):
+    full = {"a": 36.0, "b": 34.0, "c": 30.0, "d": 140.0}
+    assert matchup.similarity(full, full) == 1.0
+    assert matchup.similarity(full, {"x": 240.0}) == 0.0
+    # The star (36 of 240 minutes) is out today: his past games keep 204/240 of their minutes.
+    assert matchup.similarity(full, {k: v for k, v in full.items() if k != "a"}) == pytest.approx(204 / 240)
+    # A role that shrank counts in part; a missing roster on either side means no reweighting.
+    assert matchup.similarity(full, {**full, "c": 10.0}) == pytest.approx(220 / 240)
+    assert matchup.similarity(None, full) == matchup.similarity(full, {}) == 1.0
+    settings = roster_config(config, root)["matchup"]
+    o = {"home": "BOS", "away": "NYK", "rosters": {"BOS": full, "NYK": {"n": 240.0}}}
+    current = {"BOS": {k: v for k, v in full.items() if k != "a"}, "NYK": {"n": 240.0}}
+    home_row, away_row = matchup.roster_factors([o], current, settings)
+    # Each row carries the scorer's and the defender's factors, squared.
+    assert home_row == away_row == pytest.approx((204 / 240) ** 2)
+
+
+def test_roster_weighting_with_exponent_zero_is_the_unweighted_fit(root, config):
+    at = after_seed(root, config)
+    weighted = roster_config(config, root, exponent=0.0)
+    observations = matchup.eligible_observations([], root, weighted, "first", 2026, iso(at))
+    assert all(o["rosters"][o["home"]] and o["rosters"][o["away"]] for o in observations)
+    current = {o["home"]: {"x": 240.0} for o in observations}  # Shares nothing with any history.
+    plain = matchup.fit(observations, config["matchup"], iso(at))["params"]
+    zero = matchup.fit(observations, weighted["matchup"], iso(at), current)["params"]
+    assert zero == plain
+    squared = matchup.fit(observations, roster_config(config, root)["matchup"], iso(at), current)["params"]
+    assert squared != plain
+    # The recorded slate fit passes no rosters and stays unweighted.
+    assert matchup.fit(observations, roster_config(config, root)["matchup"], iso(at))["params"] == plain
+
+
+def test_roster_weighting_seed_rosters_are_pinned_and_reproduce_the_seed(root, config):
+    weighted = roster_config(config, root)
+    rosters = matchup.seed_rosters(root, weighted["matchup"])
+    minutes = matchup.seed_minutes(root, config["matchup"])
+    assert len(rosters) == len(minutes) == 125
+    for key, teams in rosters.items():
+        for code, players in teams.items():
+            assert sum(players.values()) == pytest.approx(minutes[key][code])
+    broken = {
+        **weighted["matchup"],
+        "roster_weighting": {
+            **weighted["matchup"]["roster_weighting"],
+            "seed_rosters": {"file": SEED_ROSTERS, "sha256": "0" * 64},
+        },
+    }
+    with pytest.raises(ValueError):
+        matchup.seed_rosters(root, broken)
+
+
+def test_roster_weighting_current_rosters_never_look_ahead():
+    def forecast(fid, at, home, away, minutes):
+        players = [
+            {"player_id": f"{t}-{i}", "team": t, "minutes": minutes, "projection_status": "projected"}
+            for t in (home, away)
+            for i in range(2)
+        ]
+        game = {"home": home, "away": away}
+        return {
+            "kind": "forecast",
+            "provenance": "native",
+            "id": fid,
+            "captured_at": at,
+            "game": game,
+            "raw": {"players": players},
+        }
+
+    records = [
+        forecast("early", "2026-12-01T15:00:00+00:00", "LAL", "DEN", 20.0),
+        forecast("same-run", "2026-12-02T15:00:00+00:00", "LAL", "DEN", 25.0),
+        forecast("later", "2026-12-02T18:00:00+00:00", "LAL", "DEN", 30.0),
+    ]
+    game = {"home": "BOS", "away": "NYK"}
+    raw = {"players": [{"player_id": "b", "team": "BOS", "minutes": 240.0, "projection_status": "projected"}]}
+    current, sources = matchup.current_rosters(records, game, raw, "2026-12-02T15:00:00+00:00")
+    assert sources == {"LAL": "early", "DEN": "early", "BOS": "this_capture"}
+    assert current["LAL"] == {"LAL-0": 20.0, "LAL-1": 20.0} and current["BOS"] == {"b": 240.0}
+    assert "NYK" not in current  # No valid players: no roster, so no reweighting.
+
+
+def test_roster_weighting_capture_refits_per_game_and_validates(root, rows, config):
+    fixture_seed = seed(root, config)
+    fixture_seed.pop("sha256")
+    fixture_seed["created_at"] = "2026-11-06T03:00:00+00:00"
+    picked = [fixture_seed["observations"][i] for i in (0, 2, 31)]  # PHI-CLE, BOS-NYK, BOS-CHI.
+    fixture_seed["observations"] = [dict(o, verified_at=fixture_seed["created_at"]) for o in picked]
+    fixture_seed["sha256"] = digest(fixture_seed)
+    (root / "fixture_seed.json").write_text(json.dumps(fixture_seed))
+    base = {
+        **config,
+        "matchup": {
+            **config["matchup"],
+            "seed_file": "fixture_seed.json",
+            "seed_sha256": fixture_seed["sha256"],
+            "backfill_files": [],
+        },
+    }
+    cfg = roster_config(base, root)
+    http = FixtureHTTP(rows)
+    capture(root, cfg, http=http, now=dt(http.at))
+    version = Ledger(root).records("matchup_calibration")[0]
+    assert all("rosters" in o for o in version["manifest"]) and "roster_weighting" in version["settings"]
+    for forecast in Ledger(root).records("forecast"):
+        out = forecast["variants"]["adaptive"]
+        weighting = out["matchup_adjustment"]["roster_weighting"]
+        assert weighting["status"] == "weighted" and weighting["base_fit"] == version["id"]
+        assert weighting["sources"] == {"BOS": "this_capture", "NYK": "this_capture"}
+        # The fixture players share no minutes with the seed's BOS and NYK rotations, so every
+        # BOS or NYK history game gets zero weight. Their team terms fall to the prior, apart from
+        # the small share the centered team effects take from the PHI-CLE game.
+        adjustment = out["matchup_adjustment"]
+        for key in ("home_offense", "away_offense", "home_opponent_defense", "away_opponent_defense"):
+            assert abs(adjustment[key]) < 0.05
+        assert max(abs(version["params"]["offense_control"][t]) for t in ("BOS", "NYK")) > 0.05
+        slate, _ = matchup.apply(
+            matchup.capped_raw(forecast["raw"], forecast["game"], cfg["matchup"])[0],
+            forecast["game"],
+            version,
+            cfg["matchup"],
+        )
+        assert out["scoring"] != slate  # The per-game refit differs from the slate fit.
+    assert validate(root)["status"] == "valid"
+
+
+def test_roster_weighting_replay_follows_the_same_rule(root, config):
+    from sleeper_nba.season import _replay, replay_rows
+
+    plain_rows = replay_rows(_replay([], root, config, 2026)[0], config)
+    zero = roster_config(config, root, exponent=0.0)
+    zero_obs = _replay([], root, zero, 2026)[0]
+    assert all(o["rosters"] for o in zero_obs)
+    assert [r["margin"] for r in replay_rows(zero_obs, zero)] == pytest.approx(
+        [r["margin"] for r in plain_rows]
+    )
+    weighted = roster_config(config, root)
+    weighted_rows = replay_rows(_replay([], root, weighted, 2026)[0], weighted)
+    assert [r["game_id"] for r in weighted_rows] == [r["game_id"] for r in plain_rows]
+    assert [r["margin"] for r in weighted_rows] != pytest.approx([r["margin"] for r in plain_rows])
+    # Rosters known at a snapshot never come from a later snapshot.
+    obs = _replay([], root, weighted, 2026)[0]
+    index = matchup.replay_roster_index(obs)
+    first = matchup.replay_current_rosters(index, obs[0])
+    assert set(first) == {obs[0]["home"], obs[0]["away"]}
