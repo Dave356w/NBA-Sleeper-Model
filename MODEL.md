@@ -113,6 +113,22 @@ Research only: nothing here writes a ledger record or changes a forecast, select
 
 There is no position signal to fit, and no position term or version is proposed. This agrees with the 19 November player review: errors below team level cancel inside the team total.
 
+### How Sleeper redistributes an absent player's minutes, 9 December 2026 (owner request; no methodology change)
+
+Research only: nothing here writes a ledger record or changes a forecast, selection, grade or the public record. The question was whether Sleeper hands an unavailable player's projected minutes to teammates at his position. `research/position_redistribution_diagnostic.py` finds events where one player leaves a team's projection between two snapshots (at least 10 projected minutes before, at most 1 after) with no teammate entering (from at most 1 to at least 10 minutes). It compares each teammate's change in projected minutes with a position-blind benchmark that splits the freed minutes in proportion to earlier minutes. Positions are Sleeper's primary position, grouped G, F and C. Two sources were used:
+
+- *Within game*: consecutive native captures of the same game in the ledger, usually the first snapshot and the lock. This gave 57 events over 21 slates.
+- *Across games*: consecutive first snapshots of the same team, from the pinned `research/inputs/sleeper_first_players_2026-27_2026-12-08.csv` and `sleeper_positions_2026-12-08.json`. This gave 85 events over 38 slates.
+
+Intervals are 95% slate-bootstrap intervals, and p-values come from 5,000 shuffles of position labels within each event. Output: `research/output/position_redistribution_diagnostic_2026-27.json`.
+
+- **Full redistribution.** Teammates gain 0.98 (within game) and 1.01 (across games) of the leaver's minutes, which keeps the team at its minutes budget.
+- **Same-position preference.** Same-group teammates get 48% (within game) and 45% (across games) of the freed minutes, against 32% and 31% under the position-blind benchmark. Per earlier minute they gain 1.9 times as much as other teammates: 1.93 (1.22–2.91) within game and 1.88 (1.49–2.40) across games. Shuffling the labels gives p ≤ 0.002. The teammate gaining the most minutes shares the leaver's group in 54% and 46% of events, against 35% and 31% by chance.
+- **Fantasy-position overlap.** When a teammate counts as same position if his Sleeper fantasy positions overlap the leaver's, the share is 71% and 69% against about 50%, and the rate ratio is 2.5 and 2.3.
+- **By leaver position.** The preference is strongest when a center leaves: rate ratio 5.0 (2.5–10.4) within game and 3.0 (1.8–4.8) across games. It is clear for guards: 1.8 (1.05–3.4) and 1.9 (1.2–3.1). For forwards it is not distinguishable from position-blind: 1.2 (0.3–2.1) and 1.4 (0.9–2.1).
+
+Sleeper's projections therefore follow a depth-chart-like rule. Freed minutes go mostly to the leaver's positional backups, with the rest spread across the rotation, and the team total stays at its budget. The rule is applied to each team's own roster. With about three events per team, no team-specific variation in the rule can be measured. Nothing here changes the model. The 26 November position research found no position signal in the errors, so whatever rule Sleeper uses leaves no position pattern for a team-level correction.
+
 ### Margin and total slope, 26 November 2026 (owner request; no methodology change)
 
 Research only. The model uses Sleeper's projection with slope 1, because the team fit learns actual − projected. An in-sample check on the 230 games of the live team fit found slopes of actual on projected of 0.97 (0.71–1.25) for margin and 1.07 (0.65–1.48) for total. `research/slope_walk_forward.py` then tested a fitted slope walk-forward on the 230 games of the pooled v1.33 season record:
