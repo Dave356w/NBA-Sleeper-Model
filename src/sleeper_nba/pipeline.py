@@ -198,9 +198,21 @@ def build_variants(raw, game, records, config, captured_at, stage, quotes, previ
             # v1.32: a team projected above a full game's minutes is scaled down to it before
             # the team terms. Raw scores and the fixed control stay as Sleeper projected them.
             source, scales = matchup.capped_raw(raw, game, settings)
-            scoring, adjustment = matchup.apply(source, game, defense, settings)
+            # Roster weighting (when the fit's frozen settings carry it): refit the slate fit with
+            # each team's latest projected rotation known at this capture.
+            current, sources = (
+                matchup.current_rosters(records, game, raw, captured_at)
+                if matchup.roster_weighting(defense.get("settings"))
+                else (None, None)
+            )
+            scoring_fit, weighting = (
+                matchup.roster_weighted(defense, current, sources) if current is not None else (defense, None)
+            )
+            scoring, adjustment = matchup.apply(source, game, scoring_fit, settings)
             if scales is not None:
                 adjustment |= scales
+            if weighting is not None:
+                adjustment["roster_weighting"] = weighting
         output = probabilities(scoring, params)
         markets, selections = evaluate(output, params, quotes, captured_at, game, config, stage)
         variants[variant] = {
@@ -839,6 +851,15 @@ def validate(root):
                             raise ValueError("Matchup chronology or stage mismatch")
                         settings = r["config"].get("matchup")
                         source, _ = matchup.capped_raw(r["raw"], r["game"], settings)
+                        weighting = (output.get("matchup_adjustment") or {}).get("roster_weighting")
+                        if weighting is not None or matchup.roster_weighting(v.get("settings")):
+                            # Rebuild the capture's rosters from the ledger and refit (roster weighting).
+                            current, sources = matchup.current_rosters(
+                                records, r["game"], r["raw"], r["captured_at"]
+                            )
+                            v, rebuilt = matchup.roster_weighted(v, current, sources)
+                            if rebuilt != weighting:
+                                raise ValueError("Roster weighting not reproducible")
                         reproduced, _ = matchup.apply(source, r["game"], v, settings)
                         if reproduced != scoring:
                             raise ValueError("Matchup score not reproducible")

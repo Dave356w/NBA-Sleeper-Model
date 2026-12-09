@@ -13,10 +13,16 @@ fit (`stage_source`), and the fit refreshes once each slate is fully graded
 v1.25 (owner update, 19 November 2026): the fitted offense terms are applied to
 scores (`apply_offense: true`) and the defensive prior is 20. A fit record carries
 its frozen settings, so every earlier record keeps the defense-only scoring.
+
+v1.34 roster weighting (`roster_weighting`, owner update, 9 December 2026): each
+history team-game is also weighted by how much each team's Sleeper projected rotation
+then overlaps its latest projected rotation, refitting per game at capture.
+Configurations without the key fit and score exactly as before.
 """
 
 from __future__ import annotations
 
+import bisect
 import json
 import math
 from datetime import timedelta
@@ -24,13 +30,15 @@ from pathlib import Path
 
 import numpy as np
 
-from .common import ET, TEAMS, digest, dt, iso
+from .common import ET, TEAMS, digest, dt, iso, team
 
-METHOD = "sleeper_only_v1_33"
+METHOD = "sleeper_only_v1_34"
 # v1.31 (owner update, 19 November 2026): the team fit trains on game-day snapshots only.
 GAME_DAY_HISTORY = "game_day_latest"
 # A slate stops holding back a refit once its ungraded games are this old.
 PENDING_HOURS = 24
+# v1.34 (owner update, 9 December 2026): roster-similarity weighting of the team fit.
+ROSTER_METHOD = "projected_minutes_overlap_v1"
 TEAMS_SORTED = sorted(TEAMS)
 TEAM_INDEX = {t: i for i, t in enumerate(TEAMS_SORTED)}
 
@@ -151,6 +159,160 @@ def cap_seed(observations, root, settings):
     return out
 
 
+def roster_weighting(settings):
+    """The roster-weighting settings, or None for configurations without the key."""
+    entry = (settings or {}).get("roster_weighting")
+    if entry and entry.get("method") != ROSTER_METHOD:
+        raise ValueError(f"Unknown roster-weighting method: {entry.get('method')!r}")
+    return entry
+
+
+def team_rosters(players, teams):
+    """Sleeper player id -> projected minutes for each of `teams`, from a snapshot's valid players."""
+    out = {t: {} for t in teams}
+    for p in players:
+        try:
+            code = team(p.get("team"))
+        except ValueError:
+            continue
+        if (
+            code in out
+            and p.get("projection_status", "projected") == "projected"
+            and (p.get("minutes") or 0) > 0
+        ):
+            out[code][str(p["player_id"])] = float(p["minutes"])
+    return out
+
+
+def seed_rosters(root, settings):
+    """Pinned player minutes of the seed and backfill snapshots, keyed by (game, snapshot)."""
+    entry = roster_weighting(settings)
+    if not entry or not entry.get("seed_rosters"):
+        return {}
+    data = _pinned(root, entry["seed_rosters"]["file"], entry["seed_rosters"]["sha256"], "seed rosters")
+    return {(r["game_id"], iso(dt(r["snapshot_utc"]))): r["rosters"] for r in data["rows"]}
+
+
+def with_seed_rosters(observations, root, settings):
+    """Attach pinned rosters to seed or backfill observations; unchanged without roster weighting."""
+    if not roster_weighting(settings):
+        return observations
+    rosters = seed_rosters(root, settings)
+    out = []
+    for o in observations:
+        found = rosters.get((o["game_id"], iso(dt(o["snapshot_utc"]))))
+        if found is None or o["home"] not in found or o["away"] not in found:
+            raise ValueError(f"No pinned rosters for seed game {o['game_id']}")
+        out.append({**o, "rosters": {o["home"]: found[o["home"]], o["away"]: found[o["away"]]}})
+    return out
+
+
+def similarity(then, now):
+    """Share of a past game's projected minutes held by players in the current projection.
+
+    Each player counts min(minutes then, minutes now), so a role that shrank counts in part.
+    1 means the same rotation, 0 no shared minutes. A missing roster on either side scores 1:
+    no information means no reweighting.
+    """
+    if not then or not now:
+        return 1.0
+    total = sum(then.values())
+    if total <= 0:
+        return 1.0
+    return min(1.0, sum(min(m, now.get(pid, 0.0)) for pid, m in then.items()) / total)
+
+
+def roster_factors(observations, current, settings):
+    """Per training row (home row, then away row of each game): sim(scorer)^k * sim(defender)^k."""
+    k = float(roster_weighting(settings)["exponent"])
+    out = []
+    for o in observations:
+        rosters = o.get("rosters") or {}
+        for scorer, defender in ((o["home"], o["away"]), (o["away"], o["home"])):
+            out.append(
+                similarity(rosters.get(scorer), current.get(scorer)) ** k
+                * similarity(rosters.get(defender), current.get(defender)) ** k
+            )
+    return np.asarray(out, dtype=float)
+
+
+def current_rosters(records, game, raw, captured_at):
+    """Each team's latest projected rotation known at a capture (roster weighting).
+
+    The two teams of the game use this capture. Every other team uses its latest native forecast
+    captured strictly before `captured_at`, so a snapshot from the same or a later capture run is
+    never used. Returns the rosters and, per team, the forecast id it came from.
+    """
+    rosters, sources = {}, {}
+    forecasts = sorted(
+        (r for r in records if r["kind"] == "forecast" and r.get("provenance") == "native"),
+        key=lambda r: (dt(r["captured_at"]), r["id"]),
+    )
+    for f in forecasts:
+        if dt(f["captured_at"]) >= dt(captured_at) or "players" not in f.get("raw", {}):
+            continue
+        teams = (f["game"]["home"], f["game"]["away"])
+        for code, value in team_rosters(f["raw"]["players"], teams).items():
+            if value:
+                rosters[code], sources[code] = value, f["id"]
+    for code, value in team_rosters(raw.get("players", []), (game["home"], game["away"])).items():
+        if value:
+            rosters[code], sources[code] = value, "this_capture"
+    return rosters, sources
+
+
+def replay_roster_index(observations):
+    """Per team, the replay snapshots' times and rosters in capture order (roster weighting)."""
+    by_team = {}
+    for o in sorted(observations, key=lambda o: (dt(o["snapshot_utc"]), o["game_id"])):
+        for code, value in (o.get("rosters") or {}).items():
+            if value:
+                times, values = by_team.setdefault(code, ([], []))
+                times.append(dt(o["snapshot_utc"]))
+                values.append(value)
+    return by_team
+
+
+def replay_current_rosters(index, observation):
+    """The replay's analogue of `current_rosters`: the game's own snapshot for its two teams, and
+    each other team's latest replay snapshot captured strictly before it."""
+    at = dt(observation["snapshot_utc"])
+    out = {}
+    for code, (times, values) in index.items():
+        i = bisect.bisect_left(times, at)
+        if i:
+            out[code] = values[i - 1]
+    for code, value in (observation.get("rosters") or {}).items():
+        if value:
+            out[code] = value
+    return out
+
+
+def roster_weighted(version, current, sources=None):
+    """A slate fit refitted with one capture's rosters (roster weighting).
+
+    Returns the version to score with and the record of what was done, or the version itself and
+    None when the fit's own frozen settings carry no roster weighting or it has no manifest (the
+    defaults). A weighted refit that fails keeps the slate fit, labelled as a fallback.
+    """
+    settings = version.get("settings") or {}
+    entry = roster_weighting(settings)
+    if not entry or not version.get("manifest"):
+        return version, None
+    info = {
+        "method": entry["method"],
+        "exponent": entry["exponent"],
+        "base_fit": version["id"],
+        "current_rosters_sha256": digest(current),
+        "sources": sources or {},
+    }
+    try:
+        fitted = fit(version["manifest"], settings, version["training_cutoff"], current)
+    except (ValueError, np.linalg.LinAlgError) as exc:
+        return version, {**info, "status": "fallback_unweighted", "reason": str(exc)}
+    return {**version, "params": fitted["params"]}, {**info, "status": "weighted"}
+
+
 def seed_observations(root, config, stage, season, cutoff):
     if stage != "first" or not config.get("matchup", {}).get("seed_file"):
         return []
@@ -163,7 +325,8 @@ def seed_observations(root, config, stage, season, cutoff):
         for o in seed["observations"]
         if o["stage"] == stage and o["season"] == season and dt(o["verified_at"]) <= dt(cutoff)
     ]
-    return cap_seed(observations, root, config.get("matchup"))
+    observations = cap_seed(observations, root, config.get("matchup"))
+    return with_seed_rosters(observations, root, config.get("matchup"))
 
 
 def on_game_day(snapshot_utc, tip_utc):
@@ -239,6 +402,8 @@ def eligible_observations(records, root, config, stage, season, cutoff):
             observation = capped(
                 observation, minutes.get(game["home"]), minutes.get(game["away"]), config["matchup"]
             )
+        if roster_weighting(config.get("matchup")):
+            observation["rosters"] = team_rosters(f["raw"].get("players", []), (game["home"], game["away"]))
         observations[game["game_id"]] = observation
     valid = []
     for o in observations.values():
@@ -262,7 +427,13 @@ def eligible_observations(records, root, config, stage, season, cutoff):
     return sorted(valid, key=lambda o: (dt(o["tip_utc"]), o["game_id"]))
 
 
-def fit(observations, settings, cutoff):
+def fit(observations, settings, cutoff, current=None):
+    """Weighted ridge fit of the team terms.
+
+    With `roster_weighting` in the settings and `current` rosters (team -> player -> projected
+    minutes), each row is also weighted by `roster_factors`. The recorded slate fit passes no
+    rosters and is unweighted; a forecast refits from its manifest with the rosters of its capture.
+    """
     nteams = len(TEAMS_SORTED)
     coefficients = np.zeros(2 + 2 * nteams)
     w = calendar_weights(observations, cutoff, settings["half_life_days"])
@@ -278,6 +449,8 @@ def fit(observations, settings, cutoff):
             )
         X = np.asarray(X)
         weights = np.repeat(w, 2)
+        if current is not None and roster_weighting(settings):
+            weights = weights * roster_factors(observations, current, settings)
         penalty = np.r_[
             settings["global_prior"],
             settings["venue_prior"],

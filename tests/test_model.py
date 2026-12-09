@@ -500,7 +500,7 @@ def test_v1_29_late_lock_window_and_timing_labels(game, config):
 
 
 def test_v1_33_scale_starts_at_and_shrinks_toward_its_prior_centre(config):
-    assert config["methodology"] == "sleeper_only_v1_33"
+    assert config["methodology"] >= "sleeper_only_v1_33"  # Unchanged by later versions.
     assert config["wp_prior_centre"] == config["wp_initial"] == 13.3
     assert adaptive_defaults(config) == {**DEFAULTS, "wp_a": 13.3}
     assert adaptive_defaults(None) == DEFAULTS  # The fixed control and legacy configs keep 10.
