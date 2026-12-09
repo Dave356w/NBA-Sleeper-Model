@@ -1,7 +1,9 @@
 """Roster-similarity weighting of the team fit, replayed through the production code (research only).
 
-Owner request, 9 December 2026. Nothing here writes a ledger record or changes a forecast, selection,
-grade or the public record; the live configuration does not carry `matchup.roster_weighting`.
+Owner request, 9 December 2026; the evidence for v1.34, which adopted the rule the same day. Nothing
+here writes a ledger record or changes a forecast, selection, grade or the public record. The baseline
+is the v1.33 configuration as frozen (tag `sleeper_only_v1_33`, no `roster_weighting`); the variant is
+the same configuration with the v1.34 key, so both pool the same live v1.33 forecasts.
 
 Games: the pooled v1.33 season record (season replay plus live first-stage v1.33 forecasts), minutes
 capped as in v1.32, each scored walk-forward by `season.replay_rows` with its confidence scale. The
@@ -37,6 +39,16 @@ OUTPUT = "research/output/roster_weighting_replay_2026-27.json"
 SEED_ROSTERS = "data/calibration_seeds/seed_rosters_2026-27.json"
 BOOT = 2000
 CONTROLS = (1.5, 2.0, 3.0)
+
+
+STUDY_TAG = "sleeper_only_v1_33"
+
+
+def frozen_v1_33(config):
+    out = copy.deepcopy(config)
+    out["methodology"] = STUDY_TAG
+    out["matchup"].pop("roster_weighting", None)
+    return out
 
 
 def weighted_config(config, root, exponent=2.0):
@@ -134,7 +146,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     root = Path(args.root)
     records = Ledger(root).records()
-    config = load_config(root)
+    config = frozen_v1_33(load_config(root))
     weighted = weighted_config(config, root)
     base_obs = pooled_observations(records, root, config)
     weighted_obs = pooled_observations(records, root, weighted)

@@ -14,7 +14,7 @@ v1.25 (owner update, 19 November 2026): the fitted offense terms are applied to
 scores (`apply_offense: true`) and the defensive prior is 20. A fit record carries
 its frozen settings, so every earlier record keeps the defense-only scoring.
 
-Roster weighting (`roster_weighting`, implemented 9 December 2026, not active): each
+v1.34 roster weighting (`roster_weighting`, owner update, 9 December 2026): each
 history team-game is also weighted by how much each team's Sleeper projected rotation
 then overlaps its latest projected rotation, refitting per game at capture.
 Configurations without the key fit and score exactly as before.
@@ -32,12 +32,12 @@ import numpy as np
 
 from .common import ET, TEAMS, digest, dt, iso, team
 
-METHOD = "sleeper_only_v1_33"
+METHOD = "sleeper_only_v1_34"
 # v1.31 (owner update, 19 November 2026): the team fit trains on game-day snapshots only.
 GAME_DAY_HISTORY = "game_day_latest"
 # A slate stops holding back a refit once its ungraded games are this old.
 PENDING_HOURS = 24
-# Roster-similarity weighting of the team fit (implemented 9 December 2026, not active).
+# v1.34 (owner update, 9 December 2026): roster-similarity weighting of the team fit.
 ROSTER_METHOD = "projected_minutes_overlap_v1"
 TEAMS_SORTED = sorted(TEAMS)
 TEAM_INDEX = {t: i for i, t in enumerate(TEAMS_SORTED)}

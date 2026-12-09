@@ -580,10 +580,20 @@ def roster_config(config, root, exponent=2.0):
     return {**config, "matchup": {**config["matchup"], "roster_weighting": weighting}}
 
 
-def test_roster_weighting_is_off_in_the_live_configuration(config):
-    assert matchup.roster_weighting(config["matchup"]) is None
+def unweighted(config):
+    """The configuration as frozen before v1.34, without roster weighting."""
+    return {**config, "matchup": {k: v for k, v in config["matchup"].items() if k != "roster_weighting"}}
+
+
+def test_v1_34_roster_weighting_is_live_and_earlier_configurations_are_unweighted(root, config):
+    assert config["methodology"] == matchup.METHOD == "sleeper_only_v1_34"
+    assert config["matchup"]["roster_weighting"] == roster_config(config, root)["matchup"]["roster_weighting"]
+    assert matchup.roster_weighting(unweighted(config)["matchup"]) is None
     with pytest.raises(ValueError):
         matchup.roster_weighting({"roster_weighting": {"method": "knn", "exponent": 2}})
+    # A fit record frozen without the key is refitted by nobody: forecasts score it as recorded.
+    version = {"id": "matchup:old", "settings": unweighted(config)["matchup"], "manifest": [{}]}
+    assert matchup.roster_weighted(version, {"BOS": {"x": 240.0}}) == (version, None)
 
 
 def test_roster_similarity_and_row_factors(root, config):
@@ -609,7 +619,7 @@ def test_roster_weighting_with_exponent_zero_is_the_unweighted_fit(root, config)
     observations = matchup.eligible_observations([], root, weighted, "first", 2026, iso(at))
     assert all(o["rosters"][o["home"]] and o["rosters"][o["away"]] for o in observations)
     current = {o["home"]: {"x": 240.0} for o in observations}  # Shares nothing with any history.
-    plain = matchup.fit(observations, config["matchup"], iso(at))["params"]
+    plain = matchup.fit(observations, unweighted(config)["matchup"], iso(at))["params"]
     zero = matchup.fit(observations, weighted["matchup"], iso(at), current)["params"]
     assert zero == plain
     squared = matchup.fit(observations, roster_config(config, root)["matchup"], iso(at), current)["params"]
@@ -714,7 +724,8 @@ def test_roster_weighting_capture_refits_per_game_and_validates(root, rows, conf
 def test_roster_weighting_replay_follows_the_same_rule(root, config):
     from sleeper_nba.season import _replay, replay_rows
 
-    plain_rows = replay_rows(_replay([], root, config, 2026)[0], config)
+    plain = unweighted(config)
+    plain_rows = replay_rows(_replay([], root, plain, 2026)[0], plain)
     zero = roster_config(config, root, exponent=0.0)
     zero_obs = _replay([], root, zero, 2026)[0]
     assert all(o["rosters"] for o in zero_obs)
