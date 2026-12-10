@@ -252,6 +252,25 @@ Research only. Market lines may not enter the score, so the candidates use only 
 
 Conclusion: nothing in the model's own data improves spreads or totals measurably. The market's edge of about 0.3–0.4 points of MAE on each comes from information the Sleeper projections do not contain. Spread and total quotes stay context only.
 
+### Experimental neural network on matchup data points, 10 December 2026 (owner request; no methodology change)
+
+`research/nn_feature_replay.py` (needs `scikit-learn`, research only); output `research/output/nn_feature_replay_2026-27.json`. Nothing from it feeds scoring, selections, grades, training or calibration.
+
+- **Setup.** The pooled v1.34 season (305 games), predicted slate by slate from games graded before each slate's noon-ET cutoff. Slates with fewer than 100 training games are skipped, leaving 197 games on 30 slates from 6 November.
+- **Features.** Sleeper data only: raw and capped projected scores, team minutes, rotation size and concentration, rotation overlap with the team's previous snapshot, the walk-forward v1.34 margin and total, each team's top 10 players' projected minutes and points, and team indicators. No prices, results, box scores or rest.
+- **Models.** Hyperparameters were fixed before the run: ridge regression and an MLP (16 hidden units, L2 alpha 1.0, 5-seed average) on the 16 core features and on all 116 features. Each model's win-probability scale is fitted on its last 20% of training games.
+
+| Model | Log loss vs v1.34 | Margin MAE vs v1.34 | Total MAE vs v1.34 |
+|---|---|---|---|
+| Ridge, core | +0.007 (−0.025 to +0.043) | +0.75 (+0.03 to +1.44) | +1.06 (+0.17 to +2.05) |
+| Ridge, all | +0.017 (−0.048 to +0.078) | +3.36 (+2.03 to +4.78) | +4.36 (+2.54 to +6.16) |
+| MLP, core | +0.057 (−0.001 to +0.117) | +3.55 (+2.31 to +4.83) | +5.35 (+3.40 to +7.12) |
+| MLP, all | +0.019 (−0.036 to +0.074) | +2.66 (+1.53 to +3.88) | +3.21 (+1.47 to +4.97) |
+
+Positive is worse; 95% slate-bootstrap intervals. v1.34 on the same games: log loss 0.6221, margin MAE 10.84, total MAE 14.79.
+- **Sensitivity (not saved).** L2 alpha 10 and 50 move the MLPs toward v1.34: at 50, margin MAE is +0.23 (core) and +0.65 (all). Neither beats v1.34.
+- **Conclusion.** Every learned model is worse than v1.34, and adding player-level and team features makes it worse. With 100–290 training games, the networks overfit. One season of previously inspected games cannot support a learned model of this size. Not adopted.
+
 ## v1.31 methodology — game-day snapshots in the team fit (still current)
 
 Owner update, 19 November 2026. One change; everything else is unchanged from v1.30. New forecasts are tagged `sleeper_only_v1_31`; frozen records of every earlier version, and their grades, fits and calibrations, are never rewritten.
