@@ -105,11 +105,14 @@ def features(obs, rows, players):
             plist = sorted(snap[code].values(), key=lambda x: (-x[0], -x[1]))
             minutes = np.array([m for m, _ in plist])
             points = np.array([p for _, p in plist])
-            proj = o[f"projected_{side}_score"]
+            # The pooled observations already carry the v1.32 capped score; the raw projection is
+            # recovered by undoing the recorded scale (never above 1, so never zero).
+            capped = o[f"projected_{side}_score"]
+            proj = capped / o.get(f"{side}_minutes_scale", 1.0)
             roster = {pid: m for pid, (m, _) in snap[code].items()}
             core += [
                 proj,
-                proj * o.get(f"{side}_minutes_scale", 1.0),
+                capped,
                 minutes.sum(),
                 len(plist),
                 minutes[:5].sum() / minutes.sum(),

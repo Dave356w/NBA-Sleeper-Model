@@ -262,13 +262,13 @@ Conclusion: nothing in the model's own data improves spreads or totals measurabl
 
 | Model | Log loss vs v1.34 | Margin MAE vs v1.34 | Total MAE vs v1.34 |
 |---|---|---|---|
-| Ridge, core | +0.007 (−0.025 to +0.043) | +0.75 (+0.03 to +1.44) | +1.06 (+0.17 to +2.05) |
-| Ridge, all | +0.017 (−0.048 to +0.078) | +3.36 (+2.03 to +4.78) | +4.36 (+2.54 to +6.16) |
-| MLP, core | +0.057 (−0.001 to +0.117) | +3.55 (+2.31 to +4.83) | +5.35 (+3.40 to +7.12) |
-| MLP, all | +0.019 (−0.036 to +0.074) | +2.66 (+1.53 to +3.88) | +3.21 (+1.47 to +4.97) |
+| Ridge, core | +0.005 (−0.027 to +0.043) | +0.69 (−0.01 to +1.41) | +1.12 (+0.26 to +2.11) |
+| Ridge, all | +0.019 (−0.046 to +0.079) | +3.33 (+2.05 to +4.70) | +4.47 (+2.68 to +6.27) |
+| MLP, core | +0.051 (−0.008 to +0.114) | +3.54 (+2.11 to +5.12) | +4.75 (+2.83 to +6.49) |
+| MLP, all | +0.020 (−0.037 to +0.078) | +2.43 (+1.35 to +3.54) | +3.28 (+1.54 to +5.07) |
 
 Positive is worse; 95% slate-bootstrap intervals. v1.34 on the same games: log loss 0.6221, margin MAE 10.84, total MAE 14.79.
-- **Sensitivity (not saved).** L2 alpha 10 and 50 move the MLPs toward v1.34: at 50, margin MAE is +0.23 (core) and +0.65 (all). Neither beats v1.34.
+- **Sensitivity (not saved).** L2 alpha 10 and 50 move the MLPs toward v1.34: at 50, margin MAE is +0.21 (core) and +0.58 (all). Neither beats v1.34.
 - **Conclusion.** Every learned model is worse than v1.34, and adding player-level and team features makes it worse. With 100–290 training games, the networks overfit. One season of previously inspected games cannot support a learned model of this size. Not adopted.
 
 ## v1.31 methodology — game-day snapshots in the team fit (still current)
