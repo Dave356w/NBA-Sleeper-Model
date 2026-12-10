@@ -123,6 +123,9 @@ def replay_forecasts(records, versions):
         if key in forecasts:
             raise ValueError(f"Duplicate frozen stage: {key}")
         forecasts[key] = f
+    # Roster weighting (v1.34) reads each other team's latest native forecast captured before the
+    # capture (`matchup.current_rosters`), so the rebuild needs the forecasts as well as the fits.
+    inputs = versions + [r for r in records if r["kind"] == "forecast" and r.get("provenance") == "native"]
 
     candidates = sorted(
         (r for r in records if r["kind"] == "snapshot_candidate"),
@@ -154,7 +157,7 @@ def replay_forecasts(records, versions):
             f = forecasts.get(key)
             if f and "candidate_id" not in f and dt(f["captured_at"]) < dt(at):
                 continue  # A stage already frozen before candidate journaling began.
-            variants = build_variants(raw, game, versions, cfg, at, stage, quotes)
+            variants = build_variants(raw, game, inputs, cfg, at, stage, quotes)
             if stage == "first" and not first_window_open(game, cfg, at, first_is_priced(variants)):
                 continue
             if not f or f.get("candidate_id") != c["id"]:
@@ -189,7 +192,7 @@ def replay_forecasts(records, versions):
             variants = selected[key]
         else:
             raw = aggregate(f["game"], f["raw"]["raw_rows"], at, cfg)
-            variants = build_variants(raw, f["game"], versions, cfg, at, f["stage"], legacy_quotes(f))
+            variants = build_variants(raw, f["game"], inputs, cfg, at, f["stage"], legacy_quotes(f))
         for name, expected in variants.items():
             stored = f["variants"][name]
             if not matchup.enabled(cfg) and "scoring" not in stored:

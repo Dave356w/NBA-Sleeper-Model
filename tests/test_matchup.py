@@ -677,15 +677,16 @@ def test_roster_weighting_current_rosters_never_look_ahead():
     assert "NYK" not in current  # No valid players: no roster, so no reweighting.
 
 
-def test_roster_weighting_capture_refits_per_game_and_validates(root, rows, config):
+def fixture_seed_config(root, config):
+    """A three-game seed (PHI-CLE, BOS-NYK, BOS-CHI) known before the fixture captures."""
     fixture_seed = seed(root, config)
     fixture_seed.pop("sha256")
     fixture_seed["created_at"] = "2026-11-06T03:00:00+00:00"
-    picked = [fixture_seed["observations"][i] for i in (0, 2, 31)]  # PHI-CLE, BOS-NYK, BOS-CHI.
+    picked = [fixture_seed["observations"][i] for i in (0, 2, 31)]
     fixture_seed["observations"] = [dict(o, verified_at=fixture_seed["created_at"]) for o in picked]
     fixture_seed["sha256"] = digest(fixture_seed)
     (root / "fixture_seed.json").write_text(json.dumps(fixture_seed))
-    base = {
+    return {
         **config,
         "matchup": {
             **config["matchup"],
@@ -694,7 +695,10 @@ def test_roster_weighting_capture_refits_per_game_and_validates(root, rows, conf
             "backfill_files": [],
         },
     }
-    cfg = roster_config(base, root)
+
+
+def test_roster_weighting_capture_refits_per_game_and_validates(root, rows, config):
+    cfg = roster_config(fixture_seed_config(root, config), root)
     http = FixtureHTTP(rows)
     capture(root, cfg, http=http, now=dt(http.at))
     version = Ledger(root).records("matchup_calibration")[0]
@@ -718,6 +722,57 @@ def test_roster_weighting_capture_refits_per_game_and_validates(root, rows, conf
             cfg["matchup"],
         )
         assert out["scoring"] != slate  # The per-game refit differs from the slate fit.
+    assert validate(root)["status"] == "valid"
+
+
+class TwoGameHTTP(FixtureHTTP):
+    """The BOS-NYK fixture plus a later PHI-CLE game; `games` sets which are on the scoreboard."""
+
+    def __init__(self, rows, games):
+        extra = [
+            {
+                **row,
+                "game_id": "sleeper-fixture-2",
+                "player_id": row["player_id"].replace("BOS", "PHI").replace("NYK", "CLE"),
+                "team": {"BOS": "PHI", "NYK": "CLE"}[row["team"]],
+                "opponent": {"BOS": "PHI", "NYK": "CLE"}[row["opponent"]],
+            }
+            for row in rows
+        ]
+        super().__init__(rows + extra)
+        self.games = games
+
+    def second(self):
+        event = copy.deepcopy(self.event())
+        event["id"], event["date"] = "fixture-2", "2026-11-07T23:00Z"
+        home, away = event["competitions"][0]["competitors"]
+        home["team"] = {"abbreviation": "PHI", "displayName": "Philadelphia 76ers"}
+        away["team"] = {"abbreviation": "CLE", "displayName": "Cleveland Cavaliers"}
+        return event
+
+    def request(self, url, params=None):
+        out = super().request(url, params)
+        if "scoreboard" in url and params["dates"] == "20261107":
+            events = {"fixture-1": self.event, "fixture-2": self.second}
+            out["payload"] = {"events": [events[g]() for g in self.games]}
+        return out
+
+
+def test_roster_weighting_validation_rebuilds_other_teams_earlier_rosters(root, rows, config):
+    # A forecast weights its fit with every other team's latest earlier forecast. The cutoff
+    # replay must rebuild those rosters from the ledger too, not only the game's own capture.
+    cfg = roster_config(fixture_seed_config(root, config), root)
+    early = TwoGameHTTP(rows, ("fixture-2",))
+    early.at = "2026-11-07T15:00:00+00:00"
+    capture(root, cfg, http=early, now=dt(early.at))
+    later = TwoGameHTTP(rows, ("fixture-1", "fixture-2"))
+    capture(root, cfg, http=later, now=dt(later.at))
+    forecasts = {f["game"]["game_id"]: f for f in Ledger(root).records("forecast")}
+    sources = forecasts["fixture-1"]["variants"]["adaptive"]["matchup_adjustment"]["roster_weighting"][
+        "sources"
+    ]
+    second = forecasts["fixture-2"]["id"]
+    assert sources == {"PHI": second, "CLE": second, "BOS": "this_capture", "NYK": "this_capture"}
     assert validate(root)["status"] == "valid"
 
 
