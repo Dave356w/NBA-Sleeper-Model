@@ -161,7 +161,7 @@
       "winner_count": 304,
       "correct": 200,
       "accuracy": 0.6578947368421053,
-      "log_loss": 0.6143696150138971,
+      "log_loss": 0.6143696150138972,
       "brier": 0.21331904688942108,
       "expected_home_wins": 159.53682796538556,
       "actual_home_wins": 152,
@@ -281,7 +281,7 @@
           "bucket": "3\u20136h",
           "n": 24,
           "accuracy": 0.75,
-          "log_loss": 0.5208628708444076,
+          "log_loss": 0.5208628708444077,
           "brier": 0.1736582155456705
         },
         {
@@ -444,14 +444,14 @@
           "bucket": "3\u20136h",
           "n": 194,
           "accuracy": 0.634020618556701,
-          "log_loss": 0.6562078859148163,
+          "log_loss": 0.6562078859148162,
           "brier": 0.22994519762327845
         }
       ],
       "monthly": {
         "2026-11": {
           "n": 152,
-          "log_loss": 0.635109071958462,
+          "log_loss": 0.6351090719584619,
           "brier": 0.22028940829245103
         },
         "2026-12": {
@@ -466,7 +466,7 @@
       "winner_count": 203,
       "correct": 128,
       "accuracy": 0.6305418719211823,
-      "log_loss": 0.651618506304718,
+      "log_loss": 0.6516185063047182,
       "brier": 0.22737972588720726,
       "expected_home_wins": 105.74282299791506,
       "actual_home_wins": 105,
@@ -2316,19 +2316,19 @@
     "first": {
       "n": 304,
       "slates": 31,
-      "adaptive_minus_fixed_log_loss": -0.00795896132382446,
+      "adaptive_minus_fixed_log_loss": -0.007958961323824463,
       "confidence_interval_95": [
-        -0.03026546973697412,
-        0.012309190713204292
+        -0.030265469736974124,
+        0.012309190713204287
       ],
       "exploratory": false
     },
     "lock": {
       "n": 203,
       "slates": 29,
-      "adaptive_minus_fixed_log_loss": -0.0044705752173018936,
+      "adaptive_minus_fixed_log_loss": -0.004470575217301901,
       "confidence_interval_95": [
-        -0.03103816482565811,
+        -0.031038164825658125,
         0.02379507832587116
       ],
       "exploratory": true
