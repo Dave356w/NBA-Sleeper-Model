@@ -861,7 +861,10 @@ def validate(root):
                             if rebuilt != weighting:
                                 raise ValueError("Roster weighting not reproducible")
                         reproduced, _ = matchup.apply(source, r["game"], v, settings)
-                        if reproduced != scoring:
+                        if reproduced.keys() != scoring.keys() or any(
+                            not math.isclose(reproduced[k], scoring[k], rel_tol=1e-10, abs_tol=1e-10)
+                            for k in scoring
+                        ):
                             raise ValueError("Matchup score not reproducible")
                     elif not output["matchup_id"].startswith("matchup-defaults:"):
                         raise ValueError("Missing matchup version")
