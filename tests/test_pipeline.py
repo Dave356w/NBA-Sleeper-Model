@@ -782,3 +782,34 @@ def test_v1_29_late_lock_after_a_failed_on_time_window(root, rows, config):
     assert outcome["status"] == "locked" and outcome["late"] is True
     (row,) = summarize_lock_outcomes({outcome["instance_id"]: outcome})
     assert (row["games"], row["locked"], row["late"], row["missed"]) == (1, 1, 1, 0)
+
+
+def test_validate_allows_refit_float_ulp_drift_in_matchup_score(root, rows, config, monkeypatch):
+    # Regression (19 December 2026): roster-weighted refits can differ by ~1 ULP (~1.4e-14)
+    # across BLAS/runner builds; validate() should tolerate 1e-10 float noise like matchup_calibration,
+    # while still rejecting real score discrepancies.
+    http = FixtureHTTP(rows)
+    http.at = "2026-11-07T21:40:00Z"
+    monkeypatch.setattr("sleeper_nba.common.utcnow", lambda: dt(http.at))
+    monkeypatch.setattr("sleeper_nba.pipeline.utcnow", lambda: dt(http.at))
+    refit(root, config, now=dt(http.at))
+    assert capture(root, config, http=http, now=dt(http.at))["forecasts"] == 1
+
+    from sleeper_nba import matchup
+
+    orig_apply = matchup.apply
+
+    def apply_with_ulp(raw, game, version, settings=None):
+        score, adj = orig_apply(raw, game, version, settings)
+        return {**score, "home_score": score["home_score"] + 1.4210854715202004e-14}, adj
+
+    monkeypatch.setattr("sleeper_nba.pipeline.matchup.apply", apply_with_ulp)
+    assert validate(root)["status"] == "valid"
+
+    def apply_with_real_drift(raw, game, version, settings=None):
+        score, adj = orig_apply(raw, game, version, settings)
+        return {**score, "home_score": score["home_score"] + 1e-6}, adj
+
+    monkeypatch.setattr("sleeper_nba.pipeline.matchup.apply", apply_with_real_drift)
+    with pytest.raises(ValueError, match="Matchup score not reproducible"):
+        validate(root)
