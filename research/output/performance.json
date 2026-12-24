@@ -295,7 +295,7 @@
           "bucket": "3\u20136h",
           "n": 24,
           "accuracy": 0.75,
-          "log_loss": 0.5208628708444077,
+          "log_loss": 0.5208628708444076,
           "brier": 0.1736582155456705
         },
         {
@@ -465,7 +465,7 @@
       "monthly": {
         "2026-11": {
           "n": 152,
-          "log_loss": 0.6351090719584619,
+          "log_loss": 0.635109071958462,
           "brier": 0.22028940829245103
         },
         "2026-12": {
@@ -2688,20 +2688,20 @@
     "first": {
       "n": 394,
       "slates": 43,
-      "adaptive_minus_fixed_log_loss": -0.010985921026794262,
+      "adaptive_minus_fixed_log_loss": -0.01098592102679426,
       "confidence_interval_95": [
         -0.031108347461936407,
-        0.006713285460547696
+        0.006713285460547693
       ],
       "exploratory": false
     },
     "lock": {
       "n": 292,
       "slates": 41,
-      "adaptive_minus_fixed_log_loss": -0.004177429351019943,
+      "adaptive_minus_fixed_log_loss": -0.004177429351019936,
       "confidence_interval_95": [
-        -0.02612805257050658,
-        0.0198350105156116
+        -0.02612805257050657,
+        0.019835010515611606
       ],
       "exploratory": false
     }
