@@ -1,5 +1,5 @@
 {
-  "code_commit": "edd26e05d17f08ef063bf92ec2df274bb83616d5",
+  "code_commit": "2d7685d27dca75eac829d0399c5219f7900fc291",
   "config": {
     "ats_bias_bounds": [
       -15.0,
@@ -111,26 +111,26 @@
     "wp_prior_centre": 13.3
   },
   "config_hash": "b6703afac2fd5722768ea75af2d812e7397c098cf396d06176392677fdbb7ccc",
-  "created_at": "2026-12-24T00:07:18.737528+00:00",
+  "created_at": "2026-12-25T00:39:07.886044+00:00",
   "diagnostics": {
-    "alpha": 0.6731284047503764,
+    "alpha": 0.674540492833707,
     "ats_bias_target": 0.0,
-    "ats_sigma_target": 13.75060052727823,
-    "n": 400,
-    "n_eff": 205.93052884767343,
+    "ats_sigma_target": 14.426147374376539,
+    "n": 415,
+    "n_eff": 207.2578855375245,
     "totals_bias_target": 0.0,
-    "totals_sigma_target": 18.38819181498086,
-    "weight_sum": 106.00672486972107,
-    "wp_fit": 14.082281912057242,
-    "wp_grid_range": 10.319662283530377,
-    "wp_objective": 66.13747409815261,
-    "wp_target": 13.821641549390389
+    "totals_sigma_target": 18.6383674550318,
+    "weight_sum": 106.35574299234995,
+    "wp_fit": 14.751560377182885,
+    "wp_grid_range": 11.434043780891102,
+    "wp_objective": 66.88040589527643,
+    "wp_target": 14.262535406473395
   },
-  "id": "calibration:b0fb7eca4296cb2abeb94a358bf55196ecc686fa29bb8c82658c0312beee4b30",
+  "id": "calibration:91c095a4e502d82b345306fd708c609b3464dfd8e58e1180e943abd09c6fb60d",
   "kind": "calibration",
   "manifest": [
     {
-      "age": 399,
+      "age": 414,
       "ats_residual": 7.799999999999997,
       "game_id": "401909093",
       "home_won": true,
@@ -139,10 +139,10 @@
       "segment": "replay_legacy",
       "totals_residual": -15.21999999999997,
       "verified_at": "2026-10-23T12:00:00.000000+00:00",
-      "weight": 0.025033433674675684
+      "weight": 0.02179286978672509
     },
     {
-      "age": 398,
+      "age": 413,
       "ats_residual": 6.510000000000019,
       "game_id": "401909094",
       "home_won": true,
@@ -151,10 +151,10 @@
       "segment": "replay_legacy",
       "totals_residual": -54.72999999999999,
       "verified_at": "2026-10-23T12:00:00.000000+00:00",
-      "weight": 0.02526586412999569
+      "weight": 0.021995212250531082
     },
     {
-      "age": 397,
+      "age": 412,
       "ats_residual": 2.410000000000011,
       "game_id": "401909095",
       "home_won": true,
@@ -163,10 +163,10 @@
       "segment": "replay_legacy",
       "totals_residual": -13.670000000000016,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.02550045265588893
+      "weight": 0.02219943342389025
     },
     {
-      "age": 396,
+      "age": 411,
       "ats_residual": -7.500000000000014,
       "game_id": "401909096",
       "home_won": false,
@@ -175,10 +175,10 @@
       "segment": "replay_legacy",
       "totals_residual": -3.8999999999999773,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.025737219289611656
+      "weight": 0.022405550750247295
     },
     {
-      "age": 395,
+      "age": 410,
       "ats_residual": -49.359999999999985,
       "game_id": "401909843",
       "home_won": false,
@@ -187,10 +187,10 @@
       "segment": "replay_legacy",
       "totals_residual": -19.17999999999998,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.025976184254462117
+      "weight": 0.022613581835005905
     },
     {
-      "age": 394,
+      "age": 409,
       "ats_residual": -18.370000000000005,
       "game_id": "401909844",
       "home_won": false,
@@ -199,10 +199,10 @@
       "segment": "replay_legacy",
       "totals_residual": -9.430000000000007,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.026217367961507823
+      "weight": 0.022823544447032388
     },
     {
-      "age": 393,
+      "age": 408,
       "ats_residual": -20.599999999999994,
       "game_id": "401909845",
       "home_won": false,
@@ -211,10 +211,10 @@
       "segment": "replay_legacy",
       "totals_residual": -25.659999999999997,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.02646079101132897
+      "weight": 0.02303545652017345
     },
     {
-      "age": 392,
+      "age": 407,
       "ats_residual": -3.0400000000000205,
       "game_id": "401909846",
       "home_won": false,
@@ -223,10 +223,10 @@
       "segment": "replay_legacy",
       "totals_residual": -20.319999999999993,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.026706474195778113
+      "weight": 0.023249336154788035
     },
     {
-      "age": 391,
+      "age": 406,
       "ats_residual": -15.560000000000002,
       "game_id": "401909847",
       "home_won": false,
@@ -235,10 +235,10 @@
       "segment": "replay_legacy",
       "totals_residual": 3.539999999999992,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.026954438499755966
+      "weight": 0.02346520161929329
     },
     {
-      "age": 390,
+      "age": 405,
       "ats_residual": -6.760000000000005,
       "game_id": "401909848",
       "home_won": false,
@@ -247,10 +247,10 @@
       "segment": "replay_legacy",
       "totals_residual": 21.920000000000016,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.027204705103003875
+      "weight": 0.023683071351724965
     },
     {
-      "age": 389,
+      "age": 404,
       "ats_residual": 0.7599999999999767,
       "game_id": "401909849",
       "home_won": true,
@@ -259,10 +259,10 @@
       "segment": "replay_legacy",
       "totals_residual": -0.040000000000020464,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.02745729538191293
+      "weight": 0.023902963961312366
     },
     {
-      "age": 388,
+      "age": 403,
       "ats_residual": -5.870000000000019,
       "game_id": "401909850",
       "home_won": false,
@@ -271,10 +271,10 @@
       "segment": "replay_legacy",
       "totals_residual": -14.550000000000011,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.02771223091134971
+      "weight": 0.024124898230067752
     },
     {
-      "age": 387,
+      "age": 402,
       "ats_residual": 3.3499999999999943,
       "game_id": "401909851",
       "home_won": true,
@@ -283,10 +283,10 @@
       "segment": "replay_legacy",
       "totals_residual": 13.430000000000035,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.027969533466499136
+      "weight": 0.024348893114390615
     },
     {
-      "age": 386,
+      "age": 401,
       "ats_residual": -1.5699999999999648,
       "game_id": "401909852",
       "home_won": false,
@@ -295,10 +295,10 @@
       "segment": "replay_legacy",
       "totals_residual": 15.949999999999989,
       "verified_at": "2026-10-24T12:00:00.000000+00:00",
-      "weight": 0.02822922502472445
+      "weight": 0.02457496774668691
     },
     {
-      "age": 385,
+      "age": 400,
       "ats_residual": 6.096332029125435,
       "game_id": "401909853",
       "home_won": true,
@@ -307,10 +307,10 @@
       "segment": "replay_legacy",
       "totals_residual": -7.101502672036531,
       "verified_at": "2026-10-25T12:00:00.000000+00:00",
-      "weight": 0.028491327767444268
+      "weight": 0.024803141437003122
     },
     {
-      "age": 384,
+      "age": 399,
       "ats_residual": -4.532688413643541,
       "game_id": "401909854",
       "home_won": true,
@@ -319,10 +319,10 @@
       "segment": "replay_legacy",
       "totals_residual": 17.415075666310173,
       "verified_at": "2026-10-25T12:00:00.000000+00:00",
-      "weight": 0.028755864082027346
+      "weight": 0.025033433674675684
     },
     {
-      "age": 383,
+      "age": 398,
       "ats_residual": 2.8550677796256565,
       "game_id": "401909855",
       "home_won": true,
@@ -331,10 +331,10 @@
       "segment": "replay_legacy",
       "totals_residual": 13.52980533517973,
       "verified_at": "2026-10-25T12:00:00.000000+00:00",
-      "weight": 0.029022856563704645
+      "weight": 0.02526586412999569
     },
     {
-      "age": 382,
+      "age": 397,
       "ats_residual": -7.113667970874559,
       "game_id": "401909856",
       "home_won": false,
@@ -343,10 +343,10 @@
       "segment": "replay_legacy",
       "totals_residual": 5.608497327963448,
       "verified_at": "2026-10-25T12:00:00.000000+00:00",
-      "weight": 0.02929232801749937
+      "weight": 0.02550045265588893
     },
     {
-      "age": 381,
+      "age": 396,
       "ats_residual": -4.9836679708745635,
       "game_id": "401909857",
       "home_won": false,
@@ -355,10 +355,10 @@
       "segment": "replay_legacy",
       "totals_residual": 4.178497327963498,
       "verified_at": "2026-10-25T12:00:00.000000+00:00",
-      "weight": 0.02956430146017487
+      "weight": 0.025737219289611656
     },
     {
-      "age": 380,
+      "age": 395,
       "ats_residual": -6.863667970874559,
       "game_id": "401909858",
       "home_won": false,
@@ -367,10 +367,10 @@
       "segment": "replay_legacy",
       "totals_residual": -2.721502672036536,
       "verified_at": "2026-10-25T12:00:00.000000+00:00",
-      "weight": 0.029838800122200523
+      "weight": 0.025976184254462117
     },
     {
-      "age": 379,
+      "age": 394,
       "ats_residual": -2.0319734950270316,
       "game_id": "401909859",
       "home_won": true,
@@ -379,10 +379,10 @@
       "segment": "replay_legacy",
       "totals_residual": 40.69608948405414,
       "verified_at": "2026-10-25T12:00:00.000000+00:00",
-      "weight": 0.03011584744973599
+      "weight": 0.026217367961507823
     },
     {
-      "age": 378,
+      "age": 393,
       "ats_residual": 5.186332029125467,
       "game_id": "401909860",
       "home_won": true,
@@ -391,10 +391,10 @@
       "segment": "replay_legacy",
       "totals_residual": 28.18849732796349,
       "verified_at": "2026-10-25T12:00:00.000000+00:00",
-      "weight": 0.030395467106633923
+      "weight": 0.02646079101132897
     },
     {
-      "age": 377,
+      "age": 392,
       "ats_residual": -3.047295299029983,
       "game_id": "401909861",
       "home_won": false,
@@ -403,10 +403,10 @@
       "segment": "replay_legacy",
       "totals_residual": 18.36654235094835,
       "verified_at": "2026-10-26T12:00:00.000000+00:00",
-      "weight": 0.030677682976461083
+      "weight": 0.02670647419577811
     },
     {
-      "age": 376,
+      "age": 391,
       "ats_residual": -22.943249786423507,
       "game_id": "401909862",
       "home_won": false,
@@ -415,10 +415,10 @@
       "segment": "replay_legacy",
       "totals_residual": 16.6513398694305,
       "verified_at": "2026-10-26T12:00:00.000000+00:00",
-      "weight": 0.030962519164538408
+      "weight": 0.026954438499755966
     },
     {
-      "age": 375,
+      "age": 390,
       "ats_residual": -14.405239868591124,
       "game_id": "401909863",
       "home_won": false,
@@ -427,10 +427,10 @@
       "segment": "replay_legacy",
       "totals_residual": -11.550180262300046,
       "verified_at": "2026-10-26T12:00:00.000000+00:00",
-      "weight": 0.03125
+      "weight": 0.027204705103003875
     },
     {
-      "age": 374,
+      "age": 389,
       "ats_residual": 22.09789026528773,
       "game_id": "401909864",
       "home_won": true,
@@ -439,10 +439,10 @@
       "segment": "replay_legacy",
       "totals_residual": -17.550294860334674,
       "verified_at": "2026-10-26T12:00:00.000000+00:00",
-      "weight": 0.03154015003787108
+      "weight": 0.02745729538191293
     },
     {
-      "age": 373,
+      "age": 388,
       "ats_residual": -2.771713238977597,
       "game_id": "401909865",
       "home_won": true,
@@ -451,10 +451,10 @@
       "segment": "replay_legacy",
       "totals_residual": -13.444612077951206,
       "verified_at": "2026-10-26T12:00:00.000000+00:00",
-      "weight": 0.03183299406116538
+      "weight": 0.02771223091134971
     },
     {
-      "age": 372,
+      "age": 387,
       "ats_residual": -8.243733303488668,
       "game_id": "401909866",
       "home_won": false,
@@ -463,10 +463,10 @@
       "segment": "replay_legacy",
       "totals_residual": -29.559348574904106,
       "verified_at": "2026-10-26T12:00:00.000000+00:00",
-      "weight": 0.03212855708300208
+      "weight": 0.027969533466499136
     },
     {
-      "age": 371,
+      "age": 386,
       "ats_residual": -7.236069275995206,
       "game_id": "401909867",
       "home_won": false,
@@ -475,10 +475,10 @@
       "segment": "replay_legacy",
       "totals_residual": 0.5008318309028255,
       "verified_at": "2026-10-26T12:00:00.000000+00:00",
-      "weight": 0.03242686434874211
+      "weight": 0.02822922502472445
     },
     {
-      "age": 370,
+      "age": 385,
       "ats_residual": 3.8831450444706377,
       "game_id": "401909868",
       "home_won": true,
@@ -487,10 +487,10 @@
       "segment": "replay_legacy",
       "totals_residual": -16.045013379873723,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.03272794133814458
+      "weight": 0.028491327767444268
     },
     {
-      "age": 369,
+      "age": 384,
       "ats_residual": 1.3610250732229758,
       "game_id": "401909869",
       "home_won": true,
@@ -499,10 +499,10 @@
       "segment": "replay_legacy",
       "totals_residual": 18.94179437971468,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.03303181376754314
+      "weight": 0.028755864082027342
     },
     {
-      "age": 368,
+      "age": 383,
       "ats_residual": 25.056274007187866,
       "game_id": "401909870",
       "home_won": true,
@@ -511,10 +511,10 @@
       "segment": "replay_legacy",
       "totals_residual": 0.7258696599168957,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.03333850759204243
+      "weight": 0.029022856563704645
     },
     {
-      "age": 367,
+      "age": 382,
       "ats_residual": -4.5071591930556565,
       "game_id": "401909871",
       "home_won": false,
@@ -523,10 +523,10 @@
       "segment": "replay_legacy",
       "totals_residual": -9.798716716802318,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.03364804900773509
+      "weight": 0.02929232801749937
     },
     {
-      "age": 366,
+      "age": 381,
       "ats_residual": 10.050165640798085,
       "game_id": "401909872",
       "home_won": true,
@@ -535,10 +535,10 @@
       "segment": "replay_legacy",
       "totals_residual": -23.801301120736525,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.03396046445393932
+      "weight": 0.02956430146017487
     },
     {
-      "age": 365,
+      "age": 380,
       "ats_residual": 6.530754799577693,
       "game_id": "401909873",
       "home_won": true,
@@ -547,10 +547,10 @@
       "segment": "replay_legacy",
       "totals_residual": 13.837707210893086,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.03427578061545707
+      "weight": 0.029838800122200523
     },
     {
-      "age": 364,
+      "age": 379,
       "ats_residual": 7.283365595082344,
       "game_id": "401909874",
       "home_won": true,
@@ -559,22 +559,22 @@
       "segment": "replay_legacy",
       "totals_residual": 0.2652593360367632,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.03459402442485339
+      "weight": 0.03011584744973599
     },
     {
-      "age": 363,
-      "ats_residual": -3.386608638350282,
+      "age": 378,
+      "ats_residual": -3.3866086383502676,
       "game_id": "401909875",
       "home_won": false,
-      "margin": -1.6133913616497182,
+      "margin": -1.6133913616497324,
       "provenance": "replay",
       "segment": "replay_legacy",
       "totals_residual": -24.12135151012376,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.034915223064756876
+      "weight": 0.030395467106633923
     },
     {
-      "age": 362,
+      "age": 377,
       "ats_residual": -25.19409432256542,
       "game_id": "401909876",
       "home_won": false,
@@ -583,10 +583,10 @@
       "segment": "replay_legacy",
       "totals_residual": 13.16478557501074,
       "verified_at": "2026-10-27T12:00:00.000000+00:00",
-      "weight": 0.035239403970181375
+      "weight": 0.030677682976461083
     },
     {
-      "age": 361,
+      "age": 376,
       "ats_residual": -9.38078676211616,
       "game_id": "401909877",
       "home_won": true,
@@ -595,10 +595,10 @@
       "segment": "replay_legacy",
       "totals_residual": 26.965298243791835,
       "verified_at": "2026-10-28T12:00:00.000000+00:00",
-      "weight": 0.03556659483086945
+      "weight": 0.030962519164538408
     },
     {
-      "age": 360,
+      "age": 375,
       "ats_residual": 14.49553628246872,
       "game_id": "401909878",
       "home_won": true,
@@ -607,10 +607,10 @@
       "segment": "replay_legacy",
       "totals_residual": -12.326197764097287,
       "verified_at": "2026-10-28T12:00:00.000000+00:00",
-      "weight": 0.03589682359365735
+      "weight": 0.03125
     },
     {
-      "age": 359,
+      "age": 374,
       "ats_residual": 14.022662030915598,
       "game_id": "401909879",
       "home_won": true,
@@ -619,10 +619,10 @@
       "segment": "replay_legacy",
       "totals_residual": 2.116521033049537,
       "verified_at": "2026-10-28T12:00:00.000000+00:00",
-      "weight": 0.036230118464862154
+      "weight": 0.03154015003787108
     },
     {
-      "age": 358,
+      "age": 373,
       "ats_residual": -8.792153424873248,
       "game_id": "401909880",
       "home_won": false,
@@ -631,10 +631,10 @@
       "segment": "replay_legacy",
       "totals_residual": 30.13496856042684,
       "verified_at": "2026-10-28T12:00:00.000000+00:00",
-      "weight": 0.03656650791269106
+      "weight": 0.03183299406116538
     },
     {
-      "age": 357,
+      "age": 372,
       "ats_residual": -15.164497763326139,
       "game_id": "401909881",
       "home_won": false,
@@ -643,10 +643,10 @@
       "segment": "replay_legacy",
       "totals_residual": 8.033366792147035,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.03690602066967283
+      "weight": 0.03212855708300208
     },
     {
-      "age": 356,
+      "age": 371,
       "ats_residual": 1.657727634780926,
       "game_id": "401909882",
       "home_won": true,
@@ -655,10 +655,10 @@
       "segment": "replay_legacy",
       "totals_residual": -4.988325338790048,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.037248685735112044
+      "weight": 0.03242686434874211
     },
     {
-      "age": 355,
+      "age": 370,
       "ats_residual": 1.6244843473377841,
       "game_id": "401909883",
       "home_won": true,
@@ -667,10 +667,10 @@
       "segment": "replay_legacy",
       "totals_residual": -32.38099884662478,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.037594532377566145
+      "weight": 0.03272794133814458
     },
     {
-      "age": 354,
+      "age": 369,
       "ats_residual": -0.10094516190049774,
       "game_id": "401909884",
       "home_won": false,
@@ -679,10 +679,10 @@
       "segment": "replay_legacy",
       "totals_residual": -9.590131072677252,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.03794359013734522
+      "weight": 0.03303181376754314
     },
     {
-      "age": 353,
+      "age": 368,
       "ats_residual": 28.081679564735737,
       "game_id": "401909885",
       "home_won": true,
@@ -691,10 +691,10 @@
       "segment": "replay_legacy",
       "totals_residual": 4.430209735983624,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.038295888829035285
+      "weight": 0.03333850759204243
     },
     {
-      "age": 352,
+      "age": 367,
       "ats_residual": 1.146026491226948,
       "game_id": "401909886",
       "home_won": false,
@@ -703,10 +703,10 @@
       "segment": "replay_legacy",
       "totals_residual": 27.30097664893782,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.03865145854404492
+      "weight": 0.03364804900773509
     },
     {
-      "age": 351,
+      "age": 366,
       "ats_residual": -23.979572734884528,
       "game_id": "401909887",
       "home_won": false,
@@ -715,10 +715,10 @@
       "segment": "replay_legacy",
       "totals_residual": 5.476212721616065,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.03901032965317538
+      "weight": 0.03396046445393932
     },
     {
-      "age": 350,
+      "age": 365,
       "ats_residual": -7.981183733557202,
       "game_id": "401909888",
       "home_won": false,
@@ -727,10 +727,10 @@
       "segment": "replay_legacy",
       "totals_residual": 3.1530283938700734,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.03937253280921478
+      "weight": 0.03427578061545707
     },
     {
-      "age": 349,
+      "age": 364,
       "ats_residual": -8.94444591304972,
       "game_id": "401909889",
       "home_won": false,
@@ -739,10 +739,10 @@
       "segment": "replay_legacy",
       "totals_residual": -44.78159980374997,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.03973809894955634
+      "weight": 0.03459402442485338
     },
     {
-      "age": 348,
+      "age": 363,
       "ats_residual": 4.785103881165824,
       "game_id": "401909890",
       "home_won": false,
@@ -751,10 +751,10 @@
       "segment": "replay_legacy",
       "totals_residual": -6.495472742746699,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.040107059298840765
+      "weight": 0.034915223064756876
     },
     {
-      "age": 347,
+      "age": 362,
       "ats_residual": 31.23197842956118,
       "game_id": "401909891",
       "home_won": true,
@@ -763,10 +763,10 @@
       "segment": "replay_legacy",
       "totals_residual": -12.435385982280138,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.04047944537162333
+      "weight": 0.035239403970181375
     },
     {
-      "age": 346,
+      "age": 361,
       "ats_residual": -12.5625062897508,
       "game_id": "401909892",
       "home_won": false,
@@ -775,10 +775,10 @@
       "segment": "replay_legacy",
       "totals_residual": -38.41599268480644,
       "verified_at": "2026-10-29T12:00:00.000000+00:00",
-      "weight": 0.04085528897506579
+      "weight": 0.03556659483086944
     },
     {
-      "age": 345,
+      "age": 360,
       "ats_residual": 1.7631444818950968,
       "game_id": "401909893",
       "home_won": true,
@@ -787,10 +787,10 @@
       "segment": "replay_legacy",
       "totals_residual": -12.101166706084456,
       "verified_at": "2026-10-30T12:00:00.000000+00:00",
-      "weight": 0.04123462221165296
+      "weight": 0.03589682359365735
     },
     {
-      "age": 344,
+      "age": 359,
       "ats_residual": 7.504237015151205,
       "game_id": "401909894",
       "home_won": true,
@@ -799,10 +799,10 @@
       "segment": "replay_legacy",
       "totals_residual": 14.916903358725506,
       "verified_at": "2026-10-30T12:00:00.000000+00:00",
-      "weight": 0.04161747748193487
+      "weight": 0.036230118464862154
     },
     {
-      "age": 343,
+      "age": 358,
       "ats_residual": -25.97487153081211,
       "game_id": "401909895",
       "home_won": false,
@@ -811,10 +811,10 @@
       "segment": "replay_legacy",
       "totals_residual": -7.733686439395683,
       "verified_at": "2026-10-30T12:00:00.000000+00:00",
-      "weight": 0.04200388748729429
+      "weight": 0.03656650791269106
     },
     {
-      "age": 342,
+      "age": 357,
       "ats_residual": 23.32372516293664,
       "game_id": "401909277",
       "home_won": true,
@@ -823,10 +823,10 @@
       "segment": "replay_legacy",
       "totals_residual": -54.48203361241349,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.04239388523273976
+      "weight": 0.03690602066967283
     },
     {
-      "age": 341,
+      "age": 356,
       "ats_residual": 6.445722930144257,
       "game_id": "401909278",
       "home_won": true,
@@ -835,10 +835,10 @@
       "segment": "replay_legacy",
       "totals_residual": 4.262276308179537,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.04278750402972474
+      "weight": 0.037248685735112044
     },
     {
-      "age": 340,
+      "age": 355,
       "ats_residual": -6.57315025871965,
       "game_id": "401909279",
       "home_won": false,
@@ -847,10 +847,10 @@
       "segment": "replay_legacy",
       "totals_residual": -18.869717490131393,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.04318477749899301
+      "weight": 0.037594532377566145
     },
     {
-      "age": 339,
+      "age": 354,
       "ats_residual": 8.44948227491831,
       "game_id": "401909280",
       "home_won": true,
@@ -859,10 +859,10 @@
       "segment": "replay_legacy",
       "totals_residual": -36.32140632834569,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.04358573957345018
+      "weight": 0.03794359013734522
     },
     {
-      "age": 338,
+      "age": 353,
       "ats_residual": -9.33867427303663,
       "game_id": "401909281",
       "home_won": false,
@@ -871,10 +871,10 @@
       "segment": "replay_legacy",
       "totals_residual": 8.26847008623497,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.043990424501062164
+      "weight": 0.038295888829035285
     },
     {
-      "age": 337,
+      "age": 352,
       "ats_residual": 14.83617783717365,
       "game_id": "401909282",
       "home_won": true,
@@ -883,10 +883,10 @@
       "segment": "replay_legacy",
       "totals_residual": 35.105589698605854,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.0443988668477805
+      "weight": 0.03865145854404492
     },
     {
-      "age": 336,
+      "age": 351,
       "ats_residual": 10.338128768352917,
       "game_id": "401909283",
       "home_won": true,
@@ -895,10 +895,10 @@
       "segment": "replay_legacy",
       "totals_residual": -1.1087029464068223,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.04481110150049459
+      "weight": 0.03901032965317538
     },
     {
-      "age": 335,
+      "age": 350,
       "ats_residual": 24.11453782256784,
       "game_id": "401909284",
       "home_won": true,
@@ -907,10 +907,10 @@
       "segment": "replay_legacy",
       "totals_residual": 0.34648225408392364,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.04522716367001181
+      "weight": 0.03937253280921478
     },
     {
-      "age": 334,
+      "age": 349,
       "ats_residual": 18.09324236919602,
       "game_id": "401909285",
       "home_won": true,
@@ -919,10 +919,10 @@
       "segment": "replay_legacy",
       "totals_residual": -24.178537693186314,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.045647088894064776
+      "weight": 0.03973809894955634
     },
     {
-      "age": 333,
+      "age": 348,
       "ats_residual": -5.523000553368163,
       "game_id": "401909286",
       "home_won": false,
@@ -931,10 +931,10 @@
       "segment": "replay_legacy",
       "totals_residual": 16.081524360217713,
       "verified_at": "2026-10-31T12:00:00.000000+00:00",
-      "weight": 0.0460709130403469
+      "weight": 0.040107059298840765
     },
     {
-      "age": 332,
+      "age": 347,
       "ats_residual": -17.070442275060643,
       "game_id": "401909896",
       "home_won": false,
@@ -943,10 +943,10 @@
       "segment": "replay_legacy",
       "totals_residual": -32.41824339434396,
       "verified_at": "2026-11-01T12:00:00.000000+00:00",
-      "weight": 0.04649867230957607
+      "weight": 0.04047944537162333
     },
     {
-      "age": 331,
+      "age": 346,
       "ats_residual": -3.7552517053813546,
       "game_id": "401909897",
       "home_won": false,
@@ -955,10 +955,10 @@
       "segment": "replay_legacy",
       "totals_residual": -6.347844685921302,
       "verified_at": "2026-11-01T12:00:00.000000+00:00",
-      "weight": 0.04693040323858658
+      "weight": 0.04085528897506579
     },
     {
-      "age": 330,
+      "age": 345,
       "ats_residual": 26.86126483062681,
       "game_id": "401909898",
       "home_won": true,
@@ -967,10 +967,10 @@
       "segment": "replay_legacy",
       "totals_residual": -17.038803060309306,
       "verified_at": "2026-11-01T12:00:00.000000+00:00",
-      "weight": 0.04736614270344993
+      "weight": 0.04123462221165296
     },
     {
-      "age": 329,
+      "age": 344,
       "ats_residual": 22.47030961299376,
       "game_id": "401909899",
       "home_won": true,
@@ -979,10 +979,10 @@
       "segment": "replay_legacy",
       "totals_residual": 8.058732212360383,
       "verified_at": "2026-11-01T12:00:00.000000+00:00",
-      "weight": 0.04780592792262474
+      "weight": 0.04161747748193487
     },
     {
-      "age": 328,
+      "age": 343,
       "ats_residual": -17.183609453132746,
       "game_id": "401909900",
       "home_won": false,
@@ -991,10 +991,10 @@
       "segment": "replay_legacy",
       "totals_residual": 12.857145711087583,
       "verified_at": "2026-11-01T12:00:00.000000+00:00",
-      "weight": 0.048249796460135504
+      "weight": 0.04200388748729429
     },
     {
-      "age": 327,
+      "age": 342,
       "ats_residual": 3.479482530758361,
       "game_id": "401909901",
       "home_won": true,
@@ -1003,10 +1003,10 @@
       "segment": "replay_legacy",
       "totals_residual": 3.8981245291574,
       "verified_at": "2026-11-01T12:00:00.000000+00:00",
-      "weight": 0.04869778622878123
+      "weight": 0.04239388523273976
     },
     {
-      "age": 326,
+      "age": 341,
       "ats_residual": 21.723368455341173,
       "game_id": "401909902",
       "home_won": true,
@@ -1015,10 +1015,10 @@
       "segment": "replay_legacy",
       "totals_residual": -7.7859278555629885,
       "verified_at": "2026-11-01T12:00:00.000000+00:00",
-      "weight": 0.04914993549337382
+      "weight": 0.04278750402972474
     },
     {
-      "age": 325,
+      "age": 340,
       "ats_residual": -4.672301144907266,
       "game_id": "401909903",
       "home_won": false,
@@ -1027,10 +1027,10 @@
       "segment": "replay_legacy",
       "totals_residual": -19.307723378830417,
       "verified_at": "2026-11-02T12:00:00.000000+00:00",
-      "weight": 0.049606282874006244
+      "weight": 0.04318477749899301
     },
     {
-      "age": 324,
+      "age": 339,
       "ats_residual": 8.761873902421712,
       "game_id": "401909905",
       "home_won": true,
@@ -1039,10 +1039,10 @@
       "segment": "replay_legacy",
       "totals_residual": 13.915971122990072,
       "verified_at": "2026-11-02T12:00:00.000000+00:00",
-      "weight": 0.05006686734935137
+      "weight": 0.04358573957345018
     },
     {
-      "age": 323,
+      "age": 338,
       "ats_residual": 4.537333900689461,
       "game_id": "401909906",
       "home_won": true,
@@ -1051,10 +1051,10 @@
       "segment": "replay_legacy",
       "totals_residual": 29.364734439169467,
       "verified_at": "2026-11-02T12:00:00.000000+00:00",
-      "weight": 0.05053172825999138
+      "weight": 0.043990424501062164
     },
     {
-      "age": 322,
+      "age": 337,
       "ats_residual": -7.664269325255958,
       "game_id": "401909907",
       "home_won": false,
@@ -1063,10 +1063,10 @@
       "segment": "replay_legacy",
       "totals_residual": 0.9534232881663058,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05100090531177786
+      "weight": 0.0443988668477805
     },
     {
-      "age": 321,
+      "age": 336,
       "ats_residual": -28.037214408338656,
       "game_id": "401909908",
       "home_won": false,
@@ -1075,10 +1075,10 @@
       "segment": "replay_legacy",
       "totals_residual": 3.29754824954324,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05147443857922331
+      "weight": 0.04481110150049459
     },
     {
-      "age": 320,
+      "age": 335,
       "ats_residual": 1.5426175610832615,
       "game_id": "401909909",
       "home_won": false,
@@ -1087,10 +1087,10 @@
       "segment": "replay_legacy",
       "totals_residual": -19.177266521626876,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.051952368508924235
+      "weight": 0.04522716367001181
     },
     {
-      "age": 319,
+      "age": 334,
       "ats_residual": 1.46675884445564,
       "game_id": "401909910",
       "home_won": true,
@@ -1099,10 +1099,10 @@
       "segment": "replay_legacy",
       "totals_residual": -28.232216449501777,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.052434735923015646
+      "weight": 0.045647088894064776
     },
     {
-      "age": 318,
+      "age": 333,
       "ats_residual": -12.332318466079101,
       "game_id": "401909911",
       "home_won": false,
@@ -1111,10 +1111,10 @@
       "segment": "replay_legacy",
       "totals_residual": -28.30626170316461,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05292158202265794
+      "weight": 0.0460709130403469
     },
     {
-      "age": 317,
+      "age": 332,
       "ats_residual": 10.44390974239694,
       "game_id": "401909912",
       "home_won": true,
@@ -1123,10 +1123,10 @@
       "segment": "replay_legacy",
       "totals_residual": -2.413938576027647,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05341294839155623
+      "weight": 0.04649867230957607
     },
     {
-      "age": 316,
+      "age": 331,
       "ats_residual": -24.08888745575635,
       "game_id": "401909913",
       "home_won": false,
@@ -1135,10 +1135,10 @@
       "segment": "replay_legacy",
       "totals_residual": -18.00834618965999,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05390887699951193
+      "weight": 0.04693040323858658
     },
     {
-      "age": 315,
+      "age": 330,
       "ats_residual": -4.543836191347083,
       "game_id": "401909914",
       "home_won": false,
@@ -1147,10 +1147,10 @@
       "segment": "replay_legacy",
       "totals_residual": 36.06407078668383,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05440941020600775
+      "weight": 0.04736614270344993
     },
     {
-      "age": 314,
+      "age": 329,
       "ats_residual": -2.2708590805829942,
       "game_id": "401909915",
       "home_won": true,
@@ -1159,10 +1159,10 @@
       "segment": "replay_legacy",
       "totals_residual": -15.414255720958124,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05491459076382586
+      "weight": 0.04780592792262473
     },
     {
-      "age": 313,
+      "age": 328,
       "ats_residual": 12.723336821125741,
       "game_id": "401909916",
       "home_won": true,
@@ -1171,10 +1171,10 @@
       "segment": "replay_legacy",
       "totals_residual": -18.7543604858964,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05542446182269942
+      "weight": 0.048249796460135504
     },
     {
-      "age": 312,
+      "age": 327,
       "ats_residual": 8.388240930400542,
       "game_id": "401909917",
       "home_won": true,
@@ -1183,10 +1183,10 @@
       "segment": "replay_legacy",
       "totals_residual": -15.412931614879028,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05593906693299827
+      "weight": 0.04869778622878123
     },
     {
-      "age": 311,
+      "age": 326,
       "ats_residual": -11.147834086325147,
       "game_id": "401909918",
       "home_won": false,
@@ -1195,22 +1195,22 @@
       "segment": "replay_legacy",
       "totals_residual": -3.0788594648471985,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.0564584500494489
+      "weight": 0.04914993549337382
     },
     {
-      "age": 310,
-      "ats_residual": -0.32330529549395237,
+      "age": 325,
+      "ats_residual": -0.3233052954939666,
       "game_id": "401909919",
       "home_won": true,
-      "margin": 3.3233052954939524,
+      "margin": 3.3233052954939666,
       "provenance": "replay",
       "segment": "replay_legacy",
       "totals_residual": 1.495522863856138,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.056982655534888536
+      "weight": 0.049606282874006244
     },
     {
-      "age": 309,
+      "age": 324,
       "ats_residual": -2.348884640630274,
       "game_id": "401909920",
       "home_won": false,
@@ -1219,10 +1219,10 @@
       "segment": "replay_legacy",
       "totals_residual": 22.294575482671746,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05751172816405469
+      "weight": 0.05006686734935137
     },
     {
-      "age": 308,
+      "age": 323,
       "ats_residual": 20.339390020851837,
       "game_id": "401909921",
       "home_won": true,
@@ -1231,22 +1231,22 @@
       "segment": "replay_legacy",
       "totals_residual": 17.433886873771655,
       "verified_at": "2026-11-03T12:00:00.000000+00:00",
-      "weight": 0.05804571312740929
+      "weight": 0.05053172825999138
     },
     {
-      "age": 307,
-      "ats_residual": -9.985189096926945,
+      "age": 322,
+      "ats_residual": -9.985189096926959,
       "game_id": "401909922",
       "home_won": false,
-      "margin": 3.985189096926945,
+      "margin": 3.985189096926959,
       "provenance": "replay",
       "segment": "replay_legacy",
-      "totals_residual": -0.15569464899479613,
+      "totals_residual": -0.1556946489947677,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.05858465603499874
+      "weight": 0.05100090531177786
     },
     {
-      "age": 306,
+      "age": 321,
       "ats_residual": -11.639922928538311,
       "game_id": "401909923",
       "home_won": false,
@@ -1255,10 +1255,10 @@
       "segment": "replay_legacy",
       "totals_residual": -3.317453180571164,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.05912860292034974
+      "weight": 0.05147443857922331
     },
     {
-      "age": 305,
+      "age": 320,
       "ats_residual": -3.752183754002914,
       "game_id": "401909924",
       "home_won": true,
@@ -1267,10 +1267,10 @@
       "segment": "replay_legacy",
       "totals_residual": -11.84673009638442,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.059677600244401045
+      "weight": 0.051952368508924235
     },
     {
-      "age": 304,
+      "age": 319,
       "ats_residual": 13.280671240022755,
       "game_id": "401909925",
       "home_won": true,
@@ -1279,22 +1279,22 @@
       "segment": "replay_legacy",
       "totals_residual": 3.5764146408931197,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.06023169489947198
+      "weight": 0.052434735923015646
     },
     {
-      "age": 303,
-      "ats_residual": 20.351066806762944,
+      "age": 318,
+      "ats_residual": 20.35106680676293,
       "game_id": "401909926",
       "home_won": true,
-      "margin": 9.648933193237056,
+      "margin": 9.64893319323707,
       "provenance": "replay",
       "segment": "replay_legacy",
-      "totals_residual": 9.051482720769854,
+      "totals_residual": 9.051482720769883,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.060790934213267846
+      "weight": 0.05292158202265794
     },
     {
-      "age": 302,
+      "age": 317,
       "ats_residual": -9.606588674628668,
       "game_id": "401909927",
       "home_won": false,
@@ -1303,10 +1303,10 @@
       "segment": "replay_legacy",
       "totals_residual": -21.90932585692019,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.06135536595292217
+      "weight": 0.05341294839155622
     },
     {
-      "age": 301,
+      "age": 316,
       "ats_residual": 1.5972782517283122,
       "game_id": "401909928",
       "home_won": true,
@@ -1315,10 +1315,10 @@
       "segment": "replay_legacy",
       "totals_residual": -1.9722892694353504,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.061925038329076816
+      "weight": 0.05390887699951193
     },
     {
-      "age": 300,
+      "age": 315,
       "ats_residual": 6.070793632634391,
       "game_id": "401909929",
       "home_won": true,
@@ -1327,10 +1327,10 @@
       "segment": "replay_legacy",
       "totals_residual": 12.5062342602061,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.0625
+      "weight": 0.05440941020600775
     },
     {
-      "age": 299,
+      "age": 314,
       "ats_residual": -15.631619532512246,
       "game_id": "401909930",
       "home_won": false,
@@ -1339,22 +1339,22 @@
       "segment": "replay_legacy",
       "totals_residual": 1.8703411313050253,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.06308030007574213
+      "weight": 0.05491459076382586
     },
     {
-      "age": 298,
-      "ats_residual": 16.875366555857667,
+      "age": 313,
+      "ats_residual": 16.875366555857653,
       "game_id": "401909931",
       "home_won": true,
-      "margin": 2.124633444142333,
+      "margin": 2.124633444142347,
       "provenance": "replay",
       "segment": "replay_legacy",
       "totals_residual": 5.432817797150733,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.06366598812233078
+      "weight": 0.05542446182269942
     },
     {
-      "age": 297,
+      "age": 312,
       "ats_residual": -11.272692397009479,
       "game_id": "401909932",
       "home_won": false,
@@ -1363,10 +1363,10 @@
       "segment": "replay_legacy",
       "totals_residual": 23.620779070624252,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.06425711416600416
+      "weight": 0.05593906693299827
     },
     {
-      "age": 296,
+      "age": 311,
       "ats_residual": -8.432265606268118,
       "game_id": "401909933",
       "home_won": true,
@@ -1375,10 +1375,10 @@
       "segment": "replay_legacy",
       "totals_residual": -3.9474314199310925,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.06485372869748421
+      "weight": 0.0564584500494489
     },
     {
-      "age": 295,
+      "age": 310,
       "ats_residual": -3.4302628975749343,
       "game_id": "401909934",
       "home_won": false,
@@ -1387,10 +1387,10 @@
       "segment": "replay_legacy",
       "totals_residual": -14.316372050742302,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.06545588267628918
+      "weight": 0.056982655534888536
     },
     {
-      "age": 294,
+      "age": 309,
       "ats_residual": -1.4918162057256268,
       "game_id": "401909935",
       "home_won": false,
@@ -1399,10 +1399,10 @@
       "segment": "replay_legacy",
       "totals_residual": 3.7383329722975702,
       "verified_at": "2026-11-05T12:00:00.000000+00:00",
-      "weight": 0.06606362753508628
+      "weight": 0.057511728164054685
     },
     {
-      "age": 293,
+      "age": 308,
       "ats_residual": 11.724254196919944,
       "game_id": "401909936",
       "home_won": true,
@@ -1411,10 +1411,10 @@
       "segment": "replay_legacy",
       "totals_residual": -4.656449402352507,
       "verified_at": "2026-11-06T12:00:00.000000+00:00",
-      "weight": 0.06667701518408484
+      "weight": 0.05804571312740929
     },
     {
-      "age": 292,
+      "age": 307,
       "ats_residual": 19.65313465368027,
       "game_id": "401909937",
       "home_won": true,
@@ -1423,10 +1423,10 @@
       "segment": "replay_legacy",
       "totals_residual": -15.226541546067637,
       "verified_at": "2026-11-06T12:00:00.000000+00:00",
-      "weight": 0.06729609801547018
+      "weight": 0.05858465603499874
     },
     {
-      "age": 291,
+      "age": 306,
       "ats_residual": 0.36655677385364527,
       "game_id": "401909287",
       "home_won": true,
@@ -1435,10 +1435,10 @@
       "segment": "replay_legacy",
       "totals_residual": 40.12040136188938,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.06792092890787864
+      "weight": 0.05912860292034974
     },
     {
-      "age": 290,
+      "age": 305,
       "ats_residual": -30.99890226460606,
       "game_id": "401909288",
       "home_won": false,
@@ -1447,10 +1447,10 @@
       "segment": "replay_legacy",
       "totals_residual": -13.372998647628492,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.06855156123091412
+      "weight": 0.059677600244401045
     },
     {
-      "age": 289,
+      "age": 304,
       "ats_residual": 25.259088301709184,
       "game_id": "401909289",
       "home_won": true,
@@ -1459,10 +1459,10 @@
       "segment": "replay_legacy",
       "totals_residual": -14.692191175697019,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.06918804884970678
+      "weight": 0.06023169489947198
     },
     {
-      "age": 288,
+      "age": 303,
       "ats_residual": 6.2169062896375635,
       "game_id": "401909290",
       "home_won": true,
@@ -1471,10 +1471,10 @@
       "segment": "replay_legacy",
       "totals_residual": -16.458980728477087,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.06983044612951375
+      "weight": 0.060790934213267846
     },
     {
-      "age": 287,
+      "age": 302,
       "ats_residual": -26.49010870852949,
       "game_id": "401909291",
       "home_won": false,
@@ -1483,10 +1483,10 @@
       "segment": "replay_legacy",
       "totals_residual": -1.7771631553144402,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.07047880794036278
+      "weight": 0.06135536595292217
     },
     {
-      "age": 286,
+      "age": 301,
       "ats_residual": -7.865418157202029,
       "game_id": "401909292",
       "home_won": false,
@@ -1495,10 +1495,10 @@
       "segment": "replay_legacy",
       "totals_residual": -1.032281885193754,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.0711331896617389
+      "weight": 0.061925038329076816
     },
     {
-      "age": 285,
+      "age": 300,
       "ats_residual": -1.2489336582938648,
       "game_id": "401909293",
       "home_won": false,
@@ -1507,10 +1507,10 @@
       "segment": "replay_legacy",
       "totals_residual": -7.547466460404223,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.0717936471873147
+      "weight": 0.0625
     },
     {
-      "age": 284,
+      "age": 299,
       "ats_residual": 4.437606868297749,
       "game_id": "401909294",
       "home_won": true,
@@ -1519,10 +1519,10 @@
       "segment": "replay_legacy",
       "totals_residual": 10.085343796923382,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.07246023692972434
+      "weight": 0.06308030007574213
     },
     {
-      "age": 283,
+      "age": 298,
       "ats_residual": -2.114008954413052,
       "game_id": "401909295",
       "home_won": false,
@@ -1531,10 +1531,10 @@
       "segment": "replay_legacy",
       "totals_residual": 4.321870022051655,
       "verified_at": "2026-11-07T12:00:00.000000+00:00",
-      "weight": 0.07313301582538212
+      "weight": 0.06366598812233078
     },
     {
-      "age": 282,
+      "age": 297,
       "ats_residual": -4.648550685399229,
       "game_id": "401909938",
       "home_won": false,
@@ -1543,10 +1543,10 @@
       "segment": "replay_native",
       "totals_residual": -14.929483009833916,
       "verified_at": "2026-11-08T00:38:30.517220+00:00",
-      "weight": 0.07381204133934566
+      "weight": 0.06425711416600416
     },
     {
-      "age": 281,
+      "age": 296,
       "ats_residual": -3.1613815469822555,
       "game_id": "401909939",
       "home_won": true,
@@ -1555,10 +1555,10 @@
       "segment": "replay_native",
       "totals_residual": 18.926097053023284,
       "verified_at": "2026-11-08T06:43:45.900650+00:00",
-      "weight": 0.07449737147022412
+      "weight": 0.06485372869748421
     },
     {
-      "age": 280,
+      "age": 295,
       "ats_residual": -6.118062154881343,
       "game_id": "401909940",
       "home_won": false,
@@ -1567,10 +1567,10 @@
       "segment": "replay_native",
       "totals_residual": -15.60177773025623,
       "verified_at": "2026-11-08T06:43:45.900650+00:00",
-      "weight": 0.07518906475513229
+      "weight": 0.06545588267628918
     },
     {
-      "age": 279,
+      "age": 294,
       "ats_residual": 27.14856092689523,
       "game_id": "401909941",
       "home_won": true,
@@ -1579,10 +1579,10 @@
       "segment": "replay_native",
       "totals_residual": -35.34794256729805,
       "verified_at": "2026-11-08T06:43:45.900650+00:00",
-      "weight": 0.07588718027469042
+      "weight": 0.06606362753508628
     },
     {
-      "age": 278,
+      "age": 293,
       "ats_residual": 1.3210903477417446,
       "game_id": "401909942",
       "home_won": true,
@@ -1591,10 +1591,10 @@
       "segment": "replay_native",
       "totals_residual": 21.793401813942694,
       "verified_at": "2026-11-08T06:43:45.900650+00:00",
-      "weight": 0.0765917776580706
+      "weight": 0.06667701518408484
     },
     {
-      "age": 277,
+      "age": 292,
       "ats_residual": 8.336398662982248,
       "game_id": "401909943",
       "home_won": true,
@@ -1603,10 +1603,10 @@
       "segment": "replay_native",
       "totals_residual": -22.714710706032065,
       "verified_at": "2026-11-08T06:43:45.900650+00:00",
-      "weight": 0.07730291708808984
+      "weight": 0.06729609801547018
     },
     {
-      "age": 276,
+      "age": 291,
       "ats_residual": -17.33418488034225,
       "game_id": "401909944",
       "home_won": false,
@@ -1615,10 +1615,10 @@
       "segment": "replay_native",
       "totals_residual": -0.2145236958992882,
       "verified_at": "2026-11-08T06:43:45.900650+00:00",
-      "weight": 0.07802065930635074
+      "weight": 0.06792092890787864
     },
     {
-      "age": 275,
+      "age": 290,
       "ats_residual": -0.4936685422527063,
       "game_id": "401909956",
       "home_won": true,
@@ -1627,10 +1627,10 @@
       "segment": "replay_native",
       "totals_residual": 21.386441248224173,
       "verified_at": "2026-11-10T10:35:42.184629+00:00",
-      "weight": 0.07874506561842957
+      "weight": 0.06855156123091412
     },
     {
-      "age": 274,
+      "age": 289,
       "ats_residual": 43.085561858711685,
       "game_id": "401909959",
       "home_won": true,
@@ -1639,10 +1639,10 @@
       "segment": "replay_native",
       "totals_residual": -5.289657087340316,
       "verified_at": "2026-11-10T10:35:42.184629+00:00",
-      "weight": 0.07947619789911269
+      "weight": 0.06918804884970677
     },
     {
-      "age": 273,
+      "age": 288,
       "ats_residual": 19.51130740221859,
       "game_id": "401909960",
       "home_won": true,
@@ -1651,10 +1651,10 @@
       "segment": "replay_native",
       "totals_residual": -19.435029561662958,
       "verified_at": "2026-11-11T02:52:49.594734+00:00",
-      "weight": 0.0802141185976815
+      "weight": 0.06983044612951375
     },
     {
-      "age": 272,
+      "age": 287,
       "ats_residual": -19.173155895537477,
       "game_id": "401909961",
       "home_won": false,
@@ -1663,10 +1663,10 @@
       "segment": "replay_native",
       "totals_residual": 6.26802399615832,
       "verified_at": "2026-11-11T03:26:03.592815+00:00",
-      "weight": 0.08095889074324669
+      "weight": 0.07047880794036278
     },
     {
-      "age": 271,
+      "age": 286,
       "ats_residual": 19.6899944971792,
       "game_id": "401909962",
       "home_won": true,
@@ -1675,10 +1675,10 @@
       "segment": "replay_native",
       "totals_residual": 18.6688882281191,
       "verified_at": "2026-11-11T04:36:50.837335+00:00",
-      "weight": 0.08171057795013158
+      "weight": 0.07113318966173889
     },
     {
-      "age": 270,
+      "age": 285,
       "ats_residual": 1.193616017242718,
       "game_id": "401909963",
       "home_won": false,
@@ -1687,10 +1687,10 @@
       "segment": "replay_native",
       "totals_residual": -9.095073296199018,
       "verified_at": "2026-11-11T04:46:58.328809+00:00",
-      "weight": 0.08246924442330589
+      "weight": 0.0717936471873147
     },
     {
-      "age": 269,
+      "age": 284,
       "ats_residual": -2.32174286104528,
       "game_id": "401909964",
       "home_won": false,
@@ -1699,10 +1699,10 @@
       "segment": "replay_native",
       "totals_residual": -17.6905433300372,
       "verified_at": "2026-11-11T05:27:24.990298+00:00",
-      "weight": 0.08323495496386976
+      "weight": 0.07246023692972434
     },
     {
-      "age": 268,
+      "age": 283,
       "ats_residual": 25.05775721650768,
       "game_id": "401909965",
       "home_won": true,
@@ -1711,10 +1711,10 @@
       "segment": "replay_native",
       "totals_residual": 0.3973627935326931,
       "verified_at": "2026-11-11T06:38:13.283202+00:00",
-      "weight": 0.08400777497458858
+      "weight": 0.07313301582538212
     },
     {
-      "age": 267,
+      "age": 282,
       "ats_residual": 10.676152878797481,
       "game_id": "401909966",
       "home_won": true,
@@ -1723,10 +1723,10 @@
       "segment": "replay_native",
       "totals_residual": -12.34554884908431,
       "verified_at": "2026-11-12T02:29:30.723720+00:00",
-      "weight": 0.08478777046547949
+      "weight": 0.07381204133934566
     },
     {
-      "age": 266,
+      "age": 281,
       "ats_residual": -11.762289783670937,
       "game_id": "401909967",
       "home_won": false,
@@ -1735,10 +1735,10 @@
       "segment": "replay_native",
       "totals_residual": -1.0337953741980073,
       "verified_at": "2026-11-12T02:49:47.120866+00:00",
-      "weight": 0.08557500805944948
+      "weight": 0.07449737147022412
     },
     {
-      "age": 265,
+      "age": 280,
       "ats_residual": 0.8797973386126046,
       "game_id": "401909968",
       "home_won": false,
@@ -1747,22 +1747,22 @@
       "segment": "replay_native",
       "totals_residual": -27.777962779193643,
       "verified_at": "2026-11-12T02:49:47.120866+00:00",
-      "weight": 0.08636955499798601
+      "weight": 0.07518906475513229
     },
     {
-      "age": 264,
-      "ats_residual": 11.172938026645951,
+      "age": 279,
+      "ats_residual": 11.172938026645966,
       "game_id": "401909969",
       "home_won": false,
-      "margin": -16.17293802664595,
+      "margin": -16.172938026645966,
       "provenance": "replay",
       "segment": "replay_native",
-      "totals_residual": 10.514194106046887,
+      "totals_residual": 10.514194106046915,
       "verified_at": "2026-11-12T03:20:12.528524+00:00",
-      "weight": 0.08717147914690034
+      "weight": 0.07588718027469042
     },
     {
-      "age": 263,
+      "age": 278,
       "ats_residual": -0.35691989431497007,
       "game_id": "401909970",
       "home_won": false,
@@ -1771,10 +1771,10 @@
       "segment": "replay_native",
       "totals_residual": 9.208422500477582,
       "verified_at": "2026-11-12T03:30:20.856381+00:00",
-      "weight": 0.08798084900212433
+      "weight": 0.0765917776580706
     },
     {
-      "age": 262,
+      "age": 277,
       "ats_residual": -0.11345773880412935,
       "game_id": "401909971",
       "home_won": false,
@@ -1783,10 +1783,10 @@
       "segment": "replay_native",
       "totals_residual": 6.573688454685737,
       "verified_at": "2026-11-12T03:40:28.638334+00:00",
-      "weight": 0.088797733695561
+      "weight": 0.07730291708808984
     },
     {
-      "age": 261,
+      "age": 276,
       "ats_residual": -36.46650706074654,
       "game_id": "401909972",
       "home_won": false,
@@ -1795,10 +1795,10 @@
       "segment": "replay_native",
       "totals_residual": 27.840983452265334,
       "verified_at": "2026-11-12T03:40:28.638334+00:00",
-      "weight": 0.0896222030009892
+      "weight": 0.07802065930635074
     },
     {
-      "age": 260,
+      "age": 275,
       "ats_residual": -11.851494105283479,
       "game_id": "401909973",
       "home_won": false,
@@ -1807,10 +1807,10 @@
       "segment": "replay_native",
       "totals_residual": 9.68988152420846,
       "verified_at": "2026-11-12T04:41:17.175145+00:00",
-      "weight": 0.09045432734002362
+      "weight": 0.07874506561842957
     },
     {
-      "age": 259,
+      "age": 274,
       "ats_residual": 4.005046191216607,
       "game_id": "401909974",
       "home_won": true,
@@ -1819,10 +1819,10 @@
       "segment": "replay_native",
       "totals_residual": 0.9784810544886682,
       "verified_at": "2026-11-12T05:11:41.619903+00:00",
-      "weight": 0.09129417778812955
+      "weight": 0.07947619789911269
     },
     {
-      "age": 258,
+      "age": 273,
       "ats_residual": 13.02748600868118,
       "game_id": "401909975",
       "home_won": true,
@@ -1831,10 +1831,10 @@
       "segment": "replay_native",
       "totals_residual": 0.5604865125377501,
       "verified_at": "2026-11-12T05:32:03.400370+00:00",
-      "weight": 0.09214182608069382
+      "weight": 0.0802141185976815
     },
     {
-      "age": 257,
+      "age": 272,
       "ats_residual": 8.348861789457516,
       "game_id": "401909976",
       "home_won": true,
@@ -1843,10 +1843,10 @@
       "segment": "replay_native",
       "totals_residual": 11.229159759095808,
       "verified_at": "2026-11-13T02:37:21.879618+00:00",
-      "weight": 0.09299734461915214
+      "weight": 0.08095889074324669
     },
     {
-      "age": 256,
+      "age": 271,
       "ats_residual": 7.269350154372972,
       "game_id": "401909977",
       "home_won": false,
@@ -1855,10 +1855,10 @@
       "segment": "replay_native",
       "totals_residual": 62.89663051578978,
       "verified_at": "2026-11-13T03:17:57.617707+00:00",
-      "weight": 0.09386080647717313
+      "weight": 0.08171057795013158
     },
     {
-      "age": 255,
+      "age": 270,
       "ats_residual": 33.563636429632325,
       "game_id": "401909978",
       "home_won": true,
@@ -1867,10 +1867,10 @@
       "segment": "replay_native",
       "totals_residual": -0.774844787851805,
       "verified_at": "2026-11-13T03:17:57.617707+00:00",
-      "weight": 0.09473228540689989
+      "weight": 0.08246924442330589
     },
     {
-      "age": 254,
+      "age": 269,
       "ats_residual": -0.4481188185038434,
       "game_id": "401909979",
       "home_won": true,
@@ -1879,10 +1879,10 @@
       "segment": "replay_native",
       "totals_residual": -21.43624749563932,
       "verified_at": "2026-11-13T04:34:51.430230+00:00",
-      "weight": 0.09561185584524948
+      "weight": 0.08323495496386976
     },
     {
-      "age": 253,
+      "age": 268,
       "ats_residual": 0.689055886194879,
       "game_id": "401909297",
       "home_won": true,
@@ -1891,10 +1891,10 @@
       "segment": "replay_native",
       "totals_residual": -17.961656711620094,
       "verified_at": "2026-11-14T02:37:31.378807+00:00",
-      "weight": 0.09649959292027098
+      "weight": 0.08400777497458858
     },
     {
-      "age": 252,
+      "age": 267,
       "ats_residual": 10.025758642813017,
       "game_id": "401909296",
       "home_won": true,
@@ -1903,10 +1903,10 @@
       "segment": "replay_native",
       "totals_residual": -11.205816106684551,
       "verified_at": "2026-11-14T02:47:43.271707+00:00",
-      "weight": 0.09739557245756249
+      "weight": 0.08478777046547949
     },
     {
-      "age": 251,
+      "age": 266,
       "ats_residual": 12.029761733627225,
       "game_id": "401909298",
       "home_won": true,
@@ -1915,10 +1915,10 @@
       "segment": "replay_native",
       "totals_residual": 17.772227956327782,
       "verified_at": "2026-11-14T03:48:44.017008+00:00",
-      "weight": 0.09829987098674764
+      "weight": 0.08557500805944948
     },
     {
-      "age": 250,
+      "age": 265,
       "ats_residual": 13.636742095881019,
       "game_id": "401909299",
       "home_won": true,
@@ -1927,10 +1927,10 @@
       "segment": "replay_native",
       "totals_residual": 0.46847923431528216,
       "verified_at": "2026-11-14T03:48:44.017008+00:00",
-      "weight": 0.09921256574801246
+      "weight": 0.08636955499798601
     },
     {
-      "age": 249,
+      "age": 264,
       "ats_residual": -28.45523791126567,
       "game_id": "401909300",
       "home_won": false,
@@ -1939,10 +1939,10 @@
       "segment": "replay_native",
       "totals_residual": 17.75718254060041,
       "verified_at": "2026-11-14T03:48:44.017008+00:00",
-      "weight": 0.10013373469870276
+      "weight": 0.08717147914690034
     },
     {
-      "age": 248,
+      "age": 263,
       "ats_residual": -5.858008214656024,
       "game_id": "401909301",
       "home_won": true,
@@ -1951,10 +1951,10 @@
       "segment": "replay_native",
       "totals_residual": 18.199802684728894,
       "verified_at": "2026-11-14T04:19:11.500387+00:00",
-      "weight": 0.10106345651998276
+      "weight": 0.08798084900212433
     },
     {
-      "age": 247,
+      "age": 262,
       "ats_residual": 30.343258396175372,
       "game_id": "401909302",
       "home_won": true,
@@ -1963,10 +1963,10 @@
       "segment": "replay_native",
       "totals_residual": -15.417614538740565,
       "verified_at": "2026-11-14T05:09:57.723388+00:00",
-      "weight": 0.10200181062355568
+      "weight": 0.088797733695561
     },
     {
-      "age": 246,
+      "age": 261,
       "ats_residual": -4.345205321442194,
       "game_id": "401909303",
       "home_won": false,
@@ -1975,10 +1975,10 @@
       "segment": "replay_native",
       "totals_residual": -3.1757697274378813,
       "verified_at": "2026-11-14T05:30:17.972115+00:00",
-      "weight": 0.10294887715844665
+      "weight": 0.0896222030009892
     },
     {
-      "age": 245,
+      "age": 260,
       "ats_residual": 7.84519210458879,
       "game_id": "401909304",
       "home_won": true,
@@ -1987,10 +1987,10 @@
       "segment": "replay_native",
       "totals_residual": 1.8305093296556834,
       "verified_at": "2026-11-14T06:00:46.563427+00:00",
-      "weight": 0.10390473701784847
+      "weight": 0.09045432734002362
     },
     {
-      "age": 244,
+      "age": 259,
       "ats_residual": -14.730286973671923,
       "game_id": "401909994",
       "home_won": false,
@@ -1999,10 +1999,10 @@
       "segment": "replay_legacy",
       "totals_residual": 8.82724241576534,
       "verified_at": "2026-11-17T12:00:00.000000+00:00",
-      "weight": 0.10486947184603125
+      "weight": 0.09129417778812955
     },
     {
-      "age": 243,
+      "age": 258,
       "ats_residual": 3.3236568328156437,
       "game_id": "401909995",
       "home_won": true,
@@ -2011,10 +2011,10 @@
       "segment": "replay_legacy",
       "totals_residual": 0.2557269539278195,
       "verified_at": "2026-11-17T12:00:00.000000+00:00",
-      "weight": 0.10584316404531588
+      "weight": 0.09214182608069382
     },
     {
-      "age": 242,
+      "age": 257,
       "ats_residual": -12.331118843166763,
       "game_id": "401909996",
       "home_won": false,
@@ -2023,10 +2023,10 @@
       "segment": "replay_legacy",
       "totals_residual": 23.8181162045054,
       "verified_at": "2026-11-17T12:00:00.000000+00:00",
-      "weight": 0.10682589678311245
+      "weight": 0.09299734461915214
     },
     {
-      "age": 241,
+      "age": 256,
       "ats_residual": -7.6418807388710945,
       "game_id": "401909997",
       "home_won": false,
@@ -2035,10 +2035,10 @@
       "segment": "replay_legacy",
       "totals_residual": 33.62467578002824,
       "verified_at": "2026-11-17T12:00:00.000000+00:00",
-      "weight": 0.10781775399902382
+      "weight": 0.09386080647717313
     },
     {
-      "age": 240,
+      "age": 255,
       "ats_residual": 16.701287458445307,
       "game_id": "401909998",
       "home_won": true,
@@ -2047,10 +2047,10 @@
       "segment": "replay_legacy",
       "totals_residual": 10.596193117778512,
       "verified_at": "2026-11-17T12:00:00.000000+00:00",
-      "weight": 0.1088188204120155
+      "weight": 0.09473228540689989
     },
     {
-      "age": 239,
+      "age": 254,
       "ats_residual": 4.438569468986358,
       "game_id": "401909999",
       "home_won": true,
@@ -2059,10 +2059,10 @@
       "segment": "replay_legacy",
       "totals_residual": -25.543777894602783,
       "verified_at": "2026-11-17T12:00:00.000000+00:00",
-      "weight": 0.10982918152765173
+      "weight": 0.09561185584524946
     },
     {
-      "age": 238,
+      "age": 253,
       "ats_residual": 24.614581007743823,
       "game_id": "401910000",
       "home_won": true,
@@ -2071,10 +2071,10 @@
       "segment": "replay_legacy",
       "totals_residual": -19.84753432007747,
       "verified_at": "2026-11-17T12:00:00.000000+00:00",
-      "weight": 0.1108489236453988
+      "weight": 0.09649959292027097
     },
     {
-      "age": 237,
+      "age": 252,
       "ats_residual": -17.979710248486498,
       "game_id": "401910001",
       "home_won": false,
@@ -2083,10 +2083,10 @@
       "segment": "replay_legacy",
       "totals_residual": -7.572684116274246,
       "verified_at": "2026-11-17T12:00:00.000000+00:00",
-      "weight": 0.11187813386599654
+      "weight": 0.09739557245756249
     },
     {
-      "age": 236,
+      "age": 251,
       "ats_residual": 2.288447308594229,
       "game_id": "401909980",
       "home_won": false,
@@ -2095,10 +2095,10 @@
       "segment": "replay_native",
       "totals_residual": -12.689358521922031,
       "verified_at": "2026-11-17T22:34:24.800704+00:00",
-      "weight": 0.1129169000988978
+      "weight": 0.09829987098674764
     },
     {
-      "age": 235,
+      "age": 250,
       "ats_residual": 7.1810934221263665,
       "game_id": "401909981",
       "home_won": true,
@@ -2107,10 +2107,10 @@
       "segment": "replay_native",
       "totals_residual": 11.854401243300003,
       "verified_at": "2026-11-17T22:34:24.800704+00:00",
-      "weight": 0.1139653110697771
+      "weight": 0.09921256574801246
     },
     {
-      "age": 234,
+      "age": 249,
       "ats_residual": 23.265588971020705,
       "game_id": "401909982",
       "home_won": true,
@@ -2119,10 +2119,10 @@
       "segment": "replay_native",
       "totals_residual": 21.398657420489485,
       "verified_at": "2026-11-17T22:34:24.800704+00:00",
-      "weight": 0.11502345632810938
+      "weight": 0.10013373469870276
     },
     {
-      "age": 233,
+      "age": 248,
       "ats_residual": 16.411554020069175,
       "game_id": "401909983",
       "home_won": true,
@@ -2131,10 +2131,10 @@
       "segment": "replay_native",
       "totals_residual": 10.24256853454932,
       "verified_at": "2026-11-17T22:34:24.800704+00:00",
-      "weight": 0.11609142625481858
+      "weight": 0.10106345651998276
     },
     {
-      "age": 232,
+      "age": 247,
       "ats_residual": -23.709782181195393,
       "game_id": "401909984",
       "home_won": false,
@@ -2143,10 +2143,10 @@
       "segment": "replay_native",
       "totals_residual": -12.073428966654717,
       "verified_at": "2026-11-17T22:34:24.800704+00:00",
-      "weight": 0.11716931206999752
+      "weight": 0.10200181062355568
     },
     {
-      "age": 231,
+      "age": 246,
       "ats_residual": -10.016462531897005,
       "game_id": "401910002",
       "home_won": false,
@@ -2155,10 +2155,10 @@
       "segment": "replay_native",
       "totals_residual": 0.7409178011947688,
       "verified_at": "2026-11-18T03:03:34.196131+00:00",
-      "weight": 0.11825720584069949
+      "weight": 0.10294887715844665
     },
     {
-      "age": 230,
+      "age": 245,
       "ats_residual": -22.150872719774185,
       "game_id": "401910004",
       "home_won": false,
@@ -2167,10 +2167,10 @@
       "segment": "replay_native",
       "totals_residual": -24.366364338754295,
       "verified_at": "2026-11-18T03:34:00.566178+00:00",
-      "weight": 0.11935520048880205
+      "weight": 0.10390473701784847
     },
     {
-      "age": 229,
+      "age": 244,
       "ats_residual": -5.58415977833711,
       "game_id": "401910003",
       "home_won": true,
@@ -2179,10 +2179,10 @@
       "segment": "replay_native",
       "totals_residual": -16.301327788556534,
       "verified_at": "2026-11-18T03:44:09.932112+00:00",
-      "weight": 0.120463389798944
+      "weight": 0.10486947184603125
     },
     {
-      "age": 228,
+      "age": 243,
       "ats_residual": -29.046794017600362,
       "game_id": "401910006",
       "home_won": false,
@@ -2191,10 +2191,10 @@
       "segment": "replay_native",
       "totals_residual": 18.014884243235826,
       "verified_at": "2026-11-18T05:56:50.010314+00:00",
-      "weight": 0.12158186842653569
+      "weight": 0.10584316404531588
     },
     {
-      "age": 227,
+      "age": 242,
       "ats_residual": -6.877909455127607,
       "game_id": "401910005",
       "home_won": true,
@@ -2203,10 +2203,10 @@
       "segment": "replay_native",
       "totals_residual": 19.33289013651614,
       "verified_at": "2026-11-18T07:07:47.930240+00:00",
-      "weight": 0.1227107319058443
+      "weight": 0.10682589678311244
     },
     {
-      "age": 226,
+      "age": 241,
       "ats_residual": -12.08440665130621,
       "game_id": "401910008",
       "home_won": false,
@@ -2215,10 +2215,10 @@
       "segment": "replay_native",
       "totals_residual": 1.0277272973210643,
       "verified_at": "2026-11-19T02:28:34.546077+00:00",
-      "weight": 0.12385007665815367
+      "weight": 0.10781775399902382
     },
     {
-      "age": 225,
+      "age": 240,
       "ats_residual": -2.8639786279064907,
       "game_id": "401910007",
       "home_won": false,
@@ -2227,10 +2227,10 @@
       "segment": "replay_native",
       "totals_residual": 1.3496839732937929,
       "verified_at": "2026-11-19T02:38:45.749913+00:00",
-      "weight": 0.125
+      "weight": 0.1088188204120155
     },
     {
-      "age": 224,
+      "age": 239,
       "ats_residual": -3.714212552381767,
       "game_id": "401910010",
       "home_won": false,
@@ -2239,10 +2239,10 @@
       "segment": "replay_native",
       "totals_residual": 17.91848577106674,
       "verified_at": "2026-11-19T02:38:45.749913+00:00",
-      "weight": 0.12616060015148425
+      "weight": 0.10982918152765173
     },
     {
-      "age": 223,
+      "age": 238,
       "ats_residual": -5.770256575412716,
       "game_id": "401910009",
       "home_won": true,
@@ -2251,10 +2251,10 @@
       "segment": "replay_native",
       "totals_residual": 29.41659201021764,
       "verified_at": "2026-11-19T02:59:07.608662+00:00",
-      "weight": 0.12733197624466155
+      "weight": 0.1108489236453988
     },
     {
-      "age": 222,
+      "age": 237,
       "ats_residual": -34.37149587851181,
       "game_id": "401910011",
       "home_won": false,
@@ -2263,10 +2263,10 @@
       "segment": "replay_native",
       "totals_residual": 9.573019210315977,
       "verified_at": "2026-11-19T02:59:07.608662+00:00",
-      "weight": 0.12851422833200832
+      "weight": 0.11187813386599654
     },
     {
-      "age": 221,
+      "age": 236,
       "ats_residual": -14.199281787255984,
       "game_id": "401910012",
       "home_won": false,
@@ -2275,10 +2275,10 @@
       "segment": "replay_native",
       "totals_residual": -20.76098362642975,
       "verified_at": "2026-11-19T03:09:18.156302+00:00",
-      "weight": 0.12970745739496842
+      "weight": 0.1129169000988978
     },
     {
-      "age": 220,
+      "age": 235,
       "ats_residual": -6.626490816698393,
       "game_id": "401910014",
       "home_won": false,
@@ -2287,10 +2287,10 @@
       "segment": "replay_native",
       "totals_residual": -1.1499687878435338,
       "verified_at": "2026-11-19T03:19:28.316629+00:00",
-      "weight": 0.13091176535257837
+      "weight": 0.1139653110697771
     },
     {
-      "age": 219,
+      "age": 234,
       "ats_residual": 19.544359993258453,
       "game_id": "401910016",
       "home_won": true,
@@ -2299,10 +2299,10 @@
       "segment": "replay_native",
       "totals_residual": -12.042604030131145,
       "verified_at": "2026-11-19T03:29:39.179248+00:00",
-      "weight": 0.13212725507017256
+      "weight": 0.11502345632810937
     },
     {
-      "age": 218,
+      "age": 233,
       "ats_residual": -7.0315445698261385,
       "game_id": "401910013",
       "home_won": false,
@@ -2311,10 +2311,10 @@
       "segment": "replay_native",
       "totals_residual": 0.44072493967956916,
       "verified_at": "2026-11-19T03:39:49.743017+00:00",
-      "weight": 0.13335403036816967
+      "weight": 0.11609142625481858
     },
     {
-      "age": 217,
+      "age": 232,
       "ats_residual": 6.914516617734449,
       "game_id": "401910015",
       "home_won": true,
@@ -2323,10 +2323,10 @@
       "segment": "replay_native",
       "totals_residual": -12.532839586617484,
       "verified_at": "2026-11-19T05:21:34.519488+00:00",
-      "weight": 0.13459219603094036
+      "weight": 0.11716931206999752
     },
     {
-      "age": 216,
+      "age": 231,
       "ats_residual": -12.131211981955971,
       "game_id": "401910018",
       "home_won": false,
@@ -2335,10 +2335,10 @@
       "segment": "replay_native",
       "totals_residual": 14.626846506524771,
       "verified_at": "2026-11-19T05:21:34.519488+00:00",
-      "weight": 0.13584185781575728
+      "weight": 0.11825720584069949
     },
     {
-      "age": 215,
+      "age": 230,
       "ats_residual": -24.776062733422066,
       "game_id": "401910017",
       "home_won": false,
@@ -2347,10 +2347,10 @@
       "segment": "replay_native",
       "totals_residual": -23.823215218269354,
       "verified_at": "2026-11-19T05:41:56.084148+00:00",
-      "weight": 0.13710312246182824
+      "weight": 0.11935520048880205
     },
     {
-      "age": 214,
+      "age": 229,
       "ats_residual": -7.279819856927205,
       "game_id": "401910021",
       "home_won": false,
@@ -2359,10 +2359,10 @@
       "segment": "replay_native",
       "totals_residual": -10.681561932586476,
       "verified_at": "2026-11-20T03:25:26.428482+00:00",
-      "weight": 0.13837609769941356
+      "weight": 0.120463389798944
     },
     {
-      "age": 213,
+      "age": 228,
       "ats_residual": 23.58336581569037,
       "game_id": "401910019",
       "home_won": true,
@@ -2371,10 +2371,10 @@
       "segment": "replay_native",
       "totals_residual": -6.196165276254732,
       "verified_at": "2026-11-20T03:35:41.397143+00:00",
-      "weight": 0.1396608922590275
+      "weight": 0.12158186842653569
     },
     {
-      "age": 212,
+      "age": 227,
       "ats_residual": -4.620463012475881,
       "game_id": "401910020",
       "home_won": false,
@@ -2383,10 +2383,10 @@
       "segment": "replay_native",
       "totals_residual": 12.482806819471165,
       "verified_at": "2026-11-20T03:35:41.397143+00:00",
-      "weight": 0.14095761588072556
+      "weight": 0.1227107319058443
     },
     {
-      "age": 211,
+      "age": 226,
       "ats_residual": -3.91218058771733,
       "game_id": "401910022",
       "home_won": true,
@@ -2395,10 +2395,10 @@
       "segment": "replay_native",
       "totals_residual": 11.76458283091901,
       "verified_at": "2026-11-20T03:35:41.397143+00:00",
-      "weight": 0.1422663793234778
+      "weight": 0.12385007665815367
     },
     {
-      "age": 210,
+      "age": 225,
       "ats_residual": 4.945425425583636,
       "game_id": "401909305",
       "home_won": true,
@@ -2407,10 +2407,10 @@
       "segment": "replay_native",
       "totals_residual": -7.813258899177555,
       "verified_at": "2026-11-21T02:24:19.349624+00:00",
-      "weight": 0.1435872943746294
+      "weight": 0.125
     },
     {
-      "age": 209,
+      "age": 224,
       "ats_residual": 3.694504300173776,
       "game_id": "401909307",
       "home_won": true,
@@ -2419,22 +2419,22 @@
       "segment": "replay_native",
       "totals_residual": 14.653792308552426,
       "verified_at": "2026-11-21T03:05:23.227255+00:00",
-      "weight": 0.14492047385944867
+      "weight": 0.12616060015148425
     },
     {
-      "age": 208,
-      "ats_residual": 2.9223942092189077,
+      "age": 223,
+      "ats_residual": 2.9223942092188935,
       "game_id": "401909306",
       "home_won": false,
-      "margin": -4.922394209218908,
+      "margin": -4.9223942092188935,
       "provenance": "replay",
       "segment": "replay_native",
       "totals_residual": 4.593998082849112,
       "verified_at": "2026-11-21T03:15:38.373113+00:00",
-      "weight": 0.14626603165076424
+      "weight": 0.12733197624466155
     },
     {
-      "age": 207,
+      "age": 222,
       "ats_residual": -8.05401945325319,
       "game_id": "401909308",
       "home_won": false,
@@ -2443,10 +2443,10 @@
       "segment": "replay_native",
       "totals_residual": -9.336038531962231,
       "verified_at": "2026-11-21T03:15:38.373113+00:00",
-      "weight": 0.14762408267869132
+      "weight": 0.12851422833200832
     },
     {
-      "age": 206,
+      "age": 221,
       "ats_residual": -2.5159417654946026,
       "game_id": "401909310",
       "home_won": true,
@@ -2455,10 +2455,10 @@
       "segment": "replay_native",
       "totals_residual": 17.514968135674508,
       "verified_at": "2026-11-21T03:25:54.227964+00:00",
-      "weight": 0.14899474294044823
+      "weight": 0.12970745739496842
     },
     {
-      "age": 205,
+      "age": 220,
       "ats_residual": -6.990458348043759,
       "game_id": "401909309",
       "home_won": false,
@@ -2467,10 +2467,10 @@
       "segment": "replay_native",
       "totals_residual": -40.87812268376922,
       "verified_at": "2026-11-21T03:36:09.915943+00:00",
-      "weight": 0.15037812951026458
+      "weight": 0.13091176535257837
     },
     {
-      "age": 204,
+      "age": 219,
       "ats_residual": -6.117509768226014,
       "game_id": "401909311",
       "home_won": false,
@@ -2479,10 +2479,10 @@
       "segment": "replay_native",
       "totals_residual": -8.278512942335794,
       "verified_at": "2026-11-21T05:08:26.002510+00:00",
-      "weight": 0.15177436054938084
+      "weight": 0.13212725507017256
     },
     {
-      "age": 203,
+      "age": 218,
       "ats_residual": -14.51687529577481,
       "game_id": "401909313",
       "home_won": true,
@@ -2491,22 +2491,22 @@
       "segment": "replay_native",
       "totals_residual": -19.655315503567806,
       "verified_at": "2026-11-21T05:28:57.789362+00:00",
-      "weight": 0.1531835553161412
+      "weight": 0.13335403036816967
     },
     {
-      "age": 202,
-      "ats_residual": 5.858811448137288,
+      "age": 217,
+      "ats_residual": 5.858811448137303,
       "game_id": "401909312",
       "home_won": true,
-      "margin": 3.1411885518627116,
+      "margin": 3.1411885518626974,
       "provenance": "replay",
       "segment": "replay_native",
-      "totals_residual": 33.39241801273667,
+      "totals_residual": 33.39241801273664,
       "verified_at": "2026-11-21T05:39:13.693608+00:00",
-      "weight": 0.15460583417617968
+      "weight": 0.13459219603094036
     },
     {
-      "age": 201,
+      "age": 216,
       "ats_residual": -7.858673583422188,
       "game_id": "401910023",
       "home_won": true,
@@ -2515,10 +2515,10 @@
       "segment": "replay_native",
       "totals_residual": 33.14186599532292,
       "verified_at": "2026-11-21T20:41:18.507681+00:00",
-      "weight": 0.15604131861270149
+      "weight": 0.13584185781575728
     },
     {
-      "age": 200,
+      "age": 215,
       "ats_residual": 0.2797758658853553,
       "game_id": "401910024",
       "home_won": true,
@@ -2527,10 +2527,10 @@
       "segment": "replay_native",
       "totals_residual": -20.51392292382917,
       "verified_at": "2026-11-22T03:02:49.441487+00:00",
-      "weight": 0.15749013123685915
+      "weight": 0.13710312246182824
     },
     {
-      "age": 199,
+      "age": 214,
       "ats_residual": 13.808103905729425,
       "game_id": "401910026",
       "home_won": true,
@@ -2539,10 +2539,10 @@
       "segment": "replay_native",
       "totals_residual": -36.53387804579768,
       "verified_at": "2026-11-22T03:13:08.108682+00:00",
-      "weight": 0.15895239579822537
+      "weight": 0.13837609769941353
     },
     {
-      "age": 198,
+      "age": 213,
       "ats_residual": 2.6340771875429283,
       "game_id": "401910025",
       "home_won": true,
@@ -2551,10 +2551,10 @@
       "segment": "replay_native",
       "totals_residual": -19.218735847501137,
       "verified_at": "2026-11-22T03:33:45.007738+00:00",
-      "weight": 0.160428237195363
+      "weight": 0.1396608922590275
     },
     {
-      "age": 197,
+      "age": 212,
       "ats_residual": 8.590040457659185,
       "game_id": "401910027",
       "home_won": true,
@@ -2563,10 +2563,10 @@
       "segment": "replay_native",
       "totals_residual": -25.559314796328124,
       "verified_at": "2026-11-22T03:33:45.007738+00:00",
-      "weight": 0.16191778148649338
+      "weight": 0.14095761588072556
     },
     {
-      "age": 196,
+      "age": 211,
       "ats_residual": 13.182042160855318,
       "game_id": "401910028",
       "home_won": true,
@@ -2575,10 +2575,10 @@
       "segment": "replay_native",
       "totals_residual": -28.832056595572737,
       "verified_at": "2026-11-22T05:48:17.650955+00:00",
-      "weight": 0.16342115590026315
+      "weight": 0.14226637932347777
     },
     {
-      "age": 195,
+      "age": 210,
       "ats_residual": 13.743373139397207,
       "game_id": "401910029",
       "home_won": true,
@@ -2587,10 +2587,10 @@
       "segment": "replay_native",
       "totals_residual": -22.61904097225886,
       "verified_at": "2026-11-22T22:54:00.205269+00:00",
-      "weight": 0.16493848884661177
+      "weight": 0.1435872943746294
     },
     {
-      "age": 194,
+      "age": 209,
       "ats_residual": 2.594707996712117,
       "game_id": "401910030",
       "home_won": true,
@@ -2599,10 +2599,10 @@
       "segment": "replay_native",
       "totals_residual": -0.4203768140172599,
       "verified_at": "2026-11-23T01:28:11.846983+00:00",
-      "weight": 0.16646990992773952
+      "weight": 0.14492047385944867
     },
     {
-      "age": 193,
+      "age": 208,
       "ats_residual": 24.781822104138726,
       "game_id": "401910031",
       "home_won": true,
@@ -2611,10 +2611,10 @@
       "segment": "replay_native",
       "totals_residual": -1.4461343704414844,
       "verified_at": "2026-11-23T02:19:51.416788+00:00",
-      "weight": 0.16801554994917717
+      "weight": 0.14626603165076424
     },
     {
-      "age": 192,
+      "age": 207,
       "ats_residual": -0.11377499138258429,
       "game_id": "401910033",
       "home_won": false,
@@ -2623,10 +2623,10 @@
       "segment": "replay_native",
       "totals_residual": 4.582743151322234,
       "verified_at": "2026-11-23T02:30:11.160008+00:00",
-      "weight": 0.16957554093095897
+      "weight": 0.14762408267869132
     },
     {
-      "age": 191,
+      "age": 206,
       "ats_residual": 7.336555844748645,
       "game_id": "401910032",
       "home_won": false,
@@ -2635,10 +2635,10 @@
       "segment": "replay_native",
       "totals_residual": 64.2587636959401,
       "verified_at": "2026-11-23T02:40:30.889394+00:00",
-      "weight": 0.17115001611889896
+      "weight": 0.14899474294044823
     },
     {
-      "age": 190,
+      "age": 205,
       "ats_residual": 9.991146158347192,
       "game_id": "401910034",
       "home_won": true,
@@ -2647,10 +2647,10 @@
       "segment": "replay_native",
       "totals_residual": 2.9030362975066737,
       "verified_at": "2026-11-23T03:42:25.240061+00:00",
-      "weight": 0.17273910999597203
+      "weight": 0.15037812951026458
     },
     {
-      "age": 189,
+      "age": 204,
       "ats_residual": 12.847420110176373,
       "game_id": "401910035",
       "home_won": true,
@@ -2659,10 +2659,10 @@
       "segment": "replay_native",
       "totals_residual": -36.109781508241156,
       "verified_at": "2026-11-23T04:03:03.814725+00:00",
-      "weight": 0.17434295829380067
+      "weight": 0.15177436054938084
     },
     {
-      "age": 188,
+      "age": 203,
       "ats_residual": 8.685939555397141,
       "game_id": "401910036",
       "home_won": false,
@@ -2671,10 +2671,10 @@
       "segment": "replay_native",
       "totals_residual": 10.355809166409927,
       "verified_at": "2026-11-24T02:27:56.069903+00:00",
-      "weight": 0.17596169800424866
+      "weight": 0.1531835553161412
     },
     {
-      "age": 187,
+      "age": 202,
       "ats_residual": -17.971265116990892,
       "game_id": "401910037",
       "home_won": false,
@@ -2683,10 +2683,10 @@
       "segment": "replay_native",
       "totals_residual": 11.329704512776061,
       "verified_at": "2026-11-24T02:27:56.069903+00:00",
-      "weight": 0.177595467391122
+      "weight": 0.15460583417617968
     },
     {
-      "age": 186,
+      "age": 201,
       "ats_residual": 7.087072386186378,
       "game_id": "401910038",
       "home_won": true,
@@ -2695,10 +2695,10 @@
       "segment": "replay_native",
       "totals_residual": 21.335005465701585,
       "verified_at": "2026-11-24T02:58:58.178435+00:00",
-      "weight": 0.1792444060019784
+      "weight": 0.15604131861270149
     },
     {
-      "age": 185,
+      "age": 200,
       "ats_residual": -14.064105919586552,
       "game_id": "401910039",
       "home_won": false,
@@ -2707,10 +2707,10 @@
       "segment": "replay_native",
       "totals_residual": 5.630797336109623,
       "verified_at": "2026-11-24T03:09:19.523962+00:00",
-      "weight": 0.18090865468004724
+      "weight": 0.15749013123685915
     },
     {
-      "age": 184,
+      "age": 199,
       "ats_residual": 13.701131145939854,
       "game_id": "401910040",
       "home_won": true,
@@ -2719,10 +2719,10 @@
       "segment": "replay_native",
       "totals_residual": 39.32037067788377,
       "verified_at": "2026-11-24T03:09:19.523962+00:00",
-      "weight": 0.1825883555762591
+      "weight": 0.15895239579822537
     },
     {
-      "age": 183,
+      "age": 198,
       "ats_residual": 21.855784781813313,
       "game_id": "401910041",
       "home_won": true,
@@ -2731,10 +2731,10 @@
       "segment": "replay_native",
       "totals_residual": -6.174344976570637,
       "verified_at": "2026-11-24T03:30:01.713328+00:00",
-      "weight": 0.18428365216138765
+      "weight": 0.160428237195363
     },
     {
-      "age": 182,
+      "age": 197,
       "ats_residual": 1.2376679922554388,
       "game_id": "401910042",
       "home_won": false,
@@ -2743,10 +2743,10 @@
       "segment": "replay_native",
       "totals_residual": 11.374597327085155,
       "verified_at": "2026-11-24T03:50:43.751401+00:00",
-      "weight": 0.18599468923830428
+      "weight": 0.16191778148649338
     },
     {
-      "age": 181,
+      "age": 196,
       "ats_residual": 5.755759570528113,
       "game_id": "401910043",
       "home_won": true,
@@ -2755,10 +2755,10 @@
       "segment": "replay_native",
       "totals_residual": -4.068360783140264,
       "verified_at": "2026-11-24T04:01:04.490909+00:00",
-      "weight": 0.18772161295434625
+      "weight": 0.16342115590026315
     },
     {
-      "age": 180,
+      "age": 195,
       "ats_residual": 1.659304609670201,
       "game_id": "401910045",
       "home_won": false,
@@ -2767,10 +2767,10 @@
       "segment": "replay_native",
       "totals_residual": 10.685467173627785,
       "verified_at": "2026-11-24T05:34:17.677112+00:00",
-      "weight": 0.18946457081379978
+      "weight": 0.16493848884661177
     },
     {
-      "age": 179,
+      "age": 194,
       "ats_residual": 2.4814709058501165,
       "game_id": "401910044",
       "home_won": true,
@@ -2779,10 +2779,10 @@
       "segment": "replay_native",
       "totals_residual": -24.73850674841856,
       "verified_at": "2026-11-24T05:44:39.848962+00:00",
-      "weight": 0.19122371169049895
+      "weight": 0.16646990992773952
     },
     {
-      "age": 178,
+      "age": 193,
       "ats_residual": -14.481548351918704,
       "game_id": "401909314",
       "home_won": false,
@@ -2791,10 +2791,10 @@
       "segment": "replay_native",
       "totals_residual": -17.85056505284757,
       "verified_at": "2026-11-25T02:25:50.827684+00:00",
-      "weight": 0.19299918584054196
+      "weight": 0.16801554994917717
     },
     {
-      "age": 177,
+      "age": 192,
       "ats_residual": -4.94710803667418,
       "game_id": "401909315",
       "home_won": false,
@@ -2803,10 +2803,10 @@
       "segment": "replay_native",
       "totals_residual": 39.84166057474437,
       "verified_at": "2026-11-25T03:38:26.246544+00:00",
-      "weight": 0.19479114491512498
+      "weight": 0.16957554093095897
     },
     {
-      "age": 176,
+      "age": 191,
       "ats_residual": -25.553793998523318,
       "game_id": "401909316",
       "home_won": false,
@@ -2815,10 +2815,10 @@
       "segment": "replay_native",
       "totals_residual": -11.965913157741397,
       "verified_at": "2026-11-25T05:42:47.561937+00:00",
-      "weight": 0.19659974197349528
+      "weight": 0.17115001611889896
     },
     {
-      "age": 175,
+      "age": 190,
       "ats_residual": 11.547855074178187,
       "game_id": "401909317",
       "home_won": true,
@@ -2827,10 +2827,10 @@
       "segment": "replay_native",
       "totals_residual": -32.34452645771907,
       "verified_at": "2026-11-26T00:39:46.187728+00:00",
-      "weight": 0.19842513149602492
+      "weight": 0.17273910999597203
     },
     {
-      "age": 174,
+      "age": 189,
       "ats_residual": -0.6446839020079267,
       "game_id": "401909318",
       "home_won": false,
@@ -2839,10 +2839,10 @@
       "segment": "replay_native",
       "totals_residual": -4.889519925130969,
       "verified_at": "2026-11-26T02:33:18.132381+00:00",
-      "weight": 0.20026746939740553
+      "weight": 0.17434295829380067
     },
     {
-      "age": 173,
+      "age": 188,
       "ats_residual": 19.285628133453784,
       "game_id": "401909319",
       "home_won": true,
@@ -2851,10 +2851,10 @@
       "segment": "replay_native",
       "totals_residual": 4.685613954998473,
       "verified_at": "2026-11-26T03:04:16.263546+00:00",
-      "weight": 0.20212691303996552
+      "weight": 0.17596169800424866
     },
     {
-      "age": 172,
+      "age": 187,
       "ats_residual": -1.4629465861716682,
       "game_id": "401909320",
       "home_won": false,
@@ -2863,10 +2863,10 @@
       "segment": "replay_native",
       "totals_residual": 1.349479960300357,
       "verified_at": "2026-11-26T03:14:35.361157+00:00",
-      "weight": 0.20400362124711136
+      "weight": 0.177595467391122
     },
     {
-      "age": 171,
+      "age": 186,
       "ats_residual": 2.8856271063748977,
       "game_id": "401909321",
       "home_won": true,
@@ -2875,10 +2875,10 @@
       "segment": "replay_native",
       "totals_residual": -22.881341842536244,
       "verified_at": "2026-11-26T03:24:54.569343+00:00",
-      "weight": 0.2058977543168933
+      "weight": 0.1792444060019784
     },
     {
-      "age": 170,
+      "age": 185,
       "ats_residual": -6.61644112362255,
       "game_id": "401909322",
       "home_won": false,
@@ -2887,10 +2887,10 @@
       "segment": "replay_native",
       "totals_residual": -27.590103180912934,
       "verified_at": "2026-11-26T03:24:54.569343+00:00",
-      "weight": 0.20780947403569694
+      "weight": 0.18090865468004724
     },
     {
-      "age": 169,
+      "age": 184,
       "ats_residual": 8.630918368151796,
       "game_id": "401909323",
       "home_won": true,
@@ -2899,10 +2899,10 @@
       "segment": "replay_native",
       "totals_residual": -0.8225167197872452,
       "verified_at": "2026-11-26T04:16:27.911553+00:00",
-      "weight": 0.2097389436920625
+      "weight": 0.1825883555762591
     },
     {
-      "age": 168,
+      "age": 183,
       "ats_residual": 12.827918785924595,
       "game_id": "401909324",
       "home_won": true,
@@ -2911,10 +2911,10 @@
       "segment": "replay_native",
       "totals_residual": 28.68956492727213,
       "verified_at": "2026-11-26T05:29:02.884756+00:00",
-      "weight": 0.21168632809063176
+      "weight": 0.18428365216138765
     },
     {
-      "age": 167,
+      "age": 182,
       "ats_residual": 10.500589754287489,
       "game_id": "401909325",
       "home_won": true,
@@ -2923,10 +2923,10 @@
       "segment": "replay_native",
       "totals_residual": 2.28448952079205,
       "verified_at": "2026-11-26T05:49:34.664495+00:00",
-      "weight": 0.2136517935662249
+      "weight": 0.18599468923830428
     },
     {
-      "age": 166,
+      "age": 181,
       "ats_residual": -0.6059749646591115,
       "game_id": "401909326",
       "home_won": false,
@@ -2935,10 +2935,10 @@
       "segment": "replay_native",
       "totals_residual": -11.17221771684035,
       "verified_at": "2026-11-28T02:48:55.978529+00:00",
-      "weight": 0.21563550799804765
+      "weight": 0.18772161295434625
     },
     {
-      "age": 165,
+      "age": 180,
       "ats_residual": 4.70731845247758,
       "game_id": "401909327",
       "home_won": true,
@@ -2947,10 +2947,10 @@
       "segment": "replay_native",
       "totals_residual": -6.319188704969321,
       "verified_at": "2026-11-28T02:59:14.442093+00:00",
-      "weight": 0.217637640824031
+      "weight": 0.18946457081379978
     },
     {
-      "age": 164,
+      "age": 179,
       "ats_residual": -22.58879881981626,
       "game_id": "401909328",
       "home_won": false,
@@ -2959,10 +2959,10 @@
       "segment": "replay_native",
       "totals_residual": -31.374793030400213,
       "verified_at": "2026-11-28T02:59:14.442093+00:00",
-      "weight": 0.21965836305530345
+      "weight": 0.19122371169049893
     },
     {
-      "age": 163,
+      "age": 178,
       "ats_residual": 16.760552203405624,
       "game_id": "401909329",
       "home_won": true,
@@ -2971,22 +2971,22 @@
       "segment": "replay_native",
       "totals_residual": 11.716680406619219,
       "verified_at": "2026-11-28T03:09:32.588938+00:00",
-      "weight": 0.2216978472907976
+      "weight": 0.19299918584054193
     },
     {
-      "age": 162,
-      "ats_residual": -7.577476536523378,
+      "age": 177,
+      "ats_residual": -7.577476536523392,
       "game_id": "401909330",
       "home_won": false,
-      "margin": 6.577476536523378,
+      "margin": 6.577476536523392,
       "provenance": "replay",
       "segment": "replay_native",
-      "totals_residual": -43.88961901176947,
+      "totals_residual": -43.88961901176944,
       "verified_at": "2026-11-28T03:30:09.016234+00:00",
-      "weight": 0.22375626773199309
+      "weight": 0.19479114491512498
     },
     {
-      "age": 161,
+      "age": 176,
       "ats_residual": -2.8658024638642985,
       "game_id": "401909331",
       "home_won": false,
@@ -2995,10 +2995,10 @@
       "segment": "replay_native",
       "totals_residual": -2.7938811364953438,
       "verified_at": "2026-11-28T04:01:04.830635+00:00",
-      "weight": 0.2258338001977956
+      "weight": 0.19659974197349528
     },
     {
-      "age": 160,
+      "age": 175,
       "ats_residual": -3.98138931378071,
       "game_id": "401909332",
       "home_won": false,
@@ -3007,10 +3007,10 @@
       "segment": "replay_native",
       "totals_residual": 2.6455836533188517,
       "verified_at": "2026-11-28T04:33:09.300657+00:00",
-      "weight": 0.2279306221395542
+      "weight": 0.19842513149602492
     },
     {
-      "age": 159,
+      "age": 174,
       "ats_residual": -3.2094645905039556,
       "game_id": "401909334",
       "home_won": false,
@@ -3019,10 +3019,10 @@
       "segment": "replay_native",
       "totals_residual": -0.6222844433550279,
       "verified_at": "2026-11-28T04:53:57.249185+00:00",
-      "weight": 0.23004691265621877
+      "weight": 0.20026746939740553
     },
     {
-      "age": 158,
+      "age": 173,
       "ats_residual": -2.728898886829157,
       "game_id": "401909335",
       "home_won": false,
@@ -3031,10 +3031,10 @@
       "segment": "replay_native",
       "totals_residual": -20.13986550556291,
       "verified_at": "2026-11-28T05:04:21.865719+00:00",
-      "weight": 0.23218285250963716
+      "weight": 0.20212691303996552
     },
     {
-      "age": 157,
+      "age": 172,
       "ats_residual": 15.612933696315721,
       "game_id": "401909336",
       "home_won": true,
@@ -3043,10 +3043,10 @@
       "segment": "replay_native",
       "totals_residual": -5.981023680236376,
       "verified_at": "2026-11-28T05:04:21.865719+00:00",
-      "weight": 0.23433862413999504
+      "weight": 0.20400362124711136
     },
     {
-      "age": 156,
+      "age": 171,
       "ats_residual": -1.2315954846710895,
       "game_id": "401909333",
       "home_won": true,
@@ -3055,10 +3055,10 @@
       "segment": "replay_native",
       "totals_residual": -29.605262776866,
       "verified_at": "2026-11-28T05:14:47.881879+00:00",
-      "weight": 0.23651441168139897
+      "weight": 0.2058977543168933
     },
     {
-      "age": 155,
+      "age": 170,
       "ats_residual": -24.429408385413538,
       "game_id": "401910046",
       "home_won": false,
@@ -3067,10 +3067,10 @@
       "segment": "replay_native",
       "totals_residual": -3.5798934808743184,
       "verified_at": "2026-11-29T00:29:46.660617+00:00",
-      "weight": 0.2387104009776041
+      "weight": 0.20780947403569694
     },
     {
-      "age": 154,
+      "age": 169,
       "ats_residual": -5.320936654783068,
       "game_id": "401910047",
       "home_won": false,
@@ -3079,10 +3079,10 @@
       "segment": "replay_native",
       "totals_residual": 24.3825342680492,
       "verified_at": "2026-11-29T01:42:44.274371+00:00",
-      "weight": 0.240926779597888
+      "weight": 0.2097389436920625
     },
     {
-      "age": 153,
+      "age": 168,
       "ats_residual": 11.827669831673205,
       "game_id": "401910049",
       "home_won": true,
@@ -3091,10 +3091,10 @@
       "segment": "replay_native",
       "totals_residual": 6.625794965509499,
       "verified_at": "2026-11-29T03:18:25.038267+00:00",
-      "weight": 0.24316373685307138
+      "weight": 0.21168632809063176
     },
     {
-      "age": 152,
+      "age": 167,
       "ats_residual": -0.3147296700470861,
       "game_id": "401910048",
       "home_won": true,
@@ -3103,10 +3103,10 @@
       "segment": "replay_native",
       "totals_residual": -9.498577947819825,
       "verified_at": "2026-11-29T03:28:47.101856+00:00",
-      "weight": 0.2454214638116886
+      "weight": 0.21365179356622488
     },
     {
-      "age": 151,
+      "age": 166,
       "ats_residual": 37.41329050981231,
       "game_id": "401910050",
       "home_won": true,
@@ -3115,22 +3115,22 @@
       "segment": "replay_native",
       "totals_residual": -4.106472534750026,
       "verified_at": "2026-11-29T03:49:29.073334+00:00",
-      "weight": 0.24770015331630735
+      "weight": 0.21563550799804765
     },
     {
-      "age": 150,
-      "ats_residual": -0.11615864690239164,
+      "age": 165,
+      "ats_residual": -0.11615864690240585,
       "game_id": "401910054",
       "home_won": false,
-      "margin": -4.883841353097608,
+      "margin": -4.883841353097594,
       "provenance": "replay",
       "segment": "replay_native",
       "totals_residual": -2.2027264802194964,
       "verified_at": "2026-11-29T23:18:00.740071+00:00",
-      "weight": 0.25
+      "weight": 0.217637640824031
     },
     {
-      "age": 149,
+      "age": 164,
       "ats_residual": -9.078639158783716,
       "game_id": "401910051",
       "home_won": false,
@@ -3139,10 +3139,10 @@
       "segment": "replay_native",
       "totals_residual": -36.677935019653916,
       "verified_at": "2026-11-29T23:28:23.779272+00:00",
-      "weight": 0.25232120030296856
+      "weight": 0.21965836305530345
     },
     {
-      "age": 148,
+      "age": 163,
       "ats_residual": 16.51473007759691,
       "game_id": "401910052",
       "home_won": true,
@@ -3151,10 +3151,10 @@
       "segment": "replay_native",
       "totals_residual": 22.786183726991283,
       "verified_at": "2026-11-29T23:28:23.779272+00:00",
-      "weight": 0.2546639524893231
+      "weight": 0.2216978472907976
     },
     {
-      "age": 147,
+      "age": 162,
       "ats_residual": 11.114251650795708,
       "game_id": "401910053",
       "home_won": true,
@@ -3163,10 +3163,10 @@
       "segment": "replay_native",
       "totals_residual": 2.2236311499555654,
       "verified_at": "2026-11-30T00:30:48.695952+00:00",
-      "weight": 0.25702845666401664
+      "weight": 0.22375626773199309
     },
     {
-      "age": 146,
+      "age": 161,
       "ats_residual": -26.60321775477452,
       "game_id": "401910056",
       "home_won": false,
@@ -3175,10 +3175,10 @@
       "segment": "replay_native",
       "totals_residual": 29.54025836429861,
       "verified_at": "2026-11-30T01:33:10.051348+00:00",
-      "weight": 0.25941491478993683
+      "weight": 0.2258338001977956
     },
     {
-      "age": 145,
+      "age": 160,
       "ats_residual": 12.241898929787368,
       "game_id": "401910057",
       "home_won": true,
@@ -3187,10 +3187,10 @@
       "segment": "replay_native",
       "totals_residual": 0.020797645388370256,
       "verified_at": "2026-11-30T01:33:10.051348+00:00",
-      "weight": 0.2618235307051567
+      "weight": 0.2279306221395542
     },
     {
-      "age": 144,
+      "age": 159,
       "ats_residual": -16.36815043204645,
       "game_id": "401910055",
       "home_won": false,
@@ -3199,10 +3199,10 @@
       "segment": "replay_native",
       "totals_residual": 6.198993240401023,
       "verified_at": "2026-11-30T01:43:34.428512+00:00",
-      "weight": 0.2642545101403451
+      "weight": 0.23004691265621874
     },
     {
-      "age": 143,
+      "age": 158,
       "ats_residual": -3.7272522650710442,
       "game_id": "401910058",
       "home_won": true,
@@ -3211,10 +3211,10 @@
       "segment": "replay_native",
       "totals_residual": -7.281382709440095,
       "verified_at": "2026-11-30T01:53:58.733889+00:00",
-      "weight": 0.26670806073633935
+      "weight": 0.23218285250963716
     },
     {
-      "age": 142,
+      "age": 157,
       "ats_residual": -1.6995378773198695,
       "game_id": "401910059",
       "home_won": true,
@@ -3223,10 +3223,10 @@
       "segment": "replay_native",
       "totals_residual": -2.750040614773525,
       "verified_at": "2026-11-30T03:48:21.326181+00:00",
-      "weight": 0.2691843920618808
+      "weight": 0.23433862413999504
     },
     {
-      "age": 141,
+      "age": 156,
       "ats_residual": -2.4449017000359845,
       "game_id": "401910060",
       "home_won": false,
@@ -3235,10 +3235,10 @@
       "segment": "replay_native",
       "totals_residual": -1.831035583947056,
       "verified_at": "2026-11-30T04:28:16.556943+00:00",
-      "weight": 0.27168371563151456
+      "weight": 0.23651441168139897
     },
     {
-      "age": 140,
+      "age": 155,
       "ats_residual": 9.594309081805505,
       "game_id": "401910061",
       "home_won": true,
@@ -3247,10 +3247,10 @@
       "segment": "replay_native",
       "totals_residual": 14.47251445214195,
       "verified_at": "2026-12-01T02:22:09.331542+00:00",
-      "weight": 0.2742062449236565
+      "weight": 0.2387104009776041
     },
     {
-      "age": 139,
+      "age": 154,
       "ats_residual": 12.072151431090418,
       "game_id": "401910062",
       "home_won": true,
@@ -3259,10 +3259,10 @@
       "segment": "replay_native",
       "totals_residual": -18.62908339756413,
       "verified_at": "2026-12-01T02:32:34.374050+00:00",
-      "weight": 0.2767521953988271
+      "weight": 0.240926779597888
     },
     {
-      "age": 138,
+      "age": 153,
       "ats_residual": -4.0403227594293725,
       "game_id": "401910063",
       "home_won": false,
@@ -3271,10 +3271,10 @@
       "segment": "replay_native",
       "totals_residual": -11.798290514972564,
       "verified_at": "2026-12-01T02:53:23.702734+00:00",
-      "weight": 0.27932178451805495
+      "weight": 0.24316373685307138
     },
     {
-      "age": 137,
+      "age": 152,
       "ats_residual": 2.7247687794409927,
       "game_id": "401910064",
       "home_won": true,
@@ -3283,10 +3283,10 @@
       "segment": "replay_native",
       "totals_residual": -7.757684961894995,
       "verified_at": "2026-12-01T03:14:12.948272+00:00",
-      "weight": 0.2819152317614511
+      "weight": 0.2454214638116886
     },
     {
-      "age": 136,
+      "age": 151,
       "ats_residual": 15.137540294279205,
       "game_id": "401910066",
       "home_won": true,
@@ -3295,10 +3295,10 @@
       "segment": "replay_native",
       "totals_residual": 31.74791344927749,
       "verified_at": "2026-12-01T03:14:12.948272+00:00",
-      "weight": 0.2845327586469556
+      "weight": 0.24770015331630735
     },
     {
-      "age": 135,
+      "age": 150,
       "ats_residual": -21.419257970121805,
       "game_id": "401910065",
       "home_won": false,
@@ -3307,10 +3307,10 @@
       "segment": "replay_native",
       "totals_residual": 8.900680870329552,
       "verified_at": "2026-12-01T03:35:01.062796+00:00",
-      "weight": 0.2871745887492587
+      "weight": 0.25
     },
     {
-      "age": 134,
+      "age": 149,
       "ats_residual": -1.7330494600731186,
       "game_id": "401910067",
       "home_won": false,
@@ -3319,10 +3319,10 @@
       "segment": "replay_native",
       "totals_residual": -10.738917138094337,
       "verified_at": "2026-12-01T05:39:54.522279+00:00",
-      "weight": 0.28984094771889735
+      "weight": 0.25232120030296856
     },
     {
-      "age": 133,
+      "age": 148,
       "ats_residual": 8.464728600619779,
       "game_id": "401910069",
       "home_won": true,
@@ -3331,10 +3331,10 @@
       "segment": "replay_native",
       "totals_residual": -26.91347031604215,
       "verified_at": "2026-12-02T02:21:19.869552+00:00",
-      "weight": 0.2925320633015285
+      "weight": 0.25466395248932305
     },
     {
-      "age": 132,
+      "age": 147,
       "ats_residual": -20.53878578902713,
       "game_id": "401910068",
       "home_won": false,
@@ -3343,10 +3343,10 @@
       "segment": "replay_native",
       "totals_residual": -1.4499590948389596,
       "verified_at": "2026-12-02T02:31:45.575536+00:00",
-      "weight": 0.2952481653573826
+      "weight": 0.25702845666401664
     },
     {
-      "age": 131,
+      "age": 146,
       "ats_residual": -0.9726764575059974,
       "game_id": "401910070",
       "home_won": true,
@@ -3355,10 +3355,10 @@
       "segment": "replay_native",
       "totals_residual": -35.14038531811292,
       "verified_at": "2026-12-02T03:13:26.270409+00:00",
-      "weight": 0.29798948588089647
+      "weight": 0.25941491478993683
     },
     {
-      "age": 130,
+      "age": 145,
       "ats_residual": 10.686033328111364,
       "game_id": "401910071",
       "home_won": true,
@@ -3367,10 +3367,10 @@
       "segment": "replay_native",
       "totals_residual": 22.655916628562665,
       "verified_at": "2026-12-02T03:34:17.749093+00:00",
-      "weight": 0.30075625902052916
+      "weight": 0.2618235307051567
     },
     {
-      "age": 129,
+      "age": 144,
       "ats_residual": 3.6193286828796545,
       "game_id": "401910072",
       "home_won": true,
@@ -3379,10 +3379,10 @@
       "segment": "replay_native",
       "totals_residual": 15.029450197508567,
       "verified_at": "2026-12-02T04:05:32.299045+00:00",
-      "weight": 0.30354872109876174
+      "weight": 0.2642545101403451
     },
     {
-      "age": 128,
+      "age": 143,
       "ats_residual": -17.57925876471016,
       "game_id": "401910073",
       "home_won": false,
@@ -3391,22 +3391,22 @@
       "segment": "replay_native",
       "totals_residual": -16.570635007664862,
       "verified_at": "2026-12-02T04:34:25.449773+00:00",
-      "weight": 0.30636711063228234
+      "weight": 0.26670806073633935
     },
     {
-      "age": 127,
-      "ats_residual": -7.479592919594367,
+      "age": 142,
+      "ats_residual": -7.479592919594353,
       "game_id": "401910075",
       "home_won": false,
-      "margin": 3.479592919594367,
+      "margin": 3.479592919594353,
       "provenance": "replay",
       "segment": "replay_native",
-      "totals_residual": 13.978307544839538,
+      "totals_residual": 13.97830754483951,
       "verified_at": "2026-12-02T05:47:04.541820+00:00",
-      "weight": 0.30921166835235936
+      "weight": 0.2691843920618808
     },
     {
-      "age": 126,
+      "age": 141,
       "ats_residual": -4.107650046858481,
       "game_id": "401910074",
       "home_won": false,
@@ -3415,10 +3415,10 @@
       "segment": "replay_native",
       "totals_residual": 0.1105351957226901,
       "verified_at": "2026-12-02T06:38:56.008087+00:00",
-      "weight": 0.31208263722540297
+      "weight": 0.27168371563151456
     },
     {
-      "age": 125,
+      "age": 140,
       "ats_residual": 20.4581779848224,
       "game_id": "401910077",
       "home_won": true,
@@ -3427,10 +3427,10 @@
       "segment": "replay_native",
       "totals_residual": -9.238947682604305,
       "verified_at": "2026-12-03T02:27:58.044846+00:00",
-      "weight": 0.3149802624737183
+      "weight": 0.2742062449236565
     },
     {
-      "age": 124,
+      "age": 139,
       "ats_residual": 11.904111484010272,
       "game_id": "401910076",
       "home_won": true,
@@ -3439,10 +3439,10 @@
       "segment": "replay_native",
       "totals_residual": -39.32809397014836,
       "verified_at": "2026-12-03T02:48:43.354603+00:00",
-      "weight": 0.31790479159645074
+      "weight": 0.2767521953988271
     },
     {
-      "age": 123,
+      "age": 138,
       "ats_residual": -3.583396466712159,
       "game_id": "401910078",
       "home_won": true,
@@ -3451,10 +3451,10 @@
       "segment": "replay_native",
       "totals_residual": 2.6939809103795938,
       "verified_at": "2026-12-03T02:59:05.827686+00:00",
-      "weight": 0.32085647439072607
+      "weight": 0.27932178451805495
     },
     {
-      "age": 122,
+      "age": 137,
       "ats_residual": 11.098951651391829,
       "game_id": "401910080",
       "home_won": true,
@@ -3463,10 +3463,10 @@
       "segment": "replay_native",
       "totals_residual": -6.570610667915275,
       "verified_at": "2026-12-03T03:30:11.526161+00:00",
-      "weight": 0.3238355629729867
+      "weight": 0.2819152317614511
     },
     {
-      "age": 121,
+      "age": 136,
       "ats_residual": -9.737711764564096,
       "game_id": "401910085",
       "home_won": false,
@@ -3475,10 +3475,10 @@
       "segment": "replay_native",
       "totals_residual": 22.214392038207336,
       "verified_at": "2026-12-03T03:30:11.526161+00:00",
-      "weight": 0.3268423118005263
+      "weight": 0.2845327586469556
     },
     {
-      "age": 120,
+      "age": 135,
       "ats_residual": -10.037942057124141,
       "game_id": "401910079",
       "home_won": false,
@@ -3487,10 +3487,10 @@
       "segment": "replay_native",
       "totals_residual": -11.767905769204276,
       "verified_at": "2026-12-03T03:40:34.380875+00:00",
-      "weight": 0.32987697769322355
+      "weight": 0.2871745887492587
     },
     {
-      "age": 119,
+      "age": 134,
       "ats_residual": 0.19067252199552343,
       "game_id": "401910081",
       "home_won": false,
@@ -3499,10 +3499,10 @@
       "segment": "replay_native",
       "totals_residual": 22.394627533844016,
       "verified_at": "2026-12-03T03:40:34.380875+00:00",
-      "weight": 0.332939819855479
+      "weight": 0.28984094771889735
     },
     {
-      "age": 118,
+      "age": 133,
       "ats_residual": -18.564563859365336,
       "game_id": "401910082",
       "home_won": false,
@@ -3511,10 +3511,10 @@
       "segment": "replay_native",
       "totals_residual": 9.975257861661333,
       "verified_at": "2026-12-03T03:40:34.380875+00:00",
-      "weight": 0.33603109989835434
+      "weight": 0.2925320633015285
     },
     {
-      "age": 117,
+      "age": 132,
       "ats_residual": 5.015102314427651,
       "game_id": "401910088",
       "home_won": true,
@@ -3523,22 +3523,22 @@
       "segment": "replay_native",
       "totals_residual": 3.3058463643161247,
       "verified_at": "2026-12-03T03:40:34.380875+00:00",
-      "weight": 0.33915108186191795
+      "weight": 0.2952481653573826
     },
     {
-      "age": 116,
-      "ats_residual": 5.933090137090332,
+      "age": 131,
+      "ats_residual": 5.933090137090346,
       "game_id": "401910083",
       "home_won": true,
-      "margin": 9.066909862909668,
+      "margin": 9.066909862909654,
       "provenance": "replay",
       "segment": "replay_native",
       "totals_residual": -3.561895422920884,
       "verified_at": "2026-12-03T04:32:26.827286+00:00",
-      "weight": 0.342300032237798
+      "weight": 0.29798948588089647
     },
     {
-      "age": 115,
+      "age": 130,
       "ats_residual": 9.428649542323214,
       "game_id": "401910084",
       "home_won": false,
@@ -3547,10 +3547,10 @@
       "segment": "replay_native",
       "totals_residual": 25.363253789112377,
       "verified_at": "2026-12-03T06:05:43.305471+00:00",
-      "weight": 0.345478219991944
+      "weight": 0.30075625902052916
     },
     {
-      "age": 114,
+      "age": 129,
       "ats_residual": -10.42452353851911,
       "game_id": "401910086",
       "home_won": true,
@@ -3559,10 +3559,10 @@
       "segment": "replay_native",
       "totals_residual": 15.679237304151712,
       "verified_at": "2026-12-04T03:09:15.717070+00:00",
-      "weight": 0.34868591658760134
+      "weight": 0.30354872109876174
     },
     {
-      "age": 113,
+      "age": 128,
       "ats_residual": -11.15024356465402,
       "game_id": "401910087",
       "home_won": false,
@@ -3571,22 +3571,22 @@
       "segment": "replay_native",
       "totals_residual": -12.663065293210991,
       "verified_at": "2026-12-04T03:40:36.230456+00:00",
-      "weight": 0.35192339600849737
+      "weight": 0.30636711063228234
     },
     {
-      "age": 112,
-      "ats_residual": 7.182802577022684,
+      "age": 127,
+      "ats_residual": 7.182802577022699,
       "game_id": "401910089",
       "home_won": true,
-      "margin": 1.8171974229773156,
+      "margin": 1.8171974229773014,
       "provenance": "replay",
       "segment": "replay_native",
       "totals_residual": 6.9022020557357,
       "verified_at": "2026-12-04T05:32:04.627711+00:00",
-      "weight": 0.35519093478224395
+      "weight": 0.30921166835235936
     },
     {
-      "age": 111,
+      "age": 126,
       "ats_residual": 10.159559464575153,
       "game_id": "401909450",
       "home_won": true,
@@ -3595,10 +3595,10 @@
       "segment": "replay_native",
       "totals_residual": -20.117304658815613,
       "verified_at": "2026-12-05T02:44:03.403743+00:00",
-      "weight": 0.3584888120039568
+      "weight": 0.31208263722540297
     },
     {
-      "age": 110,
+      "age": 125,
       "ats_residual": 2.6834514037389567,
       "game_id": "401909451",
       "home_won": false,
@@ -3607,10 +3607,10 @@
       "segment": "replay_native",
       "totals_residual": 32.74228450050876,
       "verified_at": "2026-12-05T05:28:51.686614+00:00",
-      "weight": 0.36181730936009454
+      "weight": 0.3149802624737183
     },
     {
-      "age": 109,
+      "age": 124,
       "ats_residual": -15.543618805133363,
       "game_id": "401909452",
       "home_won": false,
@@ -3619,10 +3619,10 @@
       "segment": "replay_native",
       "totals_residual": 16.926931359795617,
       "verified_at": "2026-12-06T03:15:17.992348+00:00",
-      "weight": 0.36517671115251815
+      "weight": 0.31790479159645074
     },
     {
-      "age": 108,
+      "age": 123,
       "ats_residual": -10.184622430825442,
       "game_id": "401909453",
       "home_won": false,
@@ -3631,10 +3631,10 @@
       "segment": "replay_native",
       "totals_residual": -30.138445326334022,
       "verified_at": "2026-12-06T05:27:52.700087+00:00",
-      "weight": 0.3685673043227753
+      "weight": 0.32085647439072607
     },
     {
-      "age": 107,
+      "age": 122,
       "ats_residual": 6.979618662166743,
       "game_id": "401937096",
       "home_won": true,
@@ -3643,10 +3643,10 @@
       "segment": "replay_native",
       "totals_residual": 11.69349219697358,
       "verified_at": "2026-12-06T22:54:53.198058+00:00",
-      "weight": 0.37198937847660857
+      "weight": 0.3238355629729867
     },
     {
-      "age": 106,
+      "age": 121,
       "ats_residual": 26.85736306269493,
       "game_id": "401937097",
       "home_won": true,
@@ -3655,10 +3655,10 @@
       "segment": "replay_native",
       "totals_residual": 17.170145851717905,
       "verified_at": "2026-12-07T00:28:50.746286+00:00",
-      "weight": 0.37544322590869256
+      "weight": 0.3268423118005263
     },
     {
-      "age": 105,
+      "age": 120,
       "ats_residual": -14.131994032806887,
       "game_id": "401937098",
       "home_won": false,
@@ -3667,10 +3667,10 @@
       "segment": "replay_native",
       "totals_residual": 4.238359162883995,
       "verified_at": "2026-12-07T01:31:27.154597+00:00",
-      "weight": 0.37892914162759955
+      "weight": 0.32987697769322355
     },
     {
-      "age": 104,
+      "age": 119,
       "ats_residual": -9.918762780680396,
       "game_id": "401937099",
       "home_won": false,
@@ -3679,10 +3679,10 @@
       "segment": "replay_native",
       "totals_residual": 14.70443838326193,
       "verified_at": "2026-12-07T01:41:53.928899+00:00",
-      "weight": 0.3824474233809979
+      "weight": 0.332939819855479
     },
     {
-      "age": 103,
+      "age": 118,
       "ats_residual": 0.1842576091027155,
       "game_id": "401937101",
       "home_won": false,
@@ -3691,10 +3691,10 @@
       "segment": "replay_native",
       "totals_residual": 7.401561438651697,
       "verified_at": "2026-12-07T02:30:01.474403+00:00",
-      "weight": 0.385998371681084
+      "weight": 0.33603109989835434
     },
     {
-      "age": 102,
+      "age": 117,
       "ats_residual": -12.1127347176119,
       "game_id": "401937100",
       "home_won": true,
@@ -3703,10 +3703,10 @@
       "segment": "replay_native",
       "totals_residual": -5.859212503829212,
       "verified_at": "2026-12-07T02:40:32.059681+00:00",
-      "weight": 0.3895822898302499
+      "weight": 0.33915108186191795
     },
     {
-      "age": 101,
+      "age": 116,
       "ats_residual": -5.2399263145366035,
       "game_id": "401937102",
       "home_won": true,
@@ -3715,22 +3715,22 @@
       "segment": "replay_native",
       "totals_residual": -12.42758566172273,
       "verified_at": "2026-12-07T04:25:32.654312+00:00",
-      "weight": 0.39319948394699056
+      "weight": 0.3423000322377979
     },
     {
-      "age": 100,
-      "ats_residual": 33.381889830710605,
+      "age": 115,
+      "ats_residual": 33.38188983071062,
       "game_id": "401937103",
       "home_won": true,
-      "margin": -5.381889830710605,
+      "margin": -5.3818898307106195,
       "provenance": "replay",
       "segment": "replay_native",
       "totals_residual": 9.988289710643699,
       "verified_at": "2026-12-08T02:41:00.415543+00:00",
-      "weight": 0.3968502629920499
+      "weight": 0.345478219991944
     },
     {
-      "age": 99,
+      "age": 114,
       "ats_residual": -0.9112423987893692,
       "game_id": "401937104",
       "home_won": true,
@@ -3739,10 +3739,10 @@
       "segment": "replay_native",
       "totals_residual": 21.791335120966977,
       "verified_at": "2026-12-08T03:22:56.656563+00:00",
-      "weight": 0.400534938794811
+      "weight": 0.34868591658760134
     },
     {
-      "age": 98,
+      "age": 113,
       "ats_residual": -29.341828577551112,
       "game_id": "401937105",
       "home_won": false,
@@ -3751,10 +3751,10 @@
       "segment": "replay_native",
       "totals_residual": -18.338541879808417,
       "verified_at": "2026-12-08T03:22:56.656563+00:00",
-      "weight": 0.40425382607993104
+      "weight": 0.35192339600849737
     },
     {
-      "age": 97,
+      "age": 112,
       "ats_residual": 5.0145294560769855,
       "game_id": "401937106",
       "home_won": false,
@@ -3763,10 +3763,10 @@
       "segment": "replay_native",
       "totals_residual": 10.012010783424074,
       "verified_at": "2026-12-08T03:54:25.279828+00:00",
-      "weight": 0.4080072424942228
+      "weight": 0.35519093478224395
     },
     {
-      "age": 96,
+      "age": 111,
       "ats_residual": -11.53871577921521,
       "game_id": "401937079",
       "home_won": false,
@@ -3775,10 +3775,10 @@
       "segment": "replay_native",
       "totals_residual": -5.935634028923886,
       "verified_at": "2026-12-09T02:38:18.057537+00:00",
-      "weight": 0.41179550863378656
+      "weight": 0.3584888120039568
     },
     {
-      "age": 95,
+      "age": 110,
       "ats_residual": -13.757009462399338,
       "game_id": "401937080",
       "home_won": false,
@@ -3787,10 +3787,10 @@
       "segment": "replay_native",
       "totals_residual": -20.711635598060127,
       "verified_at": "2026-12-09T05:22:30.821584+00:00",
-      "weight": 0.4156189480713939
+      "weight": 0.36181730936009454
     },
     {
-      "age": 94,
+      "age": 109,
       "ats_residual": -17.312293345267804,
       "forecast_hash": "a087c8d300f8beffcb25a56468f0480162c4d1e4838e06989ec0c9b8003c0553",
       "forecast_id": "forecast:401938680:9689364a4181b4ee:first",
@@ -3802,10 +3802,10 @@
       "result_id": "result:4a0b25ca25341579f349774245b23dd11417ff823e7e5865e65ff3e91a30d47d",
       "totals_residual": -9.824112878914832,
       "verified_at": "2026-12-11T02:21:45.455112+00:00",
-      "weight": 0.419477887384125
+      "weight": 0.36517671115251815
     },
     {
-      "age": 93,
+      "age": 108,
       "ats_residual": 6.438739219401057,
       "forecast_hash": "e094080edf39a4cd84cb5aac823ed1258f6a4abe04ae1427e48c35f523eb3ebf",
       "forecast_id": "forecast:401937109:9689364a4181b4ee:first",
@@ -3817,10 +3817,10 @@
       "result_id": "result:d0d87988cf26acbd37b28f4456fb4fc0c076a5a16b700b0b3e923619e8d0acce",
       "totals_residual": -15.33270599464231,
       "verified_at": "2026-12-11T02:32:40.186629+00:00",
-      "weight": 0.4233726561812636
+      "weight": 0.3685673043227753
     },
     {
-      "age": 92,
+      "age": 107,
       "ats_residual": -8.945219423890038,
       "forecast_hash": "d77781aa361735c0c4af952d49836ebdeafb4ded49967f3bb3321bfd613a1444",
       "forecast_id": "forecast:401937107:9689364a4181b4ee:first",
@@ -3832,10 +3832,10 @@
       "result_id": "result:bf84b2a1743bcc028fa55af446eae010ad8166d03fdb4843a53fe8f455bc71d8",
       "totals_residual": 12.35812202368703,
       "verified_at": "2026-12-11T02:43:34.796189+00:00",
-      "weight": 0.4273035871324498
+      "weight": 0.37198937847660857
     },
     {
-      "age": 91,
+      "age": 106,
       "ats_residual": -12.819075647708729,
       "forecast_hash": "f332c9aab96b627eb9d18489d03581115160a144e289aafb4ce96396b130627d",
       "forecast_id": "forecast:401937108:9689364a4181b4ee:first",
@@ -3847,10 +3847,10 @@
       "result_id": "result:6766a7b62b995eb44f5b3b5eeb47bd0fc7c23fc33428c53e7cea434abaf917bb",
       "totals_residual": -8.856884386580958,
       "verified_at": "2026-12-11T02:43:34.796189+00:00",
-      "weight": 0.4312710159960953
+      "weight": 0.37544322590869256
     },
     {
-      "age": 90,
+      "age": 105,
       "ats_residual": 45.09928023932419,
       "forecast_hash": "bbb03e8b168efdd49dacd9688f2fcc826cc23dbc2fd2fbcc692a271f2c25ba52",
       "forecast_id": "forecast:401937111:612c1f10d82caadd:first",
@@ -3862,10 +3862,10 @@
       "result_id": "result:4d2a01c16f5616635ffa1188207990710c3c4916f8be9dfb0d1355d783734fa5",
       "totals_residual": -15.366044521649485,
       "verified_at": "2026-12-11T02:54:29.126172+00:00",
-      "weight": 0.43527528164806206
+      "weight": 0.37892914162759955
     },
     {
-      "age": 89,
+      "age": 104,
       "ats_residual": 2.30676162304637,
       "forecast_hash": "f043c57ecc0e5e130b6f84f9da310932e20e52cffd18238790839a95e006bde9",
       "forecast_id": "forecast:401937110:612c1f10d82caadd:first",
@@ -3877,10 +3877,10 @@
       "result_id": "result:398ab9b201052d9f1ff038156674879df5afd643595f004e4b76688c9049036f",
       "totals_residual": 7.896822272575321,
       "verified_at": "2026-12-11T03:16:16.547118+00:00",
-      "weight": 0.43931672611060685
+      "weight": 0.38244742338099785
     },
     {
-      "age": 88,
+      "age": 103,
       "ats_residual": -4.430163697976482,
       "forecast_hash": "88ebb86ff9a52761ae05f2c6822ba566d8afa5a80e0a02789d6d4db0636be6c2",
       "forecast_id": "forecast:401937112:d093cc961c35cc3a:first",
@@ -3892,10 +3892,10 @@
       "result_id": "result:bbd27a138dee6165b134ab8fb35780d5bab0e1c083e7f07e8517f6c2afbcf5db",
       "totals_residual": 24.94681741746632,
       "verified_at": "2026-12-11T03:38:06.481159+00:00",
-      "weight": 0.4433956945815952
+      "weight": 0.385998371681084
     },
     {
-      "age": 87,
+      "age": 102,
       "ats_residual": 33.39829841532374,
       "forecast_hash": "9a9cc0a469340f8c214ddda29129b05b7d8883b1da7df6d64862c8c5ac945d9e",
       "forecast_id": "forecast:401938765:d093cc961c35cc3a:first",
@@ -3907,10 +3907,10 @@
       "result_id": "result:c76ea24778d7131e236ee1142965994d4859e414afa142dbeaa1e104dda38873",
       "totals_residual": 3.5022647043453503,
       "verified_at": "2026-12-11T03:49:00.177203+00:00",
-      "weight": 0.4475125354639862
+      "weight": 0.3895822898302499
     },
     {
-      "age": 86,
+      "age": 101,
       "ats_residual": -16.71819420597322,
       "forecast_hash": "694ec37c0a26b02d83e35036461f6bf49b17021f10d904fa16ff1d228e0d6ac2",
       "forecast_id": "forecast:401937113:efc279295e25e51a:first",
@@ -3922,10 +3922,10 @@
       "result_id": "result:191f398ca4db6203dba9f3cca21d1d0092b62d24189938521bc266ccb062095b",
       "totals_residual": 7.509488779319639,
       "verified_at": "2026-12-11T04:32:32.416569+00:00",
-      "weight": 0.4516676003955911
+      "weight": 0.39319948394699056
     },
     {
-      "age": 85,
+      "age": 100,
       "ats_residual": 26.390511974692387,
       "forecast_hash": "68ba89000a72b5454200332e64ddbf68bc5b5237e88fdf86166a077c05db04f5",
       "forecast_id": "forecast:401937114:069ad4e5b987c77b:first",
@@ -3937,10 +3937,10 @@
       "result_id": "result:1d0b37a6a7f0a2e0d432ec29378ea34076ede4d967426aaee12e0897e9c1be02",
       "totals_residual": 25.651834180269645,
       "verified_at": "2026-12-11T05:31:04.677893+00:00",
-      "weight": 0.4558612442791084
+      "weight": 0.3968502629920499
     },
     {
-      "age": 84,
+      "age": 99,
       "ats_residual": 20.05129382226444,
       "forecast_hash": "6616196c8c9d8a6cb11cb004ab9a5d6aacdb1584b9ef71b822d4e7226566f07e",
       "forecast_id": "forecast:401937116:069ad4e5b987c77b:first",
@@ -3952,10 +3952,10 @@
       "result_id": "result:9ec16068eac36a57c20624d6933bae16e6f61143e92d89860e3670afcf91afce",
       "totals_residual": 0.07682104138768864,
       "verified_at": "2026-12-11T05:41:43.181968+00:00",
-      "weight": 0.46009382531243753
+      "weight": 0.400534938794811
     },
     {
-      "age": 83,
+      "age": 98,
       "ats_residual": -10.012033446482562,
       "forecast_hash": "6c3c09f7ed3e9f982321e8b217655462a1f53bc1b7fee9db5526edf736734bd6",
       "forecast_id": "forecast:401937115:069ad4e5b987c77b:first",
@@ -3967,10 +3967,10 @@
       "result_id": "result:79acb83dd8cc14006a6118a4b29098bd47b6bb73d6ff3e34236ca50b1aa7b07e",
       "totals_residual": 16.40884784048484,
       "verified_at": "2026-12-11T05:52:21.424709+00:00",
-      "weight": 0.46436570501927427
+      "weight": 0.40425382607993104
     },
     {
-      "age": 82,
+      "age": 97,
       "ats_residual": -5.222621726601119,
       "forecast_hash": "c86c5c65a508631692dce39225825b8dfcc54da93593c53ae51f9f198ce8fddc",
       "forecast_id": "forecast:401937117:14e9b243c4cc4423:first",
@@ -3982,10 +3982,10 @@
       "result_id": "result:e7537c32a9f956a47cc33f709b37f12f5e884d9db78c01dac2a8c77590f55c70",
       "totals_residual": 21.239611202062378,
       "verified_at": "2026-12-11T06:02:59.254714+00:00",
-      "weight": 0.4686772482799901
+      "weight": 0.40800724249422277
     },
     {
-      "age": 81,
+      "age": 96,
       "ats_residual": 24.21311697294459,
       "forecast_hash": "cd0c16194ddca075d7a42ce5dffd2717b06cf9cd153a036348e587de18655941",
       "forecast_id": "forecast:401910090:aa1f01e3b4de2f5e:first",
@@ -3997,10 +3997,10 @@
       "result_id": "result:85ff8d24ab26b2f9c004504691ab0f5f354003d9d27271608eaaad47dfaddd00",
       "totals_residual": 11.066234624612036,
       "verified_at": "2026-12-13T00:29:09.033132+00:00",
-      "weight": 0.47302882336279795
+      "weight": 0.41179550863378656
     },
     {
-      "age": 80,
+      "age": 95,
       "ats_residual": -7.522874242464226,
       "forecast_hash": "f45ab1c0baabdcb11f533a7bf2051f37573854c07cffe3f860364ab43cac2d32",
       "forecast_id": "forecast:401910091:969b2fb3e2134983:first",
@@ -4012,10 +4012,10 @@
       "result_id": "result:ea93811691f7e16272463756c686f62e1e249e9cad795ea7b285d82cf512d6b7",
       "totals_residual": -31.22758326702393,
       "verified_at": "2026-12-13T02:37:33.317685+00:00",
-      "weight": 0.4774208019552083
+      "weight": 0.4156189480713939
     },
     {
-      "age": 79,
+      "age": 94,
       "ats_residual": -17.405969631756435,
       "forecast_hash": "01881fabff1b45f188990a5162cb7fec19b08e6c4086a853038f83bbb158e595",
       "forecast_id": "forecast:401910092:2dc5a1e16d9894b5:first",
@@ -4027,10 +4027,10 @@
       "result_id": "result:7b963fdb76c4d353ffd0fdefc57c8a7c803c61cb4b0e2989888bc75cada2af0e",
       "totals_residual": -0.6427045637533979,
       "verified_at": "2026-12-13T03:20:16.908883+00:00",
-      "weight": 0.481853559195776
+      "weight": 0.419477887384125
     },
     {
-      "age": 78,
+      "age": 93,
       "ats_residual": -4.51084236204747,
       "forecast_hash": "0d680d783b338f6170bb69099f59242d69103d36e4ce8f0c1e2b671b45cb4fbc",
       "forecast_id": "forecast:401910093:97c54dfc29da4334:first",
@@ -4042,10 +4042,10 @@
       "result_id": "result:b965533b5e94c7ef3ff28585e70db449c496115d3ecbe7c515d847b91935043b",
       "totals_residual": -11.805686725700184,
       "verified_at": "2026-12-13T03:30:57.024722+00:00",
-      "weight": 0.48632747370614277
+      "weight": 0.4233726561812636
     },
     {
-      "age": 77,
+      "age": 92,
       "ats_residual": -1.8403382115808569,
       "forecast_hash": "b13a19c1927e3eb9ec6e5e2b182854fbc8e2f58c96cbd2a9f02bcdf18e3f4991",
       "forecast_id": "forecast:401910094:371600869cd68cb8:first",
@@ -4057,10 +4057,10 @@
       "result_id": "result:f2d122092cb400840ab386bb0a9935aae9f604f336ba883a03d3f83efa574669",
       "totals_residual": -27.635895201188532,
       "verified_at": "2026-12-13T04:13:38.651592+00:00",
-      "weight": 0.4908429276233773
+      "weight": 0.42730358713244976
     },
     {
-      "age": 76,
+      "age": 91,
       "ats_residual": -7.983232650984149,
       "forecast_hash": "1dfa6ad6ab3e542431e27110deb9d15a6ccf9b9bd14811d372f973313fe85cd4",
       "forecast_id": "forecast:401910095:5f9a352e2a01cfab:first",
@@ -4072,10 +4072,10 @@
       "result_id": "result:e3104ebef97bbd31d2047d0776a12bb91a21e0387b028abd8e0797ff75c312a5",
       "totals_residual": 29.138326868973564,
       "verified_at": "2026-12-13T04:45:39.506991+00:00",
-      "weight": 0.49540030663261464
+      "weight": 0.4312710159960953
     },
     {
-      "age": 75,
+      "age": 90,
       "ats_residual": -11.026232327375482,
       "forecast_hash": "411691b8764d570316631ffc0b89f810225b06e4972b161f415691c7b47e17f2",
       "forecast_id": "forecast:401910096:d7537ffb244705fd:first",
@@ -4087,10 +4087,10 @@
       "result_id": "result:5a6af3412ae70d558176bd7a61e71efdd2cb755ea9ceee37ed17c4dfdeba331c",
       "totals_residual": 26.270921841540627,
       "verified_at": "2026-12-13T05:07:25.946246+00:00",
-      "weight": 0.5
+      "weight": 0.43527528164806206
     },
     {
-      "age": 74,
+      "age": 89,
       "ats_residual": -3.929953499112827,
       "forecast_hash": "610b36d9484e899e530fe7e4b0c018b22ea69e8c7c58f185852d4697b3e1dcea",
       "forecast_id": "forecast:401910097:57c2514ae1befa77:first",
@@ -4102,10 +4102,10 @@
       "result_id": "result:f91fa2fe1022134a64677827ca78fb70485ca6208213c870e67650a39150fb02",
       "totals_residual": 11.14809422363166,
       "verified_at": "2026-12-13T05:29:42.072363+00:00",
-      "weight": 0.5046424006059371
+      "weight": 0.43931672611060685
     },
     {
-      "age": 73,
+      "age": 88,
       "ats_residual": -2.6581393128174255,
       "forecast_hash": "54e42e61e13990bed545fbe13755644e0179ac8766f9e374dd111a446a06adb0",
       "forecast_id": "forecast:401910098:c96a286b760c54cd:first",
@@ -4117,10 +4117,10 @@
       "result_id": "result:0e8e1746be31888c3bdedd107d4c148bd3a9f25dfa7b3347ddac40ab5ff55cd6",
       "totals_residual": 8.317724728492124,
       "verified_at": "2026-12-13T22:39:46.123774+00:00",
-      "weight": 0.5093279049786462
+      "weight": 0.4433956945815952
     },
     {
-      "age": 72,
+      "age": 87,
       "ats_residual": 6.580061372477928,
       "forecast_hash": "734da55ab1ebe6dcbb336b48ff73467ce06b27d2b98e53fa4ed0a5d143370289",
       "forecast_id": "forecast:401910099:2212cc377a496703:first",
@@ -4132,10 +4132,10 @@
       "result_id": "result:5932a0d1bc7c438d8b029c8917ce845a3025e4db4c433ff900f3521c4e51510a",
       "totals_residual": 6.736896107268791,
       "verified_at": "2026-12-13T23:13:18.493114+00:00",
-      "weight": 0.5140569133280333
+      "weight": 0.4475125354639862
     },
     {
-      "age": 71,
+      "age": 86,
       "ats_residual": 16.052854560894744,
       "forecast_hash": "d29fb4f828d60c10d260accf4c16195c3c723019a66eae1f9869c9006ab3ed9b",
       "forecast_id": "forecast:401910100:1ff70fa0866a2de3:first",
@@ -4147,10 +4147,10 @@
       "result_id": "result:e86afa34f8054e8691dac3a805442f2f0b4656f0753e86aaa7c5a97dae3cfe6e",
       "totals_residual": 16.920312116851278,
       "verified_at": "2026-12-14T00:31:42.585173+00:00",
-      "weight": 0.5188298295798737
+      "weight": 0.4516676003955911
     },
     {
-      "age": 70,
+      "age": 85,
       "ats_residual": 16.531258025137575,
       "forecast_hash": "e9882df9b6c566388d6bb380acf58f9fc4620c740b06775aa2c55b9b29710ec0",
       "forecast_id": "forecast:401910101:deabbd1c446b2c34:first",
@@ -4162,10 +4162,10 @@
       "result_id": "result:ce8b5513539fc1427627a799a53558eca21defe2cedc819b0cc04a4782982922",
       "totals_residual": -4.750825242396104,
       "verified_at": "2026-12-14T01:27:48.905094+00:00",
-      "weight": 0.5236470614103134
+      "weight": 0.4558612442791084
     },
     {
-      "age": 69,
+      "age": 84,
       "ats_residual": -10.857771130639776,
       "forecast_hash": "37293c66c814ef25de4b6c0dcfb311d48a2af8db4f24f470301df69593654f5e",
       "forecast_id": "forecast:401910102:42625fb06ceaaa89:first",
@@ -4177,10 +4177,10 @@
       "result_id": "result:7e7a97e905c8aef8420bc7725b137f90b74d6c2a0e6fe0d2cf9e28781d9a6de4",
       "totals_residual": -7.528913521346112,
       "verified_at": "2026-12-14T02:52:53.562273+00:00",
-      "weight": 0.5285090202806901
+      "weight": 0.4600938253124375
     },
     {
-      "age": 68,
+      "age": 83,
       "ats_residual": -8.465731689143027,
       "forecast_hash": "4bb3671666077a94723896c36c6ca217907e12f6c786f33387b7123a58537c7e",
       "forecast_id": "forecast:401910103:81301bfe1924c3df:first",
@@ -4192,10 +4192,10 @@
       "result_id": "result:de9e2f2cad43c808d7c994499f302ff94d40ae783c81913fa6e21c4d27cd423f",
       "totals_residual": 3.526029449056807,
       "verified_at": "2026-12-14T04:40:35.714566+00:00",
-      "weight": 0.5334161214726788
+      "weight": 0.46436570501927427
     },
     {
-      "age": 67,
+      "age": 82,
       "ats_residual": 31.365042520434656,
       "forecast_hash": "61c7485f0e91b5256c5abb24cf6591b6ab15fadd50454af6bbd03317ff154cc8",
       "forecast_id": "forecast:401910106:a2d6244704d58122:first",
@@ -4207,10 +4207,10 @@
       "result_id": "result:69aa68a556e8845462a68036b077c9228c2665ab1f6e8bfaa3965530695e4bb3",
       "totals_residual": 27.719033414184167,
       "verified_at": "2026-12-15T02:32:03.074744+00:00",
-      "weight": 0.5383687841237615
+      "weight": 0.4686772482799901
     },
     {
-      "age": 66,
+      "age": 81,
       "ats_residual": 17.03890661869653,
       "forecast_hash": "f41432d6dab04a7154b5648fc701083c31ac2b22290d462c38a7d81a5d6b6f81",
       "forecast_id": "forecast:401910104:a2d6244704d58122:first",
@@ -4222,10 +4222,10 @@
       "result_id": "result:b4dff251828fc8bb094a7b2368551a90693b6a3001fed80d9dd4043c3b1a59a5",
       "totals_residual": 2.4557483715000217,
       "verified_at": "2026-12-15T02:42:27.349113+00:00",
-      "weight": 0.543367431263029
+      "weight": 0.47302882336279795
     },
     {
-      "age": 65,
+      "age": 80,
       "ats_residual": -10.066089423005891,
       "forecast_hash": "ed3d6e7e89fea99fe62278dd69c049e173020308c5b440c5e9530a0ff5060c13",
       "forecast_id": "forecast:401910105:a2d6244704d58122:first",
@@ -4237,10 +4237,10 @@
       "result_id": "result:44b5bc2cf8f32532b74afaa28bd367fdb40176bdf7d5eff356c0d155df45c04e",
       "totals_residual": -8.703705673083675,
       "verified_at": "2026-12-15T02:42:27.349113+00:00",
-      "weight": 0.548412489847313
+      "weight": 0.4774208019552083
     },
     {
-      "age": 64,
+      "age": 79,
       "ats_residual": 19.783415328296215,
       "forecast_hash": "0a5c0644a7a6221f92576aaf92e7d686301a7cd83875e2c17c4b0d19871e4202",
       "forecast_id": "forecast:401910107:e4efc42a77bd2c72:first",
@@ -4252,10 +4252,10 @@
       "result_id": "result:3e4d4d72493f60ff00c11e68618436d2476aa6e012748ec460b82dd648cab454",
       "totals_residual": 33.12279432597484,
       "verified_at": "2026-12-15T03:03:18.234877+00:00",
-      "weight": 0.5535043907976542
+      "weight": 0.481853559195776
     },
     {
-      "age": 63,
+      "age": 78,
       "ats_residual": 9.480401210759211,
       "forecast_hash": "d895f7ba12248021626683edc9048afa888ea05d830737c611c309d96326a955",
       "forecast_id": "forecast:401910108:a0ca356f26d5e6ac:first",
@@ -4267,10 +4267,10 @@
       "result_id": "result:90eb0edd23dae0a70fb6fb88e315b3edded7e3c56c2087b964cde363d3d12ddf",
       "totals_residual": 10.059569863068418,
       "verified_at": "2026-12-15T03:34:34.385186+00:00",
-      "weight": 0.55864356903611
+      "weight": 0.48632747370614277
     },
     {
-      "age": 62,
+      "age": 77,
       "ats_residual": 5.772775053663338,
       "forecast_hash": "de12c8fb8d7dc92d5a40e9993575a67acc155ee80a767b6eff11033e983b16e9",
       "forecast_id": "forecast:401910109:a0ca356f26d5e6ac:first",
@@ -4282,10 +4282,10 @@
       "result_id": "result:d2c03011aa3afce8931e65fd8bda4c5f10edffb21eb8ff75a56a9ccbe8d077a8",
       "totals_residual": -4.3701227834918654,
       "verified_at": "2026-12-15T03:34:34.385186+00:00",
-      "weight": 0.5638304635229022
+      "weight": 0.4908429276233773
     },
     {
-      "age": 61,
+      "age": 76,
       "ats_residual": 7.608583395334719,
       "forecast_hash": "4b8b4dd2ea1b16984730e4abbb879304e8648812f9055a916764e834cf6c90b7",
       "forecast_id": "forecast:401910110:a0ca356f26d5e6ac:first",
@@ -4297,10 +4297,10 @@
       "result_id": "result:2a22ea265055dd519775641ad1d4868929b494c1ba7e99a19a868f42c06b7732",
       "totals_residual": 35.85175180442019,
       "verified_at": "2026-12-15T03:44:59.208288+00:00",
-      "weight": 0.5690655172939112
+      "weight": 0.49540030663261464
     },
     {
-      "age": 60,
+      "age": 75,
       "ats_residual": -9.386095072888835,
       "forecast_hash": "45184a1297870ba2b5145e9b7aa199ea46974325810fd3946ebd51378cfc4791",
       "forecast_id": "forecast:401910111:d231df35ff22fde7:first",
@@ -4312,10 +4312,10 @@
       "result_id": "result:2a53f0d679f15d4d34525989b96ceea7eb2a9f3e74f5470dff65fe374c0709ec",
       "totals_residual": -2.6166935490894048,
       "verified_at": "2026-12-15T04:05:47.665781+00:00",
-      "weight": 0.5743491774985174
+      "weight": 0.5
     },
     {
-      "age": 59,
+      "age": 74,
       "ats_residual": 19.771237951609592,
       "forecast_hash": "45fb2c0382634560ca4f189b0473b11336a927d3957a857c9e66ecb0c4ed72a1",
       "forecast_id": "forecast:401910112:f1b2855f17d83f84:first",
@@ -4327,10 +4327,10 @@
       "result_id": "result:3acc9b51cfadece1e61ca6f9ca802a3c6c1fda3c3dc4fae9d0c93d5646c78f2b",
       "totals_residual": 10.634235379226027,
       "verified_at": "2026-12-15T04:26:33.842969+00:00",
-      "weight": 0.5796818954377947
+      "weight": 0.5046424006059371
     },
     {
-      "age": 58,
+      "age": 73,
       "ats_residual": 5.057905775328379,
       "forecast_hash": "b4f8d1c440dc1b32ccf286031eedfde11106e54765a6ada929023fb1e3e6b918",
       "forecast_id": "forecast:401910113:f1b2855f17d83f84:first",
@@ -4342,10 +4342,10 @@
       "result_id": "result:32fadb141c25deff5353f20954099b01659f46808b04b937b368f13340a6f957",
       "totals_residual": 5.910836993820027,
       "verified_at": "2026-12-15T04:26:33.842969+00:00",
-      "weight": 0.5850641266030571
+      "weight": 0.5093279049786461
     },
     {
-      "age": 57,
+      "age": 72,
       "ats_residual": -4.411188549454408,
       "forecast_hash": "74fa90445b37a96cf31efe37f91666f5c2b555b3b428a9450e3be3e7ae49aae4",
       "forecast_id": "forecast:401910114:2531d38426ce133c:first",
@@ -4357,10 +4357,10 @@
       "result_id": "result:5b8d9d540597e067343144dc6af01a70af208ebad5cf659762a72c253185f692",
       "totals_residual": -14.802977158360449,
       "verified_at": "2026-12-15T05:37:45.924502+00:00",
-      "weight": 0.5904963307147651
+      "weight": 0.5140569133280333
     },
     {
-      "age": 56,
+      "age": 71,
       "ats_residual": 6.5802574706563774,
       "forecast_hash": "2d04fad7e7625ee52dc353f95c6178d1b9fbce62d91510ce3af86d9d4e38a0ef",
       "forecast_id": "forecast:401910115:685ad5369cc076b1:first",
@@ -4372,10 +4372,10 @@
       "result_id": "result:f9ea18ed1a1cc2607e7ed46a022e934a7cc5c7c0e7ec0b934eff2c1f0e6b996a",
       "totals_residual": -4.240867529338573,
       "verified_at": "2026-12-16T03:57:09.131660+00:00",
-      "weight": 0.5959789717617929
+      "weight": 0.5188298295798737
     },
     {
-      "age": 55,
+      "age": 70,
       "ats_residual": -3.9324964487505127,
       "forecast_hash": "84193115caba3ed7ec27e3948de4d690d6864c734b1e251732d716b02c413cb5",
       "forecast_id": "forecast:401910116:bd5cfc86168fc09b:first",
@@ -4387,10 +4387,10 @@
       "result_id": "result:28d7f00184f016d5dad51be3c55842862955897e8fd6face3d02e18bc8c686f6",
       "totals_residual": -0.47793526651781804,
       "verified_at": "2026-12-16T07:02:31.698337+00:00",
-      "weight": 0.6015125180410583
+      "weight": 0.5236470614103134
     },
     {
-      "age": 54,
+      "age": 69,
       "ats_residual": 20.705333834320072,
       "forecast_hash": "8375ae26f5d44983674bfda553df1ac6c47427d02dd2cc06a2c5b9152c37f13e",
       "forecast_id": "forecast:401910118:959d8fd317f270e4:first",
@@ -4402,10 +4402,10 @@
       "result_id": "result:c184449dbb11894c3fbd698515a697ccc9b463b6a2768a04feccfce921796ac0",
       "totals_residual": -9.335202386893059,
       "verified_at": "2026-12-17T02:16:45.579903+00:00",
-      "weight": 0.6070974421975235
+      "weight": 0.5285090202806901
     },
     {
-      "age": 53,
+      "age": 68,
       "ats_residual": -18.78907542704019,
       "forecast_hash": "9e6e4c70246d9e2549aff7d701b493ee3202e386706a6ff251e37849b2219631",
       "forecast_id": "forecast:401910119:959d8fd317f270e4:first",
@@ -4417,10 +4417,10 @@
       "result_id": "result:d79c95483dd9608bdd479ecd33882cc5bfccab3b384481ea49869f34268a0578",
       "totals_residual": 12.924330951670669,
       "verified_at": "2026-12-17T02:27:45.943628+00:00",
-      "weight": 0.6127342212645647
+      "weight": 0.5334161214726788
     },
     {
-      "age": 52,
+      "age": 67,
       "ats_residual": 23.91808722889604,
       "forecast_hash": "475534713fc65029c81e23b3241117bd4f80422565a91f0cab6ccea22938476b",
       "forecast_id": "forecast:401910120:959d8fd317f270e4:first",
@@ -4432,10 +4432,10 @@
       "result_id": "result:55b7bef63da546edc736ac6bebc04425d632c565e17fba29df6c0c5b34c083cb",
       "totals_residual": -0.03521593270153289,
       "verified_at": "2026-12-17T02:27:45.943628+00:00",
-      "weight": 0.6184233367047187
+      "weight": 0.5383687841237615
     },
     {
-      "age": 51,
+      "age": 66,
       "ats_residual": -22.33016458955494,
       "forecast_hash": "570dbe3126a7b2bffa257551162e255997d07ec6e185b1eaf4a53c6618bae8d4",
       "forecast_id": "forecast:401910121:959d8fd317f270e4:first",
@@ -4447,10 +4447,10 @@
       "result_id": "result:391207b363de76494d9ca0cd7099f843a2e57663efb6151cb8f1d8e83dd49282",
       "totals_residual": 17.151185929057533,
       "verified_at": "2026-12-17T02:38:46.770717+00:00",
-      "weight": 0.6241652744508059
+      "weight": 0.543367431263029
     },
     {
-      "age": 50,
+      "age": 65,
       "ats_residual": -8.681934713421953,
       "forecast_hash": "df709876db7c37691e528b4a4434eb7185365585d9c20f18d2138f811394f911",
       "forecast_id": "forecast:401910117:959d8fd317f270e4:first",
@@ -4462,10 +4462,10 @@
       "result_id": "result:a6616c16220c37994ddbf4abaa2701e0797b732000164956bc41c6ae519f630c",
       "totals_residual": 23.00184160906258,
       "verified_at": "2026-12-17T02:49:46.259647+00:00",
-      "weight": 0.6299605249474366
+      "weight": 0.548412489847313
     },
     {
-      "age": 49,
+      "age": 64,
       "ats_residual": -6.49743706617123,
       "forecast_hash": "7db31e749480156f7352e50fb3dad31e070d5e00d8ec8410d5d82139717402b7",
       "forecast_id": "forecast:401910123:04fefd176242e4b6:first",
@@ -4477,10 +4477,10 @@
       "result_id": "result:a69c5f13c0c849568c8e54b5cf9d1c4ec88415b072bdacb4a9381b44b56974bc",
       "totals_residual": -30.555038945731724,
       "verified_at": "2026-12-17T03:00:43.854223+00:00",
-      "weight": 0.6358095831929015
+      "weight": 0.5535043907976542
     },
     {
-      "age": 48,
+      "age": 63,
       "ats_residual": -2.6927058362609984,
       "forecast_hash": "967d64bdb2acb660d972ae66157d441935f78004a1928ee885429816397df8fa",
       "forecast_id": "forecast:401910122:04fefd176242e4b6:first",
@@ -4492,10 +4492,10 @@
       "result_id": "result:5653fe15974203d9d8b9a102368ae1630072c20fe7c1f18a9502b4ebb63eb7bf",
       "totals_residual": 20.331227461282538,
       "verified_at": "2026-12-17T03:11:43.007245+00:00",
-      "weight": 0.6417129487814521
+      "weight": 0.55864356903611
     },
     {
-      "age": 47,
+      "age": 62,
       "ats_residual": 32.93963033651971,
       "forecast_hash": "779d6cb42d53c1820c67eae8c4920da44f6201ac32a8da0fec322658315ac469",
       "forecast_id": "forecast:401910124:10eb223f0fde3058:first",
@@ -4507,10 +4507,10 @@
       "result_id": "result:6083fc41dd191efb627d7a7b3e5963496f2b4ec8801fccaf0aa0215eafb73a23",
       "totals_residual": -5.783950333309122,
       "verified_at": "2026-12-17T03:33:37.839567+00:00",
-      "weight": 0.6476711259459734
+      "weight": 0.5638304635229022
     },
     {
-      "age": 46,
+      "age": 61,
       "ats_residual": 8.247403001146083,
       "forecast_hash": "3f1381b91d3ce32717316918104b3561613ca20b2f4dfca3b2848d4c6e7cdf6e",
       "forecast_id": "forecast:401910125:10eb223f0fde3058:first",
@@ -4522,10 +4522,10 @@
       "result_id": "result:df8c8b3c8e4288d8821ea8a88e51900d8bc4272dcf1d3b10e11ec50eb1bfe9f0",
       "totals_residual": -16.329049231692068,
       "verified_at": "2026-12-17T03:33:37.839567+00:00",
-      "weight": 0.6536846236010526
+      "weight": 0.5690655172939112
     },
     {
-      "age": 45,
+      "age": 60,
       "ats_residual": -6.328658918250568,
       "forecast_hash": "8fea3559ed2bed8881956dc261c668fef58146f980ee6d2b7f583f833c210fb1",
       "forecast_id": "forecast:401910127:10eb223f0fde3058:first",
@@ -4537,10 +4537,10 @@
       "result_id": "result:e0a71a33bb135fcccdb0ddaaa596d29c09f1cfa3d0aa7b527a950a7e5a2fc25c",
       "totals_residual": -8.722669720798478,
       "verified_at": "2026-12-17T03:33:37.839567+00:00",
-      "weight": 0.6597539553864471
+      "weight": 0.5743491774985174
     },
     {
-      "age": 44,
+      "age": 59,
       "ats_residual": 0.9713409577188514,
       "forecast_hash": "f5d1c72ddbaba0ff97354d2f94005d69878401f82a66006a6a09d4c92ded4d2d",
       "forecast_id": "forecast:401910126:10eb223f0fde3058:first",
@@ -4552,10 +4552,10 @@
       "result_id": "result:afebe14446e9fb8613e23b2c1041bf611b46db35323f6bb5f90ce4ed444ec168",
       "totals_residual": 6.435491490181903,
       "verified_at": "2026-12-17T03:55:32.377112+00:00",
-      "weight": 0.665879639710958
+      "weight": 0.5796818954377947
     },
     {
-      "age": 43,
+      "age": 58,
       "ats_residual": -3.427192922075463,
       "forecast_hash": "53da902c16190dcf76ffbb7faab049177eafe6ba5774ca7a07b89b5e8809596a",
       "forecast_id": "forecast:401910128:29874dff1703c877:first",
@@ -4567,10 +4567,10 @@
       "result_id": "result:bdbbc41a27494bd5709f478ec3598367fee6c237b95ff518befb5d644775e185",
       "totals_residual": 2.0331257381704972,
       "verified_at": "2026-12-17T04:06:30.592275+00:00",
-      "weight": 0.6720621997967087
+      "weight": 0.5850641266030571
     },
     {
-      "age": 42,
+      "age": 57,
       "ats_residual": -2.075718297303908,
       "forecast_hash": "2c4d141278d7f93cd5e8053ade8a7243ecd51bdd39cdeae1a4bb42e2d7ff0d28",
       "forecast_id": "forecast:401910129:4338d86d11ef8762:first",
@@ -4582,10 +4582,10 @@
       "result_id": "result:dbdf3629209ef942b020a892db0ffb7f37243f862474fffa04b88166c3282136",
       "totals_residual": 18.90461236289724,
       "verified_at": "2026-12-17T05:12:21.092833+00:00",
-      "weight": 0.6783021637238359
+      "weight": 0.5904963307147651
     },
     {
-      "age": 41,
+      "age": 56,
       "ats_residual": -13.332518034897973,
       "forecast_hash": "fc7d0fe4af63b830867d2a7e3e1cfda746d670099471cddaaf43b4e84c2f02dc",
       "forecast_id": "forecast:401910130:ee0b04c6f2261018:first",
@@ -4597,10 +4597,10 @@
       "result_id": "result:20639c6c152e194f4af7317dffce8f08b11cc80fb6f25265ee1f61607f24e407",
       "totals_residual": -17.039236126298874,
       "verified_at": "2026-12-18T02:34:30.101135+00:00",
-      "weight": 0.684600064475596
+      "weight": 0.5959789717617929
     },
     {
-      "age": 40,
+      "age": 55,
       "ats_residual": 4.471177502886718,
       "forecast_hash": "64571d8b1e72d0385ab9467517b44703d76d8d6b213cd07d9a3be02570cc179d",
       "forecast_id": "forecast:401910131:ee0b04c6f2261018:first",
@@ -4612,10 +4612,10 @@
       "result_id": "result:db4e502b7c36080cf93c6c188543ee769ae5f6563e1f3a957ff0c16fe942d708",
       "totals_residual": 0.17194846955104026,
       "verified_at": "2026-12-18T02:34:30.101135+00:00",
-      "weight": 0.690956439983888
+      "weight": 0.6015125180410583
     },
     {
-      "age": 39,
+      "age": 54,
       "ats_residual": -13.69506317964921,
       "forecast_hash": "6d8f724c73c5de5a4a689d5c7607bedcccdb7bcae1d97cabb944ba1b2d1843b2",
       "forecast_id": "forecast:401910132:2f5067130c7702ec:first",
@@ -4627,10 +4627,10 @@
       "result_id": "result:9c46d11a9ec95571d5b8512efd720cc30d720351a988b89dc7f5f64973c4aae4",
       "totals_residual": 1.0316333644070141,
       "verified_at": "2026-12-18T04:34:57.034464+00:00",
-      "weight": 0.6973718331752027
+      "weight": 0.6070974421975235
     },
     {
-      "age": 38,
+      "age": 53,
       "ats_residual": 17.4305673017096,
       "forecast_hash": "ceb4ed79ac460d5ea623cbaf68f0adb178af23548c9c99741e9fa61c1035d280",
       "forecast_id": "forecast:401910133:221706f3f37ec9d5:first",
@@ -4642,10 +4642,10 @@
       "result_id": "result:a2f354dc6c8a935ead41c2b52302dbd9ef7c794c590391f1d2a898125cfff228",
       "totals_residual": 21.901240011669273,
       "verified_at": "2026-12-19T02:29:35.729712+00:00",
-      "weight": 0.7038467920169947
+      "weight": 0.6127342212645647
     },
     {
-      "age": 37,
+      "age": 52,
       "ats_residual": 8.14251309319242,
       "forecast_hash": "afca5c7c3860dd81ff7a4f8571737935c2106ebb7a73e995c11ad8c2ea4f2aae",
       "forecast_id": "forecast:401910135:221706f3f37ec9d5:first",
@@ -4657,10 +4657,10 @@
       "result_id": "result:bc1cf1f9ebfea714397d5f051e6aebe45e49274db48ceb29799a7e6a21286f23",
       "totals_residual": 1.1827966383783632,
       "verified_at": "2026-12-19T02:39:57.479798+00:00",
-      "weight": 0.7103818695644879
+      "weight": 0.6184233367047187
     },
     {
-      "age": 36,
+      "age": 51,
       "ats_residual": 3.633854752320346,
       "forecast_hash": "83d3cfbb96fc5a128dea4b845f4a0dfd8e6a0c6861fa79a62265070daf21cb35",
       "forecast_id": "forecast:401910136:f73a5e52fda09d0c:first",
@@ -4672,10 +4672,10 @@
       "result_id": "result:f933acfe52d26560ad55aae6ecc2da7a0581977d219fdc85c809ecf1dc2c3c51",
       "totals_residual": 53.02375846980681,
       "verified_at": "2026-12-19T03:00:40.279813+00:00",
-      "weight": 0.7169776240079136
+      "weight": 0.6241652744508059
     },
     {
-      "age": 35,
+      "age": 50,
       "ats_residual": 4.015457813281884,
       "forecast_hash": "fe4952fad5ac54711b041fae954889a091533bc88db919ea9ea3c7a668e53749",
       "forecast_id": "forecast:401910139:221706f3f37ec9d5:first",
@@ -4687,10 +4687,10 @@
       "result_id": "result:b8790dc67e33130b805c1c95b59fb953fdc894bb392c8ccded0ca8089636d69a",
       "totals_residual": 3.372997969025562,
       "verified_at": "2026-12-19T03:00:40.279813+00:00",
-      "weight": 0.7236346187201891
+      "weight": 0.6299605249474366
     },
     {
-      "age": 34,
+      "age": 49,
       "ats_residual": -2.029642970233809,
       "forecast_hash": "1964d5b017b6507f7ce3d427bf195d09e38fb7d5f5ec98a9eac16283b55c673d",
       "forecast_id": "forecast:401910137:f73a5e52fda09d0c:first",
@@ -4702,10 +4702,10 @@
       "result_id": "result:6a11b3807d3092f3e473f01def6bf329ae224473b1d8e8452941af5b77adeabe",
       "totals_residual": -16.806841168743006,
       "verified_at": "2026-12-19T03:11:01.844900+00:00",
-      "weight": 0.7303534223050364
+      "weight": 0.6358095831929015
     },
     {
-      "age": 33,
+      "age": 48,
       "ats_residual": 6.634991331861258,
       "forecast_hash": "cebd0bc2d60ea1d7b467b9b2311a8f368bc233b7eac171ea7f3a12fbdb2b2230",
       "forecast_id": "forecast:401910138:f73a5e52fda09d0c:first",
@@ -4717,10 +4717,10 @@
       "result_id": "result:402ea64c73a097eae0574d199cfb84bd98a550c3f13aee90dae1e2d042ab4a8c",
       "totals_residual": 3.3942913952931235,
       "verified_at": "2026-12-19T03:11:01.844900+00:00",
-      "weight": 0.7371346086455506
+      "weight": 0.6417129487814521
     },
     {
-      "age": 32,
+      "age": 47,
       "ats_residual": -1.9102275447134787,
       "forecast_hash": "e8488b83131c4f4c31e6ea59febc1c61f8b67977527b30fcf4999afd7ee3366b",
       "forecast_id": "forecast:401910134:b5880408c602b5fd:first",
@@ -4732,10 +4732,10 @@
       "result_id": "result:65559810590455d182755f1d38d0c262268dd4cb85071b52cb75e6e0e147275f",
       "totals_residual": -2.4607436122256274,
       "verified_at": "2026-12-19T03:31:43.770999+00:00",
-      "weight": 0.7439787569532172
+      "weight": 0.6476711259459734
     },
     {
-      "age": 31,
+      "age": 46,
       "ats_residual": -28.545445130484012,
       "forecast_hash": "43632038048c24c8eadd085c8bc252926a2d174ff5d84b6170434d519244f757",
       "forecast_id": "forecast:401910140:b5880408c602b5fd:first",
@@ -4747,10 +4747,10 @@
       "result_id": "result:0237673f4e8311a24416c9d7d2e75a612a4f14741c8c454df95a7ff33f0af3ce",
       "totals_residual": 8.465851661212241,
       "verified_at": "2026-12-19T03:31:43.770999+00:00",
-      "weight": 0.7508864518173851
+      "weight": 0.6536846236010526
     },
     {
-      "age": 30,
+      "age": 45,
       "ats_residual": 2.069762376718387,
       "forecast_hash": "f47e334d070287df141c5460f5d7cf8671ce1a08804fd19d10321c41fe25d215",
       "forecast_id": "forecast:401910141:b5880408c602b5fd:first",
@@ -4762,10 +4762,10 @@
       "result_id": "result:735cb58ced0a64a677d01725ffb0b22b315a0d2dccf2d860d9cc2152ee1c7927",
       "totals_residual": 10.391099032398472,
       "verified_at": "2026-12-19T03:31:43.770999+00:00",
-      "weight": 0.757858283255199
+      "weight": 0.6597539553864471
     },
     {
-      "age": 29,
+      "age": 44,
       "ats_residual": -13.81749873661613,
       "forecast_hash": "bf207d968067195c6df5ee59ae837ede171e4ed1131096b704d58b48d6e8610d",
       "forecast_id": "forecast:401910142:b5880408c602b5fd:first",
@@ -4777,10 +4777,10 @@
       "result_id": "result:62bfaf611c635ed8ab35e5bf946eb77b227b963fd45994f54a3bc1c278c382d6",
       "totals_residual": 26.356999272649233,
       "verified_at": "2026-12-19T03:31:43.770999+00:00",
-      "weight": 0.7648948467619958
+      "weight": 0.665879639710958
     },
     {
-      "age": 28,
+      "age": 43,
       "ats_residual": -18.211825317207015,
       "forecast_hash": "4174d366e4b58a46dc151c7e76256f59f2b3c14b7fb737050180c10f8fdeed94",
       "forecast_id": "forecast:401910143:b5880408c602b5fd:first",
@@ -4792,10 +4792,10 @@
       "result_id": "result:78c7253c08ff339cf6be35533b7f821b3ff4532c884f8cb27f02fbbb5ddfb767",
       "totals_residual": 5.782238866709406,
       "verified_at": "2026-12-19T03:31:43.770999+00:00",
-      "weight": 0.7719967433621678
+      "weight": 0.6720621997967086
     },
     {
-      "age": 27,
+      "age": 42,
       "ats_residual": -18.127784387073874,
       "forecast_hash": "4c2a3ebf2d7b56fb793f351b1f8157625c915afb5175e640f21e6e7dd58fb650",
       "forecast_id": "forecast:401910144:b5880408c602b5fd:first",
@@ -4807,10 +4807,10 @@
       "result_id": "result:4cbcbf81441aa6671de189225d678ceef5a18f9fd4febac9f4bb6e41ad6edda4",
       "totals_residual": -8.779042355392392,
       "verified_at": "2026-12-19T03:42:06.865336+00:00",
-      "weight": 0.7791645796604999
+      "weight": 0.6783021637238359
     },
     {
-      "age": 26,
+      "age": 41,
       "ats_residual": -11.506863557688533,
       "forecast_hash": "76a1593c385a27d417aea01587b30c1387b2e29052aebe1615861ca0fa3f5b8a",
       "forecast_id": "forecast:401910145:e733b326ae539558:first",
@@ -4822,10 +4822,10 @@
       "result_id": "result:1ba3e3da50e272b2a25404862a8f707bbe6cf15076f3c684de476e48f2639449",
       "totals_residual": 11.095377366470416,
       "verified_at": "2026-12-20T01:46:00.062791+00:00",
-      "weight": 0.7863989678939811
+      "weight": 0.6846000644755958
     },
     {
-      "age": 25,
+      "age": 40,
       "ats_residual": 2.2506868004799685,
       "forecast_hash": "64500f4fa2fb68db0de8531aa1566c9840a86d6cf35f31514bb38d33f68cd215",
       "forecast_id": "forecast:401910146:dd163b8dd0bbe6f1:first",
@@ -4837,10 +4837,10 @@
       "result_id": "result:555b4653e11b91f3bfa64e9767c7e62191883e0eec8f09c41acca4b18874b0bc",
       "totals_residual": -25.933810940778386,
       "verified_at": "2026-12-20T02:41:32.451552+00:00",
-      "weight": 0.7937005259840998
+      "weight": 0.690956439983888
     },
     {
-      "age": 24,
+      "age": 39,
       "ats_residual": 14.730961187166386,
       "forecast_hash": "6eb47557ee6a1b67ad460ab7bc8f3d0f82521a4319716592f80f7a6e2450c1c7",
       "forecast_id": "forecast:401910147:1742b65218b05d8c:first",
@@ -4852,10 +4852,10 @@
       "result_id": "result:f82a4ef6ddd4169d4662b80ce90972b7b0a888957a55993dae7e07d6d1354e58",
       "totals_residual": 10.64972595498324,
       "verified_at": "2026-12-20T03:35:58.704903+00:00",
-      "weight": 0.8010698775896221
+      "weight": 0.6973718331752027
     },
     {
-      "age": 23,
+      "age": 38,
       "ats_residual": -6.526294486647757,
       "forecast_hash": "d72fd035205ab4f38feaa41c6e02ffbcd2b5f8946fb9264291a833fe16b66124",
       "forecast_id": "forecast:401910148:58203c893ce59ad5:first",
@@ -4867,10 +4867,10 @@
       "result_id": "result:e9eb3403979bc27d39e1ccaae6255dec3256bdec83f66034e07bcde9c4d6abb2",
       "totals_residual": -15.807987018152517,
       "verified_at": "2026-12-20T04:46:00.699665+00:00",
-      "weight": 0.8085076521598621
+      "weight": 0.7038467920169947
     },
     {
-      "age": 22,
+      "age": 37,
       "ats_residual": -0.3600536383354438,
       "forecast_hash": "60f97310986b03ef9f5a45f331462a2d7363a416dfbb444210b25c41bfc39bd8",
       "forecast_id": "forecast:401910149:9fc807d7c57a4e40:first",
@@ -4882,10 +4882,10 @@
       "result_id": "result:620c9f74cea42cea059330bf89a492716c73fcf59b59e016c6b0be39b6a6a87b",
       "totals_residual": -10.608049818555912,
       "verified_at": "2026-12-20T22:36:53.187243+00:00",
-      "weight": 0.8160144849884455
+      "weight": 0.7103818695644879
     },
     {
-      "age": 21,
+      "age": 36,
       "ats_residual": 7.843839660350511,
       "forecast_hash": "6d3adec593bc70a7cfe415da4abac0e84f91f0157876ef7b129822d4d956af5f",
       "forecast_id": "forecast:401910150:4aa4e32dba638dbd:first",
@@ -4897,10 +4897,10 @@
       "result_id": "result:99b3cd4e0e9dee073b9fbc1551d6b0323274461ad206342bf6fa1ba764d42b89",
       "totals_residual": -11.478911737140436,
       "verified_at": "2026-12-20T23:12:12.419147+00:00",
-      "weight": 0.8235910172675731
+      "weight": 0.7169776240079136
     },
     {
-      "age": 20,
+      "age": 35,
       "ats_residual": -11.940117507428582,
       "forecast_hash": "501ae3fc868f72fd981103a663cb88e6b2c309face00afb78ff9845c46dc72ca",
       "forecast_id": "forecast:401910151:e4c0f78c165fac00:first",
@@ -4912,10 +4912,10 @@
       "result_id": "result:ee546c885365c37879a71340ef08d6d178ff2e6c968b162144610a2d8194525a",
       "totals_residual": -22.34401626647184,
       "verified_at": "2026-12-20T23:23:59.971500+00:00",
-      "weight": 0.8312378961427878
+      "weight": 0.7236346187201891
     },
     {
-      "age": 19,
+      "age": 34,
       "ats_residual": -4.299710952720147,
       "forecast_hash": "a883705ac71dc74d2cdbc2e27ce9c5d40eeac34eaedfcd3f809958d7266fed62",
       "forecast_id": "forecast:401910152:de637f4c627974bc:first",
@@ -4927,10 +4927,10 @@
       "result_id": "result:06cb91924fa8c3759f715392ba1c6853d52c73844b1182aa36b097bf84bcd14e",
       "totals_residual": -6.868510639135451,
       "verified_at": "2026-12-21T01:36:24.787714+00:00",
-      "weight": 0.83895577476825
+      "weight": 0.7303534223050363
     },
     {
-      "age": 18,
+      "age": 33,
       "ats_residual": 0.6687580955464085,
       "forecast_hash": "f1513a54165eac734091313fdea78bc39f661d7d337e53dba5f8b9eb77d3db52",
       "forecast_id": "forecast:401910153:de637f4c627974bc:first",
@@ -4942,10 +4942,10 @@
       "result_id": "result:836a256b217f8738863257a4b9a4ba46a4458579060bf802fcb5eb224b384fdc",
       "totals_residual": -6.976486974184695,
       "verified_at": "2026-12-21T01:36:24.787714+00:00",
-      "weight": 0.8467453123625271
+      "weight": 0.7371346086455506
     },
     {
-      "age": 17,
+      "age": 32,
       "ats_residual": -9.319924962449221,
       "forecast_hash": "bf941bbcb86a0eebfd4214e41350d4f05b10cd15e11991f61a627b1301d6231f",
       "forecast_id": "forecast:401910154:e200cf55629147c5:first",
@@ -4957,10 +4957,10 @@
       "result_id": "result:3175aa5eddd0ded3e862acfdca72667e96438a9ce21b68c9ba03b97d67298062",
       "totals_residual": 2.5290172662266457,
       "verified_at": "2026-12-21T02:35:15.787535+00:00",
-      "weight": 0.8546071742648995
+      "weight": 0.7439787569532172
     },
     {
-      "age": 16,
+      "age": 31,
       "ats_residual": 0.9934210382487834,
       "forecast_hash": "2d053c397874ac18dc2b12bc038f18924ddec403a426fa10b6a83fb88f0d6bc9",
       "forecast_id": "forecast:401910155:e200cf55629147c5:first",
@@ -4972,10 +4972,10 @@
       "result_id": "result:7e9be559435fd44d1703616c4563746f9eeacd4dabc149dea1f8379503731603",
       "totals_residual": -24.394159613714777,
       "verified_at": "2026-12-21T02:35:15.787535+00:00",
-      "weight": 0.8625420319921906
+      "weight": 0.7508864518173851
     },
     {
-      "age": 15,
+      "age": 30,
       "ats_residual": -7.93514533556251,
       "forecast_hash": "bfbf5d7c6d22222533eb25bb87b3bbb590b958aed7e8932b5a36aec501c095ab",
       "forecast_id": "forecast:401910157:b6e4dc3579345540:first",
@@ -4987,10 +4987,10 @@
       "result_id": "result:077b28166d422cc1114c3e0e07c665f9354fe922629fde8f3339083bb21b1f72",
       "totals_residual": -13.569470690540015,
       "verified_at": "2026-12-21T03:33:59.935189+00:00",
-      "weight": 0.8705505632961241
+      "weight": 0.757858283255199
     },
     {
-      "age": 14,
+      "age": 29,
       "ats_residual": 1.2628698517941217,
       "forecast_hash": "7b13f53fc527d2edfb14e23fab59cbf456c62ba5ec78eeed0035f8bd4acf4e30",
       "forecast_id": "forecast:401910156:b6e4dc3579345540:first",
@@ -5002,10 +5002,10 @@
       "result_id": "result:98a016a7e8f9569d3ed14b2af9fc0a3996e0d7df00d982a43e2600e44190ed03",
       "totals_residual": 18.488834497571816,
       "verified_at": "2026-12-21T03:45:46.246308+00:00",
-      "weight": 0.8786334522212137
+      "weight": 0.7648948467619958
     },
     {
-      "age": 13,
+      "age": 28,
       "ats_residual": -0.8839501647945696,
       "forecast_hash": "b192a63e4d7e83761cd9390164d2f26d9cb4a6ae23ef245139e04e7afb85b27b",
       "forecast_id": "forecast:401910158:b56b60e24006db96:first",
@@ -5017,10 +5017,10 @@
       "result_id": "result:ee0930b4445958b97f22cec6155060712d3dc010210103b6c6221f385e39fc4c",
       "totals_residual": 39.46503206979747,
       "verified_at": "2026-12-21T05:43:12.305085+00:00",
-      "weight": 0.8867913891631904
+      "weight": 0.7719967433621678
     },
     {
-      "age": 12,
+      "age": 27,
       "ats_residual": 11.577981034370637,
       "forecast_hash": "e5d290ef58aa5339922b9bd98e423c083c399f59e540489ed8b7a4af7ceace85",
       "forecast_id": "forecast:401910159:e8d8da5c2d397b32:first",
@@ -5032,10 +5032,10 @@
       "result_id": "result:47222d118cedee7d3e2760f09ac6ebc7c226a8fe29c7f7b91da9d04fcafc6015",
       "totals_residual": -5.160950017037521,
       "verified_at": "2026-12-22T02:32:23.716882+00:00",
-      "weight": 0.8950250709279725
+      "weight": 0.7791645796604999
     },
     {
-      "age": 11,
+      "age": 26,
       "ats_residual": 1.6821311236754326,
       "forecast_hash": "009e32fd7855f497dce5ef47473e10a7e940bdad50693cc2dce2cb1fa669d6ac",
       "forecast_id": "forecast:401910160:e8d8da5c2d397b32:first",
@@ -5047,10 +5047,10 @@
       "result_id": "result:9b7f3d5adef6ecccb33a9313c59bf274cc6b713a0a9ea571c416e5f5a6edf005",
       "totals_residual": -13.174412262660667,
       "verified_at": "2026-12-22T02:32:23.716882+00:00",
-      "weight": 0.9033352007911822
+      "weight": 0.7863989678939811
     },
     {
-      "age": 10,
+      "age": 25,
       "ats_residual": 26.471367924811005,
       "forecast_hash": "bdf942c94489ad07f1c92a46afdd7ea88196166f3e83edcf03647a2659f7df1d",
       "forecast_id": "forecast:401910161:e8d8da5c2d397b32:first",
@@ -5062,10 +5062,10 @@
       "result_id": "result:967e0d6f576cba474a87be26dd57b6cdb1f7073e29c85d5db3aa814bdb265399",
       "totals_residual": 25.332062665737425,
       "verified_at": "2026-12-22T02:32:23.716882+00:00",
-      "weight": 0.9117224885582168
+      "weight": 0.7937005259840998
     },
     {
-      "age": 9,
+      "age": 24,
       "ats_residual": 13.764266845517312,
       "forecast_hash": "416656f6b478a45da2d324d46562f09033257f30647519afcc6287fe664041c4",
       "forecast_id": "forecast:401910162:d626935be089cfb4:first",
@@ -5077,10 +5077,10 @@
       "result_id": "result:f38b8dda6d1776e4f5b7c3d3f8b625559cdbfbf4d3ae3f4f8dc0d35412579615",
       "totals_residual": -13.956966192352041,
       "verified_at": "2026-12-22T03:06:57.636691+00:00",
-      "weight": 0.9201876506248751
+      "weight": 0.8010698775896221
     },
     {
-      "age": 8,
+      "age": 23,
       "ats_residual": -3.512548490829303,
       "forecast_hash": "6099d24d2aeb0244e85948384e372a3e0395f14cac1a2a0e3b41e32e3d9774bf",
       "forecast_id": "forecast:401910163:d626935be089cfb4:first",
@@ -5092,10 +5092,10 @@
       "result_id": "result:c8f9c817f8210f19b23a5f0cb59c67cc7380ae9613fd81b684a2a29aebcc6945",
       "totals_residual": 18.687180054866474,
       "verified_at": "2026-12-22T03:23:23.465123+00:00",
-      "weight": 0.9287314100385485
+      "weight": 0.8085076521598621
     },
     {
-      "age": 7,
+      "age": 22,
       "ats_residual": -0.09601174980436156,
       "forecast_hash": "a705383e26187683975c894e6444603d0d4f37f34ffcfa570a720a6333c23f24",
       "forecast_id": "forecast:401910166:eba78610a7619904:first",
@@ -5107,10 +5107,10 @@
       "result_id": "result:9b0052eef1fb8656a68d324bbfdd56a61d393a8088c23614375d0287d853e566",
       "totals_residual": -9.383572235992801,
       "verified_at": "2026-12-22T03:23:23.465123+00:00",
-      "weight": 0.93735449655998
+      "weight": 0.8160144849884455
     },
     {
-      "age": 6,
+      "age": 21,
       "ats_residual": -10.297163149963353,
       "forecast_hash": "85e56571d42968f6352fb948979826df0ef50a9c27e05455596ab31a202083b8",
       "forecast_id": "forecast:401910164:eba78610a7619904:first",
@@ -5122,10 +5122,10 @@
       "result_id": "result:72fa52bff129adc60a7091e0774f080702f1b46fe7a681f97a3884f3af2973fc",
       "totals_residual": 11.0731293353995,
       "verified_at": "2026-12-22T03:35:22.231776+00:00",
-      "weight": 0.9460576467255959
+      "weight": 0.8235910172675731
     },
     {
-      "age": 5,
+      "age": 20,
       "ats_residual": -6.637883596828445,
       "forecast_hash": "ceaea458aecaa584a06e9d27fc47ec2d2f214403080ebb48ef308eb69bbf6fce",
       "forecast_id": "forecast:401910165:eba78610a7619904:first",
@@ -5137,10 +5137,10 @@
       "result_id": "result:2541c08bc7da81ac2f52951ad09349b6536e4cb9dd2be26d389cb74ec37373c6",
       "totals_residual": -38.00099520962368,
       "verified_at": "2026-12-22T03:35:22.231776+00:00",
-      "weight": 0.9548416039104165
+      "weight": 0.8312378961427878
     },
     {
-      "age": 4,
+      "age": 19,
       "ats_residual": -7.280314612152864,
       "forecast_hash": "683f48c80f92de14c309f9e5553d692d8f81f1b778be668d1c2dcb6795cc8233",
       "forecast_id": "forecast:401910167:346c65aa9461338e:first",
@@ -5152,10 +5152,10 @@
       "result_id": "result:e54d05c5fe49b403deaea696b961db6108f3e4f4c4eb53e05c197150ac2d1d63",
       "totals_residual": -12.837683058644387,
       "verified_at": "2026-12-22T05:34:17.657667+00:00",
-      "weight": 0.9637071183915519
+      "weight": 0.83895577476825
     },
     {
-      "age": 3,
+      "age": 18,
       "ats_residual": -29.30393062493411,
       "forecast_hash": "8b5d7579b92fca47680902aa73a2ca90136d3758877ce148fe5826d3350453b1",
       "forecast_id": "forecast:401910168:00e4b4f32dd4e982:first",
@@ -5167,10 +5167,10 @@
       "result_id": "result:00b47491def4466be992f57b52c16f531082c1857c7f5dba26407f87adfcfcaf",
       "totals_residual": -10.84915135778229,
       "verified_at": "2026-12-22T05:58:09.469778+00:00",
-      "weight": 0.9726549474122855
+      "weight": 0.8467453123625271
     },
     {
-      "age": 2,
+      "age": 17,
       "ats_residual": 12.446321624118468,
       "forecast_hash": "acce2c521332c2e0d788411e6488099b39e70a59d27c9fe7f0014961a5d5fc55",
       "forecast_id": "forecast:401910169:5cd2ab1a71e5664a:first",
@@ -5182,10 +5182,10 @@
       "result_id": "result:2ff6d4c143e42778fe44c56593c7940218d1619611043c4a79c3a884a17cc949",
       "totals_residual": -2.3653217389184533,
       "verified_at": "2026-12-23T02:44:55.381219+00:00",
-      "weight": 0.9816858552467546
+      "weight": 0.8546071742648995
     },
     {
-      "age": 1,
+      "age": 16,
       "ats_residual": -12.625919968190004,
       "forecast_hash": "eaddcf7f1be889401b1ca49e96c130a037ab826a28dbb87871038a6e020fcaa1",
       "forecast_id": "forecast:401910170:082c35948473894e:first",
@@ -5197,10 +5197,10 @@
       "result_id": "result:d62df82395f82ef00b17ec46c6ec3af96762d15c2ae767efba084d878404dc45",
       "totals_residual": 21.8483409406401,
       "verified_at": "2026-12-23T03:43:06.019299+00:00",
-      "weight": 0.9908006132652293
+      "weight": 0.8625420319921906
     },
     {
-      "age": 0,
+      "age": 15,
       "ats_residual": -9.689278097057723,
       "forecast_hash": "315f5b4feed707d7891a1f5c955f1ffe3fe436401734acc635ad5426b61c84fb",
       "forecast_id": "forecast:401910171:c20515500586edd3:first",
@@ -5212,20 +5212,245 @@
       "result_id": "result:fc3fa1f72826e135c72ad801a7c7a1d6c922be89c4fb4c283457209ee6f4d7cc",
       "totals_residual": 17.819101182866547,
       "verified_at": "2026-12-23T06:09:24.138446+00:00",
+      "weight": 0.8705505632961241
+    },
+    {
+      "age": 14,
+      "ats_residual": 30.70351018596395,
+      "forecast_hash": "da02dca3582e06961a8716bc0ff4b8295c8fea8c64276050eb63d9a84f2b227d",
+      "forecast_id": "forecast:401910172:bcde5f45105b4b99:first",
+      "game_id": "401910172",
+      "home_won": true,
+      "instance_id": "401910172:bcde5f45105b4b99",
+      "margin": -3.7035101859639497,
+      "result_hash": "3f0029892f4c107eb7d502f7a0119fd43ddf28dc3d2ab37d996bb2bc5e87d5e9",
+      "result_id": "result:3e5bce2e3e23e43f9c80f02496fba85cabd8b686680cea7cf01d60865ac85f7b",
+      "totals_residual": 4.448308274816014,
+      "verified_at": "2026-12-24T02:33:58.536750+00:00",
+      "weight": 0.8786334522212137
+    },
+    {
+      "age": 13,
+      "ats_residual": -18.096320973370183,
+      "forecast_hash": "f947bb0ff5d7d1b5d836b7c36bbbfaa56532f3684f899d7f537529a6cc646a35",
+      "forecast_id": "forecast:401910173:bcde5f45105b4b99:first",
+      "game_id": "401910173",
+      "home_won": false,
+      "instance_id": "401910173:bcde5f45105b4b99",
+      "margin": 3.096320973370183,
+      "result_hash": "b57c89e6647fa9bfe809ed04de3cd7a15d45276246b3cb5c4f19059709332504",
+      "result_id": "result:c49de8783222829aa879e46dba08047e0b67d5ae477ceba227b3870e72c8f60d",
+      "totals_residual": 44.57313024032075,
+      "verified_at": "2026-12-24T02:33:58.536750+00:00",
+      "weight": 0.8867913891631904
+    },
+    {
+      "age": 12,
+      "ats_residual": -8.442559866295383,
+      "forecast_hash": "01ccd814f1cf6473de3dd0ecac7072b34f80922bd604dd94c06d06a20790d997",
+      "forecast_id": "forecast:401910174:bcde5f45105b4b99:first",
+      "game_id": "401910174",
+      "home_won": false,
+      "instance_id": "401910174:bcde5f45105b4b99",
+      "margin": -4.557440133704617,
+      "result_hash": "1c4aa63772c1a3d2c5e4e38c968328f48cefb0e77dcf111ed7e8613786d17a8f",
+      "result_id": "result:b5e528dc0caa4faa633e5d4a69eb2fe38b9025860cb77a717f1cf6fbbd9bf9f0",
+      "totals_residual": 13.372032592633104,
+      "verified_at": "2026-12-24T02:33:58.536750+00:00",
+      "weight": 0.8950250709279725
+    },
+    {
+      "age": 11,
+      "ats_residual": -43.68429219764026,
+      "forecast_hash": "671467861725936a7eb76786e8d304a99d3519186ad6906c916a22165738e2f4",
+      "forecast_id": "forecast:401910177:6d7f010d0410fc44:first",
+      "game_id": "401910177",
+      "home_won": false,
+      "instance_id": "401910177:6d7f010d0410fc44",
+      "margin": 10.68429219764026,
+      "result_hash": "97164887a8752d467957ea10369993715a735bc5421a90f8f1ce5b25f68c5e43",
+      "result_id": "result:ab6c7ee42300f21bda9e513f2420daac7d292b1da5367257726b5b75bab066a8",
+      "totals_residual": 16.523642082550055,
+      "verified_at": "2026-12-24T02:58:25.117337+00:00",
+      "weight": 0.9033352007911822
+    },
+    {
+      "age": 10,
+      "ats_residual": 7.252166760322822,
+      "forecast_hash": "7f8478714b202d190da6dc32107f07145f2fc734cf78efaba7cde9b350ec2cc9",
+      "forecast_id": "forecast:401910176:6d7f010d0410fc44:first",
+      "game_id": "401910176",
+      "home_won": false,
+      "instance_id": "401910176:6d7f010d0410fc44",
+      "margin": -11.252166760322822,
+      "result_hash": "b71f07abe3f00bf3e581327bd157b50aca7aec8fb11fcd8aec2be6a432e8ee4a",
+      "result_id": "result:039cf39729a1fe968eb7e86f0727dc65c8e703ef8b03a347363600199b8a3ca8",
+      "totals_residual": -33.76571154780754,
+      "verified_at": "2026-12-24T03:10:41.864753+00:00",
+      "weight": 0.9117224885582168
+    },
+    {
+      "age": 9,
+      "ats_residual": -17.320606737534746,
+      "forecast_hash": "5a910feebb23db844718dd9ed9d3a9d1e4a2868e8860da880671b4c6113c2e7f",
+      "forecast_id": "forecast:401910178:6d7f010d0410fc44:first",
+      "game_id": "401910178",
+      "home_won": false,
+      "instance_id": "401910178:6d7f010d0410fc44",
+      "margin": 4.320606737534746,
+      "result_hash": "6f9095aaa58e84e5ba4dd462f802526ca151c12ec309cdb76a13c373b8202f97",
+      "result_id": "result:f67f84c7e6bcb2d104b5cde80b88b09981e008f48288e214bb4e8681c827c39b",
+      "totals_residual": 20.55734572569756,
+      "verified_at": "2026-12-24T03:10:41.864753+00:00",
+      "weight": 0.9201876506248751
+    },
+    {
+      "age": 8,
+      "ats_residual": -24.23917060425218,
+      "forecast_hash": "41e92762e1cc8f5059b79253b87e419aa3cb5da022c6b7bf727fd2653707dfc8",
+      "forecast_id": "forecast:401910179:6d7f010d0410fc44:first",
+      "game_id": "401910179",
+      "home_won": false,
+      "instance_id": "401910179:6d7f010d0410fc44",
+      "margin": -2.7608293957478196,
+      "result_hash": "abb35684fc756e3cc9216a4288829cf4a83e264bbb52cd5caa081757bd2d26fa",
+      "result_id": "result:1a3bc0a780948fe094c68fcf67373f0be8717f403ec1eeec4d90acb2f72c2a02",
+      "totals_residual": -4.284167559369848,
+      "verified_at": "2026-12-24T03:10:41.864753+00:00",
+      "weight": 0.9287314100385485
+    },
+    {
+      "age": 7,
+      "ats_residual": -6.495542248315502,
+      "forecast_hash": "fbea8ea1bf2bf1a9342dcf41f270d65c32c6fc1d6fe822e00b6161b9cbf89afc",
+      "forecast_id": "forecast:401910175:6d7f010d0410fc44:first",
+      "game_id": "401910175",
+      "home_won": true,
+      "instance_id": "401910175:6d7f010d0410fc44",
+      "margin": 9.495542248315502,
+      "result_hash": "0eff14e6cfb9830b7185c703744f3ab1d445d66baf9870ac98dd61af2e0eca8b",
+      "result_id": "result:3b7710465d45b367e3c2a9a2b96bbb527fee63dda87931b22e3dbbf5e46246ae",
+      "totals_residual": -6.960035952647246,
+      "verified_at": "2026-12-24T03:22:56.214026+00:00",
+      "weight": 0.93735449655998
+    },
+    {
+      "age": 6,
+      "ats_residual": 32.512711913477546,
+      "forecast_hash": "9eb47e847640d158e78e22cfc1cea8fdb670d8cbae538e865c29b063db918362",
+      "forecast_id": "forecast:401910180:b73f955a52c051c9:first",
+      "game_id": "401910180",
+      "home_won": true,
+      "instance_id": "401910180:b73f955a52c051c9",
+      "margin": 4.4872880865224545,
+      "result_hash": "05390437f0d4c15308a78a42c9b61719b3f6293d3b604c03f80f0f6696ad16ff",
+      "result_id": "result:55a532f89d867374762f3c9e4a5a261b251567332fa39476ee93e8e3ab915878",
+      "totals_residual": 26.96382266873738,
+      "verified_at": "2026-12-24T03:37:54.930160+00:00",
+      "weight": 0.9460576467255959
+    },
+    {
+      "age": 5,
+      "ats_residual": 3.2057157484435095,
+      "forecast_hash": "f43aab39f77c6538ad653f84a7234c139b532239f4a3531f9ab93087522769f3",
+      "forecast_id": "forecast:401910181:b73f955a52c051c9:first",
+      "game_id": "401910181",
+      "home_won": false,
+      "instance_id": "401910181:b73f955a52c051c9",
+      "margin": -11.20571574844351,
+      "result_hash": "0e2be3a0715bd713762b6d26cd00460b76a79ce0e1a4da9f205a81f001e9446c",
+      "result_id": "result:7841397796bfbe81a6c72f32e476677bf848f28fcb383375c687d13685a8b3a4",
+      "totals_residual": -25.33239398235449,
+      "verified_at": "2026-12-24T03:37:54.930160+00:00",
+      "weight": 0.9548416039104165
+    },
+    {
+      "age": 4,
+      "ats_residual": -0.2363885217067292,
+      "forecast_hash": "7db48c45ba45232a672b7c2a1271aad21dc5aa8357865fd6f85e9a3af96b49ca",
+      "forecast_id": "forecast:401910182:b73f955a52c051c9:first",
+      "game_id": "401910182",
+      "home_won": false,
+      "instance_id": "401910182:b73f955a52c051c9",
+      "margin": -9.76361147829327,
+      "result_hash": "d6e135b61b136236edf16da2b015682bfd41f7d7c59d4a6a66c5a8f43a9f99b3",
+      "result_id": "result:a038af590a020932316de8ab20738a917ccda7611569858f4d88afdc7e0e4563",
+      "totals_residual": -22.119872580285687,
+      "verified_at": "2026-12-24T03:37:54.930160+00:00",
+      "weight": 0.9637071183915519
+    },
+    {
+      "age": 3,
+      "ats_residual": -30.171446729699156,
+      "forecast_hash": "0c6ea5d01d5cbee0c5b2f880b5d268f9bd026155fddfe3d58e1ac28dfb8647e7",
+      "forecast_id": "forecast:401910183:0cb4df31e0ad707b:first",
+      "game_id": "401910183",
+      "home_won": false,
+      "instance_id": "401910183:0cb4df31e0ad707b",
+      "margin": 1.1714467296991558,
+      "result_hash": "ea7735c5ec078ee1db9db0e2e64a4c70965f4dfbcc50c72cd4ab2dad85fc7f00",
+      "result_id": "result:792a36408a4551e0f6f22ffd23a235fcbabd1485c1c43080b9bf04a45ba34a15",
+      "totals_residual": -29.873657645648336,
+      "verified_at": "2026-12-24T04:34:55.265263+00:00",
+      "weight": 0.9726549474122855
+    },
+    {
+      "age": 2,
+      "ats_residual": -25.58526856995698,
+      "forecast_hash": "3a58c0a701cf89c1408b67fab05a71490d4f44558f165172e7f638606b403bfe",
+      "forecast_id": "forecast:401910184:11fb21f75e9e0a65:first",
+      "game_id": "401910184",
+      "home_won": false,
+      "instance_id": "401910184:11fb21f75e9e0a65",
+      "margin": 3.5852685699569804,
+      "result_hash": "6e9f9a892880ccadfe7425d57006b8af1d6c3a687e9c005f40dcb97917649afb",
+      "result_id": "result:1cbfcc21f926b1fe379fe649c2c92d88447ba6fcd82cddbefe212a9536c449d6",
+      "totals_residual": 6.663706470551489,
+      "verified_at": "2026-12-24T05:43:24.532231+00:00",
+      "weight": 0.9816858552467546
+    },
+    {
+      "age": 1,
+      "ats_residual": 2.375084703236766,
+      "forecast_hash": "8de30cf50988513390e4783ae55c554d03dd248987ac23590cca068537a91008",
+      "forecast_id": "forecast:401910185:11fb21f75e9e0a65:first",
+      "game_id": "401910185",
+      "home_won": false,
+      "instance_id": "401910185:11fb21f75e9e0a65",
+      "margin": -8.375084703236766,
+      "result_hash": "c339e51f5ee4995f5769d084abebc672d3f46d89d1e048da10a634dfef4b1be0",
+      "result_id": "result:838a89c330d8c05b80a2a1758f626a1a5afc00187c5f90197f749874dcc4bfbf",
+      "totals_residual": 0.8941838098020298,
+      "verified_at": "2026-12-24T05:43:24.532231+00:00",
+      "weight": 0.9908006132652293
+    },
+    {
+      "age": 0,
+      "ats_residual": 11.825599006121536,
+      "forecast_hash": "109e09f83a4f86b64cd1919aa6f59407efa553bf6cabf6cf92b94074219e0564",
+      "forecast_id": "forecast:401910186:5310cb203f8ef47f:first",
+      "game_id": "401910186",
+      "home_won": true,
+      "instance_id": "401910186:5310cb203f8ef47f",
+      "margin": -6.825599006121536,
+      "result_hash": "8e581ffdde7587a0be6e952a82d9a57d436d2e0100388d4d21224d72024a7ba6",
+      "result_id": "result:b709e1b78786fc9554307b76bca6b281c79d37f2c0278cf992c131eb2b56aea7",
+      "totals_residual": -3.478190453906535,
+      "verified_at": "2026-12-24T06:17:38.118980+00:00",
       "weight": 1.0
     }
   ],
-  "manifest_hash": "bc1991e6d07e50e123dab8e0e4bf15c7ae574129a089dc6bd35336edd52ea44f",
+  "manifest_hash": "458a9711eff3b48ced829f7e5141a79cf56ff02d4c8070470d1b417f3006ad32",
   "methodology": "sleeper_only_v1_34",
-  "n_eff": 205.93052884767343,
+  "n_eff": 207.2578855375245,
   "params": {
     "ats_bias": 0.0,
-    "ats_sigma": 13.75060052727823,
+    "ats_sigma": 14.426147374376539,
     "totals_bias": 0.0,
-    "totals_sigma": 18.38819181498086,
-    "wp_a": 13.821641549390389
+    "totals_sigma": 18.6383674550318,
+    "wp_a": 14.262535406473395
   },
-  "previous_id": "calibration:f512ac5c12f4b7b36b36cf9ebc75c2311c444f9b88ce1d2624e1ed81ba4ce7c3",
+  "previous_id": "calibration:b0fb7eca4296cb2abeb94a358bf55196ecc686fa29bb8c82658c0312beee4b30",
   "runtime": {
     "numpy": "2.5.4",
     "python": "3.12.16",
@@ -5237,6 +5462,6 @@
     "totals": "accepted",
     "wp": "accepted"
   },
-  "training_count": 400,
-  "training_cutoff": "2026-12-24T00:07:18.737528+00:00"
+  "training_count": 415,
+  "training_cutoff": "2026-12-25T00:39:07.886044+00:00"
 }
