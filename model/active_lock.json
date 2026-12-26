@@ -1,5 +1,5 @@
 {
-  "code_commit": "2d7685d27dca75eac829d0399c5219f7900fc291",
+  "code_commit": "e67be391992550eb8f51fb6e4aa8516ea967cf2a",
   "config": {
     "ats_bias_bounds": [
       -15.0,
@@ -111,7 +111,7 @@
     "wp_prior_centre": 13.3
   },
   "config_hash": "b6703afac2fd5722768ea75af2d812e7397c098cf396d06176392677fdbb7ccc",
-  "created_at": "2026-12-25T00:39:07.886044+00:00",
+  "created_at": "2026-12-26T03:35:36.310081+00:00",
   "diagnostics": {
     "alpha": 0.674540492833707,
     "ats_bias_target": 0.0,
@@ -126,7 +126,7 @@
     "wp_objective": 66.88040589527643,
     "wp_target": 14.262535406473395
   },
-  "id": "calibration:91c095a4e502d82b345306fd708c609b3464dfd8e58e1180e943abd09c6fb60d",
+  "id": "calibration:b917652b896634c3f26433d41921e024c9f5fe79ab72816a9ab3922a2e552b79",
   "kind": "calibration",
   "manifest": [
     {
@@ -3119,10 +3119,10 @@
     },
     {
       "age": 165,
-      "ats_residual": -0.11615864690240585,
+      "ats_residual": -0.11615864690239164,
       "game_id": "401910054",
       "home_won": false,
-      "margin": -4.883841353097594,
+      "margin": -4.883841353097608,
       "provenance": "replay",
       "segment": "replay_native",
       "totals_residual": -2.2027264802194964,
@@ -5440,7 +5440,7 @@
       "weight": 1.0
     }
   ],
-  "manifest_hash": "458a9711eff3b48ced829f7e5141a79cf56ff02d4c8070470d1b417f3006ad32",
+  "manifest_hash": "41f2bf8dcd1455af44dc2ea541d028ee42afa86598d86753bf43178410139edc",
   "methodology": "sleeper_only_v1_34",
   "n_eff": 207.2578855375245,
   "params": {
@@ -5450,7 +5450,7 @@
     "totals_sigma": 18.6383674550318,
     "wp_a": 14.262535406473395
   },
-  "previous_id": "calibration:b0fb7eca4296cb2abeb94a358bf55196ecc686fa29bb8c82658c0312beee4b30",
+  "previous_id": "calibration:91c095a4e502d82b345306fd708c609b3464dfd8e58e1180e943abd09c6fb60d",
   "runtime": {
     "numpy": "2.5.4",
     "python": "3.12.16",
@@ -5463,5 +5463,5 @@
     "wp": "accepted"
   },
   "training_count": 415,
-  "training_cutoff": "2026-12-25T00:39:07.886044+00:00"
+  "training_cutoff": "2026-12-26T03:35:36.310081+00:00"
 }
