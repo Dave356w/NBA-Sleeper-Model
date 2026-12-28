@@ -5,7 +5,7 @@
       "winner_count": 423,
       "correct": 282,
       "accuracy": 0.6666666666666666,
-      "log_loss": 0.6087666893149541,
+      "log_loss": 0.608766689314954,
       "brier": 0.21128067232821385,
       "expected_home_wins": 222.99403810464872,
       "actual_home_wins": 209,
@@ -168,7 +168,7 @@
       "winner_count": 423,
       "correct": 277,
       "accuracy": 0.6548463356973995,
-      "log_loss": 0.6228637605107412,
+      "log_loss": 0.6228637605107414,
       "brier": 0.21621509469489317,
       "expected_home_wins": 222.1859216711112,
       "actual_home_wins": 209,
@@ -295,7 +295,7 @@
           "bucket": "3\u20136h",
           "n": 24,
           "accuracy": 0.75,
-          "log_loss": 0.5208628708444076,
+          "log_loss": 0.5208628708444077,
           "brier": 0.1736582155456705
         },
         {
@@ -465,7 +465,7 @@
       "monthly": {
         "2026-11": {
           "n": 152,
-          "log_loss": 0.635109071958462,
+          "log_loss": 0.6351090719584619,
           "brier": 0.22028940829245103
         },
         "2026-12": {
@@ -2804,20 +2804,20 @@
     "first": {
       "n": 423,
       "slates": 46,
-      "adaptive_minus_fixed_log_loss": -0.014097071195787195,
+      "adaptive_minus_fixed_log_loss": -0.014097071195787196,
       "confidence_interval_95": [
-        -0.03310446936470479,
-        0.004674293825497913
+        -0.033104469364704785,
+        0.004674293825497915
       ],
       "exploratory": false
     },
     "lock": {
       "n": 321,
       "slates": 44,
-      "adaptive_minus_fixed_log_loss": -0.004534380587172761,
+      "adaptive_minus_fixed_log_loss": -0.004534380587172767,
       "confidence_interval_95": [
         -0.025299349443593785,
-        0.017545301454883186
+        0.017545301454883182
       ],
       "exploratory": false
     }
